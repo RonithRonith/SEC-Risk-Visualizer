@@ -1,0 +1,5158 @@
+0001193125-23-163590.txt : 20230608
+
+0001193125-23-163590.hdr.sgml : 20230608
+
+20230608170058
+ACCESSION NUMBER:		0001193125-23-163590
+CONFORMED SUBMISSION TYPE:	8-K
+PUBLIC DOCUMENT COUNT:		14
+CONFORMED PERIOD OF REPORT:	20230602
+ITEM INFORMATION:		Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
+ITEM INFORMATION:		Submission of Matters to a Vote of Security Holders
+ITEM INFORMATION:		Financial Statements and Exhibits
+FILED AS OF DATE:		20230608
+DATE AS OF CHANGE:		20230608
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Alphabet Inc.
+		CENTRAL INDEX KEY:			0001652044
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-COMPUTER PROGRAMMING, DATA PROCESSING, ETC. [7370]
+		IRS NUMBER:				611767919
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		8-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37580
+		FILM NUMBER:		231002752
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1600 AMPHITHEATRE PARKWAY
+		CITY:			MOUNTAIN VIEW
+		STATE:			CA
+		ZIP:			94043
+		BUSINESS PHONE:		650-253-0000
+
+	MAIL ADDRESS:	
+		STREET 1:		1600 AMPHITHEATRE PARKWAY
+		CITY:			MOUNTAIN VIEW
+		STATE:			CA
+		ZIP:			94043
+
+8-K
+
+1
+
+d442583d8k.htm
+
+8-K
+
+8-K
+
+NASDAQ
+
+NASDAQ
+
+false
+
+0001652044
+
+0001652044
+
+2023-06-02
+
+2023-06-02
+
+0001652044
+
+us-gaap:CommonClassAMember
+
+2023-06-02
+
+2023-06-02
+
+0001652044
+
+goog:CapitalClassCMember
+
+2023-06-02
+
+2023-06-02
+
+&#160;
+
+&#160;
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+&#160;
+
+&#160;
+
+FORM 
+
+8-K
+
+&#160;
+
+&#160;
+
+CURRENT REPORT
+
+Pursuant to Section&#160;13 or 15(d)
+
+of The Securities Exchange Act of 1934
+
+Date of Report (Date of earliest event reported)
+
+June&#160;2, 2023
+
+&#160;
+
+&#160;
+
+ALPHABET INC.
+
+(Exact name of registrant as specified in its charter)
+
+&#160;
+
+&#160;
+
+&#160;
+
+Delaware
+
+&#160;
+
+001-37580
+
+&#160;
+
+61-1767919
+
+(State or other jurisdiction
+
+of incorporation)
+
+&#160;
+
+(Commission
+
+File Number)
+
+&#160;
+
+(IRS Employer
+
+Identification No.)
+
+1600 Amphitheatre Parkway
+
+Mountain View
+, 
+CA
+
+94043
+
+(Address of principal executive offices, including zip code)
+
+(650)
+
+253-0000
+
+(Registrant&#8217;s telephone number, including area code)
+
+Not Applicable
+
+(Former name or former address, if changed since last report)
+
+&#160;
+
+&#160;
+
+Check the appropriate box below if the Form 
+8-K
+ filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):
+
+&#160;
+
+&#9744;
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+&#160;
+
+&#9744;
+
+Soliciting material pursuant to Rule 
+14a-12
+ under the Exchange Act (17 CFR 
+240.14a-12)
+
+&#160;
+
+&#9744;
+
+Pre-commencement
+ communications pursuant to Rule 
+14d-2(b)
+ under the Exchange Act (17 CFR 
+240.14d-2(b))
+
+&#160;
+
+&#9744;
+
+Pre-commencement
+ communications pursuant to Rule 
+13e-4(c)
+ under the Exchange Act (17 CFR 
+240.13e-4(c))
+
+Securities registered pursuant to Section&#160;12(b) of the Act:
+
+&#160;
+
+Title&#160;of&#160;each&#160;class
+
+&#160;
+
+Trading
+
+Symbol(s)
+
+&#160;
+
+Name&#160;of&#160;each&#160;exchange
+
+on which&#160;registered
+
+Class A Common Stock, $0.001 par value
+
+&#160;
+
+GOOGL
+
+&#160;
+
+Nasdaq Stock Market LLC
+
+&#160;
+
+&#160;
+
+(Nasdaq Global Select Market)
+
+Class&#160;C Capital Stock, $0.001 par value
+
+&#160;
+
+GOOG
+
+&#160;
+
+Nasdaq Stock Market LLC
+
+none
+
+&#160;
+
+none
+
+&#160;
+
+(Nasdaq Global Select Market)
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 
+12b-2
+ of the Securities Exchange Act of 1934 
+(&#167;240.12b-2
+ of this chapter).
+
+Emerging growth company&#160;&#160;
+&#9744;
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section&#160;13(a) of the Exchange Act.&#160;&#160;&#9744;
+
+&#160;
+
+&#160;
+
+&#160;
+
+Item&#160;5.02.
+
+Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. 
+
+Amended and Restated Alphabet Inc. 2021 Stock Plan 
+
+At the Annual Meeting of Stockholders of Alphabet Inc. (&#8220;
+Alphabet
+&#8221;) held on June&#160;2, 2023 (the &#8220;
+2023 Annual Meetin
+g&#8221;), Alphabet&#8217;s stockholders approved the amendment and restatement of the Alphabet Inc. Amended and Restated 2021 Stock Plan (the &#8220;
+2021 Stock Plan
+&#8221;) to increase the share reserve by 170,000,000 shares of Class&#160;C capital stock. 
+
+A description of the 2021 Stock Plan and related matters was set forth in Alphabet&#8217;s definitive proxy statement on Form 14A filed with the U.S. Securities and Exchange Commission on April&#160;21, 2023 (the &#8220;
+2023 Proxy Statement
+&#8221;) and is qualified in its entirety by reference to the full text of the 2021 Stock Plan, a copy of which is being filed as Exhibit 10.01 to this Form 
+8-K.
+
+&#160;
+
+Item&#160;5.07.
+
+Submission of Matters to a Vote of Security Holders. 
+
+At the 2023 Annual Meeting, Alphabet&#8217;s stockholders voted on nineteen proposals as set forth below, eighteen of which are described in detail in the 2023 Proxy Statement. Holders of the shares of Class&#160;A common stock were entitled to one vote per share held as of the close of business on April&#160;4, 2023 (the &#8220;
+Record Date
+&#8221;) and holders of the shares of Class&#160;B common stock were entitled to ten votes per share held as of the Record Date. Holders of the shares of Class&#160;A common stock and holders of the shares of Class&#160;B common stock voted together as a single class on all matters (including the election of directors) submitted to a vote of stockholders at the 2023 Annual Meeting. The number of votes cast for and against and the number of abstentions and broker 
+non-votes
+ with respect to each matter voted upon are set forth below. 
+
+1. The individuals listed below were elected at the 2023 Annual Meeting to serve as directors of Alphabet until the next annual meeting of stockholders or until their respective successors have been duly elected and qualified: 
+
+&#160;
+
+Director&#160;Nominee
+
+&#160;&#160;
+
+For
+
+&#160;
+
+&#160;&#160;
+
+Against
+
+&#160;
+
+&#160;&#160;
+
+Abstentions
+
+&#160;
+
+&#160;&#160;
+
+Broker&#160;Non-Votes
+
+&#160;
+
+Larry Page
+
+&#160;&#160;
+
+&#160;
+
+12,631,049,270
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+185,039,557
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+15,696,609
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+Sergey Brin
+
+&#160;&#160;
+
+&#160;
+
+12,630,696,538
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+185,190,472
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+15,898,426
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+Sundar Pichai
+
+&#160;&#160;
+
+&#160;
+
+12,662,132,801
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+153,686,958
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+15,965,677
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+John L. Hennessy
+
+&#160;&#160;
+
+&#160;
+
+10,791,696,524
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+2,019,742,113
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+20,346,799
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+Frances H. Arnold
+
+&#160;&#160;
+
+&#160;
+
+11,469,984,369
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+1,339,242,213
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+22,558,854
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+R. Martin &#8220;Marty&#8221; Ch&#225;vez
+
+&#160;&#160;
+
+&#160;
+
+12,773,751,152
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+40,995,922
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+17,038,362
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+L. John Doerr
+
+&#160;&#160;
+
+&#160;
+
+11,993,651,485
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+821,490,656
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+16,643,295
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+Roger W. Ferguson Jr.
+
+&#160;&#160;
+
+&#160;
+
+12,718,137,871
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+96,671,443
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+16,976,122
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+Ann&#160;Mather
+
+&#160;&#160;
+
+&#160;
+
+11,634,021,024
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+1,179,935,996
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+17,828,416
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+K. Ram Shriram
+
+&#160;&#160;
+
+&#160;
+
+12,240,632,825
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+571,800,525
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+19,352,086
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+Robin L. Washington
+
+&#160;&#160;
+
+&#160;
+
+12,007,738,992
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+807,306,070
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+16,740,374
+
+&#160;
+
+&#160;&#160;
+
+&#160;
+
+592,425,793
+
+&#160;
+
+&#160;
+
+2 
+
+2. The ratification of the appointment of Ernst&#160;&amp; Young LLP as Alphabet&#8217;s independent registered public accounting firm for the fiscal year ending December&#160;31, 2023. There were no broker 
+non-votes
+ on this matter. This proposal was approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+13,104,253,756
+
+&#160;
+
+300,350,797
+
+&#160;
+
+19,606,676
+
+3. The approval of the amendment and restatement of the 2021 Stock Plan to increase the share reserve by 170,000,000 shares of Class&#160;C capital stock. This proposal was approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+10,842,958,851
+
+&#160;
+
+1,966,819,224
+
+&#160;
+
+22,007,361
+
+&#160;
+
+592,425,793
+
+4. The approval, on an advisory basis, of the compensation awarded to Alphabet&#8217;s named executive officers, as disclosed in the 2023 Proxy Statement. This proposal was approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+9,690,996,228
+
+&#160;
+
+3,117,019,312
+
+&#160;
+
+23,769,896
+
+&#160;
+
+592,425,793
+
+5. An advisory vote on the frequency of advisory votes to approve compensation awarded to named executive officers. A frequency of 3&#160;years received the highest number of votes as set forth below (and Alphabet will hold advisory votes on executive compensation once every 3 years): 
+
+&#160;
+
+1&#160;Year
+
+&#160;
+
+2&#160;Years
+
+&#160;
+
+3&#160;Years
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+3,937,776,422
+
+&#160;
+
+5,555,451
+
+&#160;
+
+8,871,432,162
+
+&#160;
+
+17,021,401
+
+&#160;
+
+592,425,793
+
+&#160;
+
+3 
+
+6. A stockholder proposal regarding a lobbying report. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+2,275,998,621
+
+&#160;
+
+10,473,643,536
+
+&#160;
+
+82,143,279
+
+&#160;
+
+592,425,793
+
+7. A stockholder proposal regarding a congruency report. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+55,512,414
+
+&#160;
+
+12,723,842,969
+
+&#160;
+
+52,430,053
+
+&#160;
+
+592,425,793
+
+8. A stockholder proposal regarding a climate lobbying report. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+1,813,942,162
+
+&#160;
+
+10,968,228,804
+
+&#160;
+
+49,614,470
+
+&#160;
+
+592,425,793
+
+9. A stockholder proposal regarding a report on reproductive rights and data privacy. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+894,679,585
+
+&#160;
+
+11,847,277,597
+
+&#160;
+
+89,828,254
+
+&#160;
+
+592,425,793
+
+10. A stockholder proposal regarding a human rights assessment of data center siting. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+1,670,256,263
+
+&#160;
+
+11,071,345,807
+
+&#160;
+
+90,183,366
+
+&#160;
+
+592,425,793
+
+&#160;
+
+4 
+
+11. A stockholder proposal regarding a human rights assessment of targeted ad policies and practices. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+2,281,438,520
+
+&#160;
+
+10,380,637,459
+
+&#160;
+
+169,709,457
+
+&#160;
+
+592,425,793
+
+12. A stockholder proposal regarding algorithm disclosures. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+2,177,846,989
+
+&#160;
+
+10,618,493,044
+
+&#160;
+
+35,445,403
+
+&#160;
+
+592,425,793
+
+13. A stockholder proposal regarding a report on alignment of YouTube policies with legislation. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker 
+Non-Votes
+
+2,301,401,235
+
+&#160;
+
+10,495,777,571
+
+&#160;
+
+34,606,630
+
+&#160;
+
+592,425,793
+
+14. A stockholder proposal regarding a content governance report. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker 
+Non-Votes
+
+80,179,398
+
+&#160;
+
+12,694,759,214
+
+&#160;
+
+56,846,824
+
+&#160;
+
+592,425,793
+
+15. A stockholder proposal regarding a performance review of the Audit and Compliance Committee. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+1,070,146,850
+
+&#160;
+
+11,723,039,308
+
+&#160;
+
+38,599,278
+
+&#160;
+
+592,425,793
+
+&#160;
+
+5 
+
+16. A stockholder proposal regarding bylaws amendment. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker 
+Non-Votes
+
+634,267,797
+
+&#160;
+
+12,168,425,191
+
+&#160;
+
+29,092,448
+
+&#160;
+
+592,425,793
+
+17. A stockholder proposal regarding &#8220;executives to retain significant stock.&#8221; This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker 
+Non-Votes
+
+1,246,419,473
+
+&#160;
+
+11,550,780,219
+
+&#160;
+
+34,585,744
+
+&#160;
+
+592,425,793
+
+18. A stockholder proposal regarding equal shareholder voting. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker 
+Non-Votes
+
+3,942,644,250
+
+&#160;
+
+8,867,098,685
+
+&#160;
+
+22,042,501
+
+&#160;
+
+592,425,793
+
+19. A stockholder proposal presented at the 2023 Annual Meeting but not included in the 2023 Proxy Statement regarding vesting of performance stock units. This proposal was not approved as set forth below: 
+
+&#160;
+
+For
+
+&#160;
+
+Against
+
+&#160;
+
+Abstentions
+
+&#160;
+
+Broker&#160;Non-Votes
+
+8,959
+
+&#160;
+
+12,831,776,477
+
+&#160;
+
+0
+
+&#160;
+
+592,425,793
+
+&#160;
+
+6 
+
+Item&#160;9.01.
+
+Financial Statements and Exhibits. 
+
+(d) Exhibits. 
+
+&#160;
+
+Exhibit
+
+&#160;&#160;&#160;&#160;No.&#160;&#160;&#160;&#160;
+
+&#160;&#160;
+
+Description
+
+10.01
+
+&#160;&#160;
+
+Alphabet Inc. Amended and Restated 2021 Stock Plan 
+
+104
+
+&#160;&#160;
+
+Cover Page Interactive Data File (embedded within the Inline XBRL document)
+
+&#160;
+
+7 
+
+SIGNATURE 
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. 
+
+&#160;
+
+&#160;
+
+&#160;
+
+ALPHABET&#160;INC.
+
+June&#160;8, 2023
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+/s/ Kathryn W. Hall
+
+&#160;
+
+&#160;
+
+Kathryn W. Hall
+
+&#160;
+
+&#160;
+
+Assistant Secretary
+
+&#160;
+
+8 
+
+EX-10.01
+
+2
+
+d442583dex1001.htm
+
+EX-10.01
+
+EX-10.01
+
+Exhibit 10.01 
+
+ALPHABET INC. AMENDED AND RESTATED 2021 STOCK PLAN 
+
+1.
+
+Purpose of the Plan
+
+This Plan is intended to promote the interests of the Company and its stockholders by providing the employees and consultants of the Company and members of
+the Board of Directors with incentives and rewards to encourage them to continue in the service of the Company and with a proprietary interest in pursuing the long-term growth, profitability and financial success of the Company. 
+
+&nbsp;
+
+2.
+
+Definitions
+
+As used in the Plan or in any instrument governing the terms of any Incentive Award, the following definitions apply to the terms indicated below: 
+
+&nbsp;
+
+&nbsp;
+
+(a)
+
+&#147;Alphabet&#148; means Alphabet Inc., a Delaware corporation. 
+
+&nbsp;
+
+&nbsp;
+
+(b)
+
+&#147;Award&#148; means any cash-based or stock-based award granted by the Committee to members of the Board of
+Directors who are not employees of the Company in accordance with Section&nbsp;3(b) below. Stock-based Awards may be in the form of any of the following, in each case in respect of Capital Stock: (a)&nbsp;Options, (b) stock appreciation rights,
+(c)&nbsp;restricted shares, (d)&nbsp;restricted stock units, (e)&nbsp;dividend equivalent rights and (f)&nbsp;other equity-based or equity-related Awards (including, without limitation, the grant or offer for sale of unrestricted shares of Capital
+Stock) that the Committee determines to be consistent with the purposes of the Plan and the interests of the Company. Cash-based awards may be in the form of (i)&nbsp;retainers, (ii) meeting-based fees or (iii)&nbsp;any other cash award that the
+Committee determines to be consistent with the purposes of the Plan and the interests of the Company. 
+
+&nbsp;
+
+&nbsp;
+
+(c)
+
+&#147;Board of Directors&#148; means the Board of Directors of Alphabet. 
+
+&nbsp;
+
+&nbsp;
+
+(d)
+
+&#147;Capital Stock&#148; means Alphabet&#146;s Class&nbsp;C capital stock, $0.001 par value per share, or any
+other security into which such capital stock shall be changed as contemplated by the adjustment provisions of Section&nbsp;9 of the Plan. 
+
+&nbsp;
+
+&nbsp;
+
+(e)
+
+&#147;Cash Incentive Award&#148; means an award granted pursuant to Section&nbsp;8 of the Plan.
+
+&nbsp;
+
+&nbsp;
+
+(f)
+
+&#147;Code&#148; means the Internal Revenue Code of 1986, as amended from time to time, and all regulations,
+interpretations and administrative guidance issued thereunder. 
+
+&nbsp;
+
+&nbsp;
+
+(g)
+
+&#147;Committee&#148; means the Leadership Development, Inclusion and Compensation Committee of the Board of
+Directors or such other committee, as the Board of Directors shall appoint from time to time to administer the Plan and to otherwise exercise and perform the authority and functions assigned to the Committee under the terms of the Plan.
+
+&nbsp;
+
+&nbsp;
+
+(h)
+
+&#147;Company&#148; means Alphabet and all of its Subsidiaries, collectively. 
+
+&nbsp;
+
+&nbsp;
+
+(i)
+
+&#147;Deferred Compensation Plan&#148; means any plan, agreement or arrangement maintained by the Company from
+time to time that provides opportunities for deferral of compensation. 
+
+&nbsp;
+
+&nbsp;
+
+(j)
+
+&#147;Exchange Act&#148; means the Securities Exchange Act of 1934, as amended. 
+
+&nbsp;
+
+&nbsp;
+
+(k)
+
+&#147;Fair Market Value&#148; means, with respect to a share of Capital Stock, as of the applicable date of
+determination (i)&nbsp;the closing sales price on the date of determination or, if not so reported for such day, the immediately preceding business day of a share of Capital Stock as reported on the principal securities exchange on which shares of
+Capital Stock are then listed or admitted to trading,(ii) if not so reported, the closing bid price on the date of determination or, if not so reported for such day, on the immediately preceding business day as reported on the NASDAQ Stock Market or
+(iii)&nbsp;if not so reported, as furnished by any member of the Financial Industry Regulatory Authority, Inc. selected by the Committee. In the event that the price of a share of Capital Stock shall not be so reported, the Fair Market Value of a
+share of Capital Stock shall be determined by the Committee in its sole discretion. Notwithstanding the preceding, for federal, state and local income tax reporting purposes and for such other purposes as the Committee deems appropriate, the Fair
+Market Value shall be determined by the Committee in accordance with uniform and nondiscriminatory standards adopted by it from time to time. 
+
+&nbsp;
+
+&nbsp;
+
+(l)
+
+&#147;Incentive Award&#148; means one or more Awards, Stock Incentive Awards and Cash Incentive Awards,
+collectively. 
+
+&nbsp;
+
+(m)
+
+&#147;ISO&#148; means any Option, or portion thereof, awarded to a Participant pursuant to the Plan which is
+designated by the Committee as an incentive stock option and also meets the applicable requirements of an incentive stock option pursuant to Section&nbsp;422 of the Code. 
+
+&nbsp;
+
+&nbsp;
+
+(n)
+
+&#147;Option&#148; means a stock option to purchase shares of Capital Stock granted to a Participant pursuant
+to Section&nbsp;6 of the Plan. 
+
+&nbsp;
+
+&nbsp;
+
+(o)
+
+&#147;Other Stock-Based Award&#148; means an award granted to a Participant pursuant to Section&nbsp;7 of the
+Plan. 
+
+&nbsp;
+
+&nbsp;
+
+(p)
+
+&#147;Participant&#148; means an employee or consultant of the Company or a member of the Board of Directors
+who is eligible to participate in the Plan pursuant to the terms and conditions hereof and to whom one or more Incentive Awards have been granted pursuant to the Plan and have not been fully settled or cancelled and, following the death of any such
+Person, his successors, heirs, executors and administrators, as the case may be. 
+
+&nbsp;
+
+&nbsp;
+
+(q)
+
+&#147;Person&#148; means a &#147;person&#148; as such term is used in Section&nbsp;13(d) and 14(d) of the
+Exchange Act, including any &#147;group&#148; within the meaning of Section&nbsp;13(d)(3) under the Exchange Act. 
+
+&nbsp;
+
+&nbsp;
+
+(r)
+
+&#147;Permitted Transferee&#148; means a member of the Participant&#146;s immediate family (child, stepchild,
+grandchild, parent, stepparent, grandparent, spouse, former spouse, sibling, niece, nephew, 
+
+mother-in-law,
+
+father-in-law,
+
+son-in-law,
+
+daughter-in-law,
+
+brother-in-law
+
+ or 
+
+sister-in-law,
+
+ including adoptive relationships), any person sharing the
+Participant&#146;s household (other than a tenant or employee), a trust in which these persons have more than 50% of the beneficial interest, a foundation in which these persons (or the Participant) control the management of assets, and any other
+entity in which these persons (or the Participant) own more than 50% of the voting interests. 
+
+&nbsp;
+
+&nbsp;
+
+(s)
+
+&#147;Plan&#148; means this Alphabet Inc. 2021 Stock Plan, as it may be further amended from time to time.
+
+&nbsp;
+
+&nbsp;
+
+(t)
+
+&#147;Securities Act&#148; means the Securities Act of 1933, as amended. 
+
+&nbsp;
+
+&nbsp;
+
+(u)
+
+&#147;Stock Incentive Award&#148; means an Option or Other Stock-Based Award granted pursuant to the terms of
+the Plan. 
+
+&nbsp;
+
+&nbsp;
+
+(v)
+
+&#147;Subsidiary&#148; means any &#147;subsidiary&#148; within the meaning of Rule 405 under the Securities
+Act. 
+
+&nbsp;
+
+3.
+
+Stock Subject to the Plan and Limitations on 
+Non-Employee
+ Director
+Awards
+
+&nbsp;
+
+&nbsp;
+
+(a)
+
+Stock Subject to the Plan
+
+The maximum number of shares of Capital Stock that may be covered by Incentive Awards granted under the Plan shall not exceed 1,450,200,040
+shares in the aggregate. 
+
+The shares referred to in the preceding sentences of this paragraph shall be subject to adjustment as provided in
+Section&nbsp;9 and the following provisions of this Section&nbsp;3. Shares of Capital Stock issued under the Plan may be either authorized and unissued shares or treasury shares, or both, at the sole discretion of the Committee. 
+
+For purposes of the preceding paragraph, shares of Capital Stock covered by Incentive Awards shall only be counted as used to the extent they
+are actually issued and delivered to a Participant (or such Participant&#146;s permitted transferees as described in the Plan) pursuant to the Plan. For purposes of clarification, in accordance with the preceding sentence if an Incentive Award is
+settled for cash or if shares of Capital Stock are withheld to pay the exercise price of an Option or to satisfy any tax withholding requirement in connection with an Incentive Award, only the shares issued (if any), net of the shares withheld, will
+be deemed delivered for purposes of determining the number of shares of Capital Stock that are available for delivery under the Plan. In addition, shares of Capital Stock related to Incentive Awards that expire, are forfeited or cancelled or
+terminated for any reason without the issuance of shares shall not be treated as issued pursuant to the Plan. In addition, if shares of Capital Stock owned by a Participant (or such Participant&#146;s permitted transferees as described in the Plan)
+are tendered (either actually or through attestation) to the Company in payment of any obligation in connection with an Incentive Award, the number of shares tendered shall be added to the number of shares of Capital Stock that are available for
+delivery under the Plan. Shares of Capital Stock covered by Incentive Awards granted pursuant to the Plan in connection with the conversion, replacement, or adjustment of outstanding equity-based awards to reflect a merger or acquisition (within the
+meaning of NASDAQ Listing Rule 5635(c) and Interpretive Material 
+5635-1)
+ shall not count as used under the Plan for purposes of this Section&nbsp;3. 
+
+&nbsp;
+
+(b)
+
+Non-Employee
+ Director Awards
+
+In order to retain and compensate the 
+non-employee
+ members of the Board of Directors for their
+services, and to strengthen the alignment of their interests with those of the stockholders of the Company, the Plan permits the grant of cash-based and stock-based Awards to any 
+non-employee
+ member of the
+Board of Directors. Aggregate Awards granted to any 
+non-employee
+ member of the Board of Directors in respect of any calendar year, solely with respect to his or her service as a
+
+non-employee
+ member of the Board of Directors, may not exceed $1,500,000 based on the aggregate value of cash-based Awards and the Fair Market Value of any stock-based Awards, in each case determined as of the
+date of grant. The Board of Directors will reassess this cap at least once every five years. 
+Non-employee
+ members of the Board of Directors shall not be eligible to receive any Incentive Awards other than
+Awards. 
+
+&nbsp;
+
+&nbsp;
+
+(c)
+
+Successor to the 2012 Plan
+
+The Plan is intended as the successor to the Alphabet Inc. Amended and Restated 2012 Stock Plan (the 2012 Plan). Following June&nbsp;2, 2021,
+the date of the approval of the Plan by our stockholders (the Approval Date), no additional awards may be granted under the 2012 Plan. In addition, from and after the Approval Date, all outstanding awards granted under the 2012 Plan will remain
+subject to the terms of the 2012 Plan; provided, however, that any shares of Capital Stock subject to awards under the 2012 Plan that are outstanding as of the Approval Date that terminate by reason of expiration, forfeiture, cancellation, or
+otherwise, without the issuance of such shares, that are settled in cash, or that are tendered (either actually or through attestation) to the Company in payment of any obligation in connection with an award will become available for issuance of
+Incentive Awards under the Plan (as further described in Section&nbsp;3(a) herein). 
+
+&nbsp;
+
+4.
+
+Administration of the Plan
+
+The Plan shall be administered by a Committee of the Board of Directors consisting of two or more persons, each of whom qualifies as a 
+&#147;non-employee
+ director&#148; (within the meaning of Rule 
+16b-3
+ promulgated under Section&nbsp;16 of the Exchange Act), and as &#147;independent&#148; within the meaning
+of any applicable stock exchange listing rules or similar regulatory authority. The Committee shall, consistent with the terms of the Plan, from time to time designate those employees and consultants of the Company and members of the Board of
+Directors who shall be granted Incentive Awards under the Plan and the amount, type and other terms and conditions of such Incentive Awards. All of the powers and responsibilities of the Committee under the Plan may be delegated by the Committee to
+any subcommittee thereof. In addition, the Committee may from time to time authorize a subcommittee consisting of one or more members of the Board of Directors (including members who are employees of the Company) or employees of the Company to grant
+Incentive Awards, subject to such restrictions and limitation as the Committee may specify and to the requirements of Delaware General Corporation Law Section&nbsp;157. 
+
+The Committee shall have full discretionary authority to administer the Plan, including discretionary authority to interpret and construe any and all
+provisions of the Plan and the terms of any Incentive Award (and any agreement evidencing the grant of any Incentive Award) granted thereunder and to adopt and amend from time to time such rules and regulations for the administration of the Plan as
+the Committee may deem necessary or appropriate. The Committee shall have the authority, in its discretion, to prescribe, amend and rescind rules and regulations relating to the Plan, including rules and regulations related to 
+sub-plans
+ established for the purpose of satisfying applicable foreign laws and/or qualifying for preferred tax treatment under applicable foreign tax laws. For purposes of clarity, the Committee may exercise all
+discretion granted to it under the Plan in a 
+non-uniform
+ manner among Participants. 
+
+Unless otherwise determined
+by the Committee, Awards granted under the Plan will be subject to the Company&#146;s leave policies as may be in effect from time to time. For purposes of ISOs, no such leave may exceed ninety (90)&nbsp;days, unless reemployment upon expiration of
+such leave is guaranteed by statute or contract. If reemployment upon expiration of a leave of absence approved by the Company is not so guaranteed, then three months following the 91
+st
+&nbsp;day
+of such leave, any ISO held by the Participant will cease to be treated as an ISO and will be treated for tax purposes as a 
+non-qualified
+ Option. The provisions of this paragraph shall be administered and
+interpreted in a manner that does not give rise to any tax under Section&nbsp;409A of the Code. 
+
+The employment of a Participant with the Company shall be
+deemed to have terminated for all purposes of the Plan if such Participant is employed by or provides services to a Person that is a Subsidiary of the Company and such Person ceases to be a Subsidiary of the Company, unless the Committee determines
+otherwise. The Committee may, without limitation and in its discretion, in connection with any such determination, provide for the accelerated vesting of any Incentive Award upon or after such cessation, subject to such terms and conditions as the
+Committee shall specify. The employment of a Participant with the Company shall not be deemed to have terminated for any purpose of the Plan if such Participant is employed by a Person that is part of the Company, and such Participant&#146;s
+employment is subsequently transferred to any other Person that is part of the Company, unless and to the extent the Committee specifies otherwise in writing in the instrument evidencing the grant of an Incentive Award or otherwise. A Participant
+who ceases to be an employee of the Company but continues, or simultaneously commences, services as a consultant or director of the Company shall not be deemed to have had a termination of employment for purposes of the Plan, unless the Committee
+determines otherwise. Decisions of the Committee shall be final, binding and conclusive on all parties. All discretion granted to the Committee pursuant to this paragraph must be exercised in a manner that would not cause any tax to become due under
+Section&nbsp;409A of the Code. 
+
+On or after the date of grant of an Incentive Award under the Plan, the Committee may (i)&nbsp;accelerate
+the date on which any such Incentive Award becomes vested, exercisable or transferable, as the case may be, (ii)&nbsp;extend the term of any such Incentive Award, including, without limitation, extending the period following a termination of a
+Participant&#146;s employment during which any such Incentive Award may remain outstanding, (iii)&nbsp;waive any conditions to the vesting, exercisability or transferability, as the case may be,&nbsp;of any such Incentive Award or (iv)&nbsp;provide
+for the payment of dividends or dividend equivalents with respect to any such Incentive Award; provided that the Committee shall not have any such authority to the extent that the grant of such authority would cause any tax to become due under
+Section&nbsp;409A of the Code. 
+
+The Company shall pay any amount payable with respect to an Incentive Award in accordance with the terms of such Incentive
+Award, provided that the Committee may, in its discretion, defer the payment of amounts payable with respect to an Incentive Award subject to and in accordance with the terms of a Deferred Compensation Plan. 
+
+&nbsp;
+
+5.
+
+Eligibility
+
+The Persons who shall be eligible to be selected by the Committee from time to time to receive Incentive Awards pursuant to the Plan shall be those Persons
+(a)&nbsp;who are employees and consultants of, or who render services directly or indirectly to, the Company or (b)&nbsp;who are members of the Board of Directors. Each Incentive Award granted under the Plan shall be evidenced by an instrument in
+writing in form and substance approved by the Committee. 
+
+&nbsp;
+
+6.
+
+Options
+
+The Committee may from time to time grant Options, subject to the following terms and conditions: 
+
+&nbsp;
+
+&nbsp;
+
+(a)
+
+Exercise Price
+
+The exercise price per share of Capital Stock covered by any Option shall be not less than 100% of the Fair Market Value of a share of Capital
+Stock on the date on which such Option is granted. 
+
+&nbsp;
+
+&nbsp;
+
+(b)
+
+Term and Exercise of Options
+
+&nbsp;
+
+&nbsp;
+
+(i)
+
+Each Option shall become vested and exercisable on such date or dates, during such period and for such number
+of shares of Capital Stock as shall be determined by the Committee on or after the date such Option is granted and set forth in the agreement evidencing the grant of such Option; 
+provided
+,
+&nbsp;however
+&nbsp;that no Option shall be
+exercisable after the expiration of ten (10)&nbsp;years from the date such Option is granted; and
+&nbsp;provided
+,
+&nbsp;further
+, that each Option shall be subject to earlier termination, expiration or cancellation as provided in the Plan
+or in the agreement evidencing the grant of such Option. 
+
+&nbsp;
+
+&nbsp;
+
+(ii)
+
+Each Option may be exercised in whole or in part; 
+provided
+,
+&nbsp;however, that
+&nbsp;no partial
+exercise of an Option shall be for an aggregate exercise price of less than $1,000. The partial exercise of an Option shall not cause the expiration, termination or cancellation of the remaining portion thereof. 
+
+&nbsp;
+
+&nbsp;
+
+(iii)
+
+An Option shall be exercised by such methods and procedures as the Committee determines from time to time,
+including, without limitation, through net physical settlement or other method of cashless exercise. 
+
+&nbsp;
+
+&nbsp;
+
+(iv)
+
+Options may not be sold, pledged, assigned, hypothecated, transferred or disposed of in any manner other than
+by will or by the laws of descent or distribution and may be exercised, during the lifetime of a Participant, only by the Participant; 
+provided
+,
+&nbsp;however
+, that the Committee may permit in its sole discretion Options (other than
+ISOs) to be transferable to a Permitted Transferee. 
+
+&nbsp;
+
+&nbsp;
+
+(c)
+
+Effect of Termination of Employment or Other Relationship
+
+The agreement evidencing the grant of each Option shall specify the consequences with respect to such Option of the termination of the
+employment or other service between the Company and the Participant holding the Option. 
+
+&nbsp;
+
+&nbsp;
+
+(d)
+
+Additional Terms for ISOs
+
+Each Option that is intended to qualify as an ISO shall be designated as such in the agreement evidencing its grant, and each agreement
+evidencing the grant of an Option that does not include any such designation shall be deemed to be a 
+non-qualified
+ Option. ISOs may only be granted to Persons who are employees of the Company. The aggregate
+Fair Market Value (determined as of the date of grant of the ISOs) of the number of shares of Capital Stock with respect to which ISOs are 
+
+exercisable for the first time by any Participant during any calendar year under all plans of the Company shall not exceed $100,000, or such other maximum amount as is then applicable under
+Section&nbsp;422 of the Code. Any Option or a portion thereof that is designated as an ISO that for any reason fails to meet the requirements of an ISO shall be treated hereunder as a 
+non-qualified
+ Option. No
+ISO may be granted to a Person who, at the time of the proposed grant, owns (or is deemed to own under the Code) stock possessing more than ten percent (10%) of the total combined voting power of all classes of common stock of the Company unless
+(i)&nbsp;the exercise price of such ISO is at least one hundred ten percent (110%) of the Fair Market Value of a share of Capital Stock at the time such ISO is granted and (ii)&nbsp;such ISO is not exercisable after the expiration of five years from
+the date it is granted. The maximum number of shares of Capital Stock that may be covered by Incentive Awards granted under the Plan that are intended to be ISOs shall not exceed 1,450,200,040 shares of Capital Stock in the aggregate. 
+
+&nbsp;
+
+&nbsp;
+
+(e)
+
+Repricing.
+
+Notwithstanding anything to the contrary herein, Alphabet may not reprice any Option without the approval of the stockholders of Alphabet. For
+this purpose, &#147;reprice&#148; means (i)&nbsp;any of the following or any other action that has the same effect: (A)&nbsp;lowering the exercise price of an Option after it is granted, (B)&nbsp;any other action that is treated as a repricing under
+U.S. generally accepted accounting principles (&#147;
+GAAP
+&#148;) or (C)&nbsp;cancelling an Option at a time when its exercise price exceeds the Fair Market Value of the underlying Capital Stock, in exchange for another Option, restricted
+stock or other equity, unless the cancellation and exchange occurs in connection with a merger, acquisition, 
+spin-off
+ or other similar corporate transaction; and (ii)&nbsp;any other action that is considered
+to be a repricing under formal or informal guidance issued by the NASDAQ Stock Market. 
+
+&nbsp;
+
+7.
+
+Other Stock-Based Awards
+
+The Committee may grant equity-based or equity-related awards not otherwise described herein in such amounts and subject to such terms and conditions
+(including any performance conditions) as the Committee shall determine. Without limiting the generality of the preceding sentence, each such Other Stock-Based Award may (a)&nbsp;involve the transfer of actual shares of Capital Stock to
+Participants, either at the time of grant or thereafter, or payment in cash or otherwise of amounts based on the value of shares of Capital Stock, (b)&nbsp;be subject to performance-based and/or service-based conditions, (c)&nbsp;be in the form of
+stock appreciation rights, phantom stock, restricted stock, restricted stock units, performance shares, deferred share units or share-denominated performance units and (d)&nbsp;be designed to comply with applicable laws of jurisdictions other than
+the United States; provided that each Other Stock-Based Award shall be denominated in, or shall have a value determined by reference to, a number of shares of Capital Stock that is specified at the time of the grant of such award. 
+
+&nbsp;
+
+8.
+
+Cash Incentive Awards
+
+The Committee may grant Cash Incentive Awards, subject to terms and conditions determined by the Committee in its sole discretion, provided that such terms
+and conditions are consistent with the terms and conditions of the Plan. Cash Incentive Awards may be settled in cash or in other property, including shares of Capital Stock, provided that the term &#147;Cash Incentive Award&#148; shall exclude any
+Stock Incentive Award. 
+
+&nbsp;
+
+9.
+
+Adjustments Upon Certain Changes
+
+Subject to any action by the stockholders of Alphabet required by law, applicable tax rules or the rules of any exchange on which shares of common stock of
+Alphabet (for the avoidance of doubt, references to common stock of Alphabet in this Plan shall include Capital Stock) are listed for trading: 
+
+&nbsp;
+
+&nbsp;
+
+(a)
+
+Shares Available for Grants 
+
+In the event of any change in the number or type of shares of common stock of Alphabet outstanding by reason of any stock dividend or split,
+recapitalization, merger, consolidation, combination or exchange of shares or similar corporate change, or any change in the type and number of shares of common stock of Alphabet outstanding by reason of any other event or transaction, the Committee
+shall make appropriate adjustments in the type and maximum aggregate number of shares with respect to which the Committee may grant Incentive Awards, and the maximum aggregate number of shares with respect to which the Committee may grant Incentive
+Awards that are intended to be ISOs. 
+
+&nbsp;
+
+&nbsp;
+
+(b)
+
+Increase or Decrease in Issued Shares Without Consideration 
+
+In the event of any increase or decrease in the number or type of issued shares of common stock of Alphabet resulting from a subdivision or
+consolidation of shares of common stock of Alphabet or the payment of a stock dividend (but only on the shares of common stock of Alphabet), or any other increase or decrease in the number of such shares effected without receipt or payment of
+consideration by the Company, the Committee shall appropriately adjust the type or number of shares subject to each outstanding Incentive Award and the exercise price per share, if any, of shares subject to each such Incentive Award. 
+
+&nbsp;
+
+(c)
+
+Certain Mergers 
+
+In the event of any merger, consolidation or similar transaction as a result of which the holders of shares of Capital Stock receive
+consideration consisting exclusively of securities of the surviving corporation in such transaction, the Committee shall appropriately adjust each Incentive Award outstanding on the date of such merger or consolidation so that it pertains and
+applies to the securities which a holder of the number of shares of Capital Stock subject to such Incentive Award would have received in such merger or consolidation. 
+
+&nbsp;
+
+&nbsp;
+
+(d)
+
+Certain Other Transactions 
+
+In the event of (i)&nbsp;a dissolution or liquidation of Alphabet, (ii)&nbsp;a sale of all or substantially all of the Company&#146;s assets
+(on a consolidated basis) or (iii)&nbsp;a merger, consolidation or similar transaction involving Alphabet in which the holders of shares of Capital Stock receive securities and/or other property, including cash, other than shares of the surviving
+corporation in such transaction, the Committee shall, in its sole discretion, have the power to: 
+
+&nbsp;
+
+&nbsp;
+
+(A)
+
+cancel, effective immediately prior to the occurrence of such event, each Incentive Award (whether or not then
+exercisable or vested), and, in full consideration of such cancellation, pay to the Participant to whom such Incentive Award was granted an amount in cash, for each share of Capital Stock subject to such Incentive Award, equal to the value, as
+determined by the Committee, of such share of Capital Stock, provided that with respect to the shares of Capital Stock subject to any outstanding Option, such value shall be equal to the excess of (1)&nbsp;the value, as determined by the Committee,
+of the property (including cash) received by the holder of a share of Capital Stock as a result of such event over (2)&nbsp;the exercise price of a share of Capital Stock subject to such Option; or 
+
+&nbsp;
+
+&nbsp;
+
+(B)
+
+provide for the exchange of each Incentive Award (whether or not then exercisable or vested) for an Incentive
+Award with respect to (1)&nbsp;some or all of the property which a holder of the number of shares of Capital Stock subject to such Incentive Award would have received in such transaction or (2)&nbsp;securities of the acquirer or surviving
+corporation, and, incident thereto, make an equitable adjustment as determined by the Committee in the exercise price per share, if any, of stock subject to the Incentive Award, or the number of shares or amount of property subject to the Incentive
+Award or provide for a payment (in cash or other property) to the Participant to whom such Incentive Award was granted in partial consideration for the exchange of the Incentive Award. 
+
+&nbsp;
+
+&nbsp;
+
+(e)
+
+Other Changes 
+
+In the event of any change in the capitalization of Alphabet or corporate change other than those specifically referred to in paragraphs 9(b),
+(c) or (d), including without limitation, any extraordinary cash dividend, 
+spin-off,
+
+split-off,
+ sale of a Subsidiary or business unit or similar transaction, the
+Committee may make such adjustments in the issuer, number and class of shares subject to Stock Incentive Awards outstanding on the date on which such change occurs, such as, for example, a rollover of Stock Incentive Awards, and in such other terms
+of such Incentive Award, as the Committee may consider appropriate. 
+
+&nbsp;
+
+&nbsp;
+
+(f)
+
+Cash Incentive Awards 
+
+In the event of any transaction or event described in this Section&nbsp;9, including, without limitation, any corporate change referred to in
+paragraph (e)&nbsp;hereof, the Committee may, in its sole discretion, make such adjustments of any Cash Incentive Award, as the Committee may consider appropriate in respect of such transaction or event. 
+
+&nbsp;
+
+&nbsp;
+
+(g)
+
+No Other Rights 
+
+Except as expressly provided in the Plan, no Participant shall have any rights by reason of any subdivision or consolidation of shares of stock
+of any class, the payment of any dividend, any increase or decrease in the number of shares of stock of any class or any dissolution, liquidation, merger or consolidation of Alphabet or any other corporation. Except as expressly provided in the
+Plan, no issuance by Alphabet of shares of stock of any class, or securities convertible into shares of stock of any class, shall affect, and no adjustment by reason thereof shall be made with respect to, the number of shares or amount of other
+property subject to, or the terms related to, any Incentive Award. 
+
+&nbsp;
+
+(h)
+
+Savings Clause 
+
+No provision of this Section&nbsp;9 shall be given effect to the extent that such provision would cause any tax to become due under
+Section&nbsp;409A of the Code. 
+
+&nbsp;
+
+10.
+
+Rights Under the Plan
+
+No Person shall have any rights as a stockholder with respect to any shares of Capital Stock covered by or relating to any Incentive Award until the date of
+the issuance of such shares on the books and records of Alphabet. Except as otherwise expressly provided in Section&nbsp;9 hereof, no adjustment of any Incentive Award shall be made for dividends or other rights for which the record date occurs
+prior to the date of such issuance. Nothing in this Section&nbsp;10 is intended, or should be construed, to limit the authority of the Committee to cause the Company to make payments based on the dividends that would be payable with respect to any
+share of Capital Stock if it were issued or outstanding, or from granting rights related to such dividends. 
+
+The Company shall not have any obligation to
+establish any separate fund or trust or other segregation of assets to provide for payments under the Plan. To the extent any person acquires any rights to receive payments hereunder from the Company, such rights shall be no greater than those of an
+unsecured creditor. 
+
+&nbsp;
+
+11.
+
+No Special Employment Rights; No Right to Incentive Award
+
+&nbsp;
+
+&nbsp;
+
+(a)
+
+Nothing contained in the Plan or any agreement evidence the grant of any Incentive Award shall confer upon any
+Participant any right with respect to the continuation of his employment by or service to the Company or interfere in any way with the right of the Company at any time to terminate such employment or service or to increase or decrease the
+compensation of the Participant from the rate in existence at the time of the grant of an Incentive Award. 
+
+&nbsp;
+
+&nbsp;
+
+(b)
+
+No person shall have any claim or right to receive an Incentive Award hereunder. The Committee&#146;s granting
+of an Incentive Award to a Participant at any time shall neither require the Committee to grant an Incentive Award to such Participant or any other Participant or other person at any time nor preclude the Committee from making subsequent grants to
+such Participant or any other Participant or other person. 
+
+&nbsp;
+
+12.
+
+Securities Matters
+
+&nbsp;
+
+&nbsp;
+
+(a)
+
+Alphabet shall be under no obligation to effect the registration pursuant to the Securities Act of any shares
+of Capital Stock to be issued hereunder or to effect similar compliance under any state or local laws. Notwithstanding anything herein to the contrary, Alphabet shall not be obligated to cause to be issued any shares of Capital Stock pursuant to the
+Plan unless and until Alphabet is advised by its counsel that the issuance of such shares is in compliance with all applicable laws, regulations of governmental authority and the requirements of any securities exchange on which shares of Capital
+Stock are traded. The Committee may require, as a condition to the issuance of shares of Capital Stock pursuant to the terms hereof, that the recipient of such shares make such covenants, agreements and representations, and that any certificates
+representing such shares bear such legends, as the Committee deems necessary or desirable. 
+
+&nbsp;
+
+&nbsp;
+
+(b)
+
+The exercise of any Option granted hereunder shall only be effective at such time as counsel to Alphabet shall
+have determined that the issuance of shares of Capital Stock pursuant to such exercise is in compliance with all applicable laws, regulations of governmental authority and the requirements of any securities exchange on which shares of Capital Stock
+are traded. Alphabet may, in its sole discretion, defer the effectiveness of an exercise of an Option hereunder or the issuance of shares of Capital Stock pursuant to any Incentive Award pending or to ensure compliance under federal, state or local
+securities laws. Alphabet shall inform the Participant in writing of its decision to defer the effectiveness of the exercise of an Option or the issuance of shares of Capital Stock pursuant to any Incentive Award. During the period that the
+effectiveness of the exercise of an Option has been deferred, the Participant may, by written notice, withdraw such exercise and obtain the refund of any amount paid with respect thereto. 
+
+&nbsp;
+
+13.
+
+Withholding Taxes
+
+&nbsp;
+
+&nbsp;
+
+(a)
+
+Cash Remittance
+
+Whenever shares of Capital Stock are to be issued upon the exercise of an Option or the grant or vesting of an Incentive Award, and whenever
+any amount shall become payable in respect of any Incentive Award, Alphabet shall have the right to require the Participant to remit to Alphabet in cash an amount sufficient to satisfy federal, state and local withholding tax requirements, if any,
+attributable to such exercise, grant, vesting or payment prior to issuance of such shares or the effectiveness of the lapse of such restrictions or making of such payment. In addition, upon the exercise or settlement of any Incentive Award in cash,
+or the making of any other payment with respect to any Incentive Award (other than in shares of Capital Stock), Alphabet shall have the right to withhold from any payment required to be made pursuant thereto an amount sufficient to satisfy the
+federal, state and local withholding tax requirements, if any, attributable to such exercise, settlement or payment. 
+
+&nbsp;
+
+(b)
+
+Stock Remittance
+
+At the election of the Participant, subject to the approval of the Committee, when shares of Capital Stock are to be issued upon the exercise,
+grant or vesting of an Incentive Award, the Participant may tender to Alphabet a number of shares of Capital Stock that have been owned by the Participant for at least six months (or such other period as the Committee may determine) having a Fair
+Market Value at the tender date determined by the Committee to be sufficient to satisfy withholding tax requirements, if any, attributable to such exercise, grant or vesting, but in no event exceeding the maximum statutory tax rates of the
+Participant&#146;s applicable jurisdiction (or such other rate as would not trigger a negative accounting impact), as determined by Alphabet in its sole discretion. Such election shall satisfy the Participant&#146;s obligations under
+Section&nbsp;13(a) hereof, if any. 
+
+&nbsp;
+
+&nbsp;
+
+(c)
+
+Stock Withholding
+
+When shares of Capital Stock are to be issued to a Participant upon the exercise, grant or vesting of an Incentive Award, Alphabet shall have
+the authority to withhold a number of such shares having a Fair Market Value at the date of the applicable taxable event determined by the Committee to be sufficient to satisfy withholding tax requirements, if any, attributable to such exercise,
+grant or vesting, but in no event exceeding the maximum statutory tax rates of the Participant&#146;s applicable jurisdiction (or such other rate as would not trigger a negative accounting impact), as determined by Alphabet in its sole discretion.
+
+&nbsp;
+
+14.
+
+Amendment or Termination of the Plan
+
+The Board of Directors may at any time suspend or discontinue the Plan or revise or amend it in any respect
+whatsoever;
+&nbsp;provided
+,
+&nbsp;however
+, that to the extent that any applicable law, tax requirement, or rule of a stock exchange requires stockholder approval in order for any such revision or amendment to be effective, such revision
+or amendment shall not be effective without such approval. The preceding sentence shall not restrict the Committee&#146;s ability to exercise its discretionary authority hereunder pursuant to Section&nbsp;4 hereof, which discretion may be exercised
+without amendment to the Plan. No provision of this Section&nbsp;14 shall be given effect to the extent that such provision would cause any tax to become due under Section&nbsp;409A of the Code. Except as expressly provided in the Plan, no action
+hereunder may, without the consent of a Participant, reduce the Participant&#146;s rights under any previously granted and outstanding Incentive Award. Nothing in the Plan shall limit the right of the Company to pay compensation of any kind outside
+the terms of the Plan. 
+
+&nbsp;
+
+15.
+
+No Obligation to Exercise
+
+The grant to a Participant of an Incentive Award shall impose no obligation upon such Participant to exercise such Incentive Award. 
+
+&nbsp;
+
+16.
+
+Recoupment/Clawback
+
+Notwithstanding anything herein to the contrary, Alphabet will be entitled, to the extent permitted or required by applicable law, Alphabet policy and/or the
+requirements of an exchange on which the Alphabet&#146;s shares of Capital Stock are listed for trading, in each case, as in effect from time to time, to recoup compensation of whatever kind paid by the Company at any time to a Participant under the
+Plan and the Participant, by accepting Awards pursuant to the Plan, agrees to comply with any Alphabet request or demand for such recoupment. 
+
+&nbsp;
+
+17.
+
+Transfers Upon Death
+
+Upon the death of a Participant, outstanding Incentive Awards granted to such Participant may be exercised by the Participant&#146;s designated beneficiary,
+provided that such beneficiary has been designated prior to the Participant&#146;s death, to the extent permitted by the Committee (a &#147;Permitted Designation&#148;). Each such Permitted Designation shall revoke all prior designations by the
+Participant and shall be effective only if given in a form and manner acceptable to the Committee. In the absence of any such effective Permitted Designation, such Incentive Awards may be exercised only by the executors or administrators of the
+Participant&#146;s estate or by any person or persons who shall have acquired such right to exercise by will or by the laws of descent and distribution. No transfer by will or the laws of descent and distribution of any Incentive Award, or the right
+to exercise any Incentive Award, shall be effective to bind Alphabet unless the Committee shall have been furnished with (a)&nbsp;written notice thereof and with a copy of the will and/or such evidence as the Committee may deem necessary to
+establish the validity of the transfer and (b)&nbsp;an agreement by the transferee to comply with all the terms and conditions of the Incentive Award that are or would have been applicable to the Participant and to be bound by the acknowledgements
+made by the Participant in connection with the grant of the Incentive Award. 
+
+18.
+
+Expenses and Receipts
+
+The expenses of the Plan shall be paid by the Company. Any proceeds received by Alphabet in connection with any Incentive Award will be used for general
+corporate purposes. 
+
+&nbsp;
+
+19.
+
+Governing Law
+
+The Plan and the rights of all persons under the Plan shall be construed and administered in accordance with the laws of the State of New York without regard
+to its conflict of law principles. 
+
+&nbsp;
+
+20.
+
+Effective Date and Term of Plan
+
+The Plan was approved by the Board of Directors on April&nbsp;14, 2021 and approved by the stockholders of Alphabet on June&nbsp;2, 2021; amended by the Board
+of Directors on April&nbsp;20, 2022 and approved by the stockholders of Alphabet on June&nbsp;1, 2022; and amended by the Board of Directors on April&nbsp;19, 2023 and approved by the stockholders of Alphabet on June&nbsp;2, 2023. No grants of
+Incentive Awards may be made under the Plan after June&nbsp;2, 2033. 
+
+EX-101.SCH
+
+3
+
+goog-20230602.xsd
+
+XBRL TAXONOMY EXTENSION SCHEMA
+
+100000 - Document - Document and Entity Information
+
+link:calculationLink
+
+link:presentationLink
+
+link:definitionLink
+
+EX-101.DEF
+
+4
+
+goog-20230602_def.xml
+
+XBRL TAXONOMY EXTENSION DEFINITION LINKBASE
+
+EX-101.LAB
+
+5
+
+goog-20230602_lab.xml
+
+XBRL TAXONOMY EXTENSION LABEL LINKBASE
+
+Cover [Abstract]
+
+Cover [Abstract]
+
+Security Exchange Name
+
+Security Exchange Name
+
+Amendment Flag
+
+Amendment Flag
+
+Entity Central Index Key
+
+Entity Central Index Key
+
+Document Type
+
+Document Type
+
+Document Period End Date
+
+Document Period End Date
+
+Entity Registrant Name
+
+Entity Registrant Name
+
+Entity Incorporation State Country Code
+
+Entity Incorporation State Country Code
+
+Entity File Number
+
+Entity File Number
+
+Entity Tax Identification Number
+
+Entity Tax Identification Number
+
+Entity Address, Address Line One
+
+Entity Address, Address Line One
+
+Entity Address, City or Town
+
+Entity Address, City or Town
+
+Entity Address, State or Province
+
+Entity Address, State or Province
+
+Entity Address, Postal Zip Code
+
+Entity Address, Postal Zip Code
+
+City Area Code
+
+City Area Code
+
+Local Phone Number
+
+Local Phone Number
+
+Written Communications
+
+Written Communications
+
+Soliciting Material
+
+Soliciting Material
+
+Pre Commencement Tender Offer
+
+Pre Commencement Tender Offer
+
+Pre Commencement Issuer Tender Offer
+
+Pre Commencement Issuer Tender Offer
+
+Security 12b Title
+
+Security 12b Title
+
+Trading Symbol
+
+Trading Symbol
+
+Entity Emerging Growth Company
+
+Entity Emerging Growth Company
+
+Document And Entity Information [Table]
+
+Document And Entity Information [Table]
+
+Document And Entity Information [Line Items]
+
+Document And Entity Information [Line Items]
+
+Class of Stock [Axis]
+
+Class of Stock [Axis]
+
+Class of Stock [Domain]
+
+Class of Stock [Domain]
+
+Common Class A [Member]
+
+Common Class A [Member]
+
+Capital Class C [Member]
+
+Capital Class C [Member]
+
+EX-101.PRE
+
+6
+
+goog-20230602_pre.xml
+
+XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE
+
+XML
+
+7
+
+R1.htm
+
+IDEA: XBRL DOCUMENT
+
+/* Do Not Remove This Comment */
+
+							function toggleNextSibling (e) {
+							if (e.nextSibling.style.display=='none') {
+							e.nextSibling.style.display='block';
+							} else { e.nextSibling.style.display='none'; }
+							}
+
+v3.23.1
+
+Document and Entity Information
+
+Jun. 02, 2023
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Amendment Flag
+
+false
+
+Entity Central Index Key
+
+0001652044
+
+Document Type
+
+8-K
+
+Document Period End Date
+
+Jun.  02,  2023
+
+Entity Registrant Name
+
+ALPHABET INC.
+
+Entity Incorporation State Country Code
+
+DE
+
+Entity File Number
+
+001-37580
+
+Entity Tax Identification Number
+
+61-1767919
+
+Entity Address, Address Line One
+
+1600 Amphitheatre Parkway
+
+Entity Address, City or Town
+
+Mountain View
+
+Entity Address, State or Province
+
+CA
+
+Entity Address, Postal Zip Code
+
+94043
+
+City Area Code
+
+(650)
+
+Local Phone Number
+
+253-0000
+
+Written Communications
+
+false
+
+Soliciting Material
+
+false
+
+Pre Commencement Tender Offer
+
+false
+
+Pre Commencement Issuer Tender Offer
+
+false
+
+Entity Emerging Growth Company
+
+false
+
+Common Class A [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Security Exchange Name
+
+NASDAQ
+
+Security 12b Title
+
+Class A Common Stock, $0.001 par value
+
+Trading Symbol
+
+GOOGL
+
+Capital Class C [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Security Exchange Name
+
+NASDAQ
+
+Security 12b Title
+
+Class&#160;C Capital Stock, $0.001 par value
+
+Trading Symbol
+
+GOOG
+
+X
+
+- Definition
+
+Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_AmendmentFlag
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Area code of city
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_CityAreaCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period.  The format of the date is YYYY-MM-DD.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_DocumentPeriodEndDate
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:dateItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_DocumentType
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:submissionTypeItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Address Line 1 such as Attn, Building Name, Street Name
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressAddressLine1
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the City or Town
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressCityOrTown
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Code for the postal or zip code
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressPostalZipCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the state or province.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressStateOrProvince
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:stateOrProvinceItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityCentralIndexKey
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:centralIndexKeyItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Indicate if registrant meets the emerging growth company criteria.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityEmergingGrowthCompany
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityFileNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:fileNumberItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Two-character EDGAR code representing the state or country of incorporation.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityIncorporationStateCountryCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:edgarStateCountryItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityRegistrantName
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityTaxIdentificationNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:employerIdItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Local phone number for entity.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_LocalPhoneNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 13e
+ -Subsection 4c
+
++ Details
+
+ Name:
+
+dei_PreCommencementIssuerTenderOffer
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 14d
+ -Subsection 2b
+
++ Details
+
+ Name:
+
+dei_PreCommencementTenderOffer
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Title of a 12(b) registered security.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b
+
++ Details
+
+ Name:
+
+dei_Security12bTitle
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:securityTitleItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the Exchange on which a security is registered.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection d1-1
+
++ Details
+
+ Name:
+
+dei_SecurityExchangeName
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:edgarExchangeCodeItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Section 14a
+ -Number 240
+ -Subsection 12
+
++ Details
+
+ Name:
+
+dei_SolicitingMaterial
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Trading symbol of an instrument as listed on an exchange.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_TradingSymbol
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:tradingSymbolItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Securities Act
+ -Number 230
+ -Section 425
+
++ Details
+
+ Name:
+
+dei_WrittenCommunications
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- References
+
+No definition available.
+
++ Details
+
+ Name:
+
+goog_DocumentAndEntityInformationLineItems
+
+ Namespace Prefix:
+
+goog_
+
+ Data Type:
+
+xbrli:stringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=us-gaap_CommonClassAMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=goog_CapitalClassCMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+XML
+
+8
+
+d442583d8k_htm.xml
+
+IDEA: XBRL DOCUMENT
+
+0001652044
+
+2023-06-02
+
+2023-06-02
+
+0001652044
+
+us-gaap:CommonClassAMember
+
+2023-06-02
+
+2023-06-02
+
+0001652044
+
+goog:CapitalClassCMember
+
+2023-06-02
+
+2023-06-02
+
+NASDAQ
+
+NASDAQ
+
+false
+
+0001652044
+
+8-K
+
+2023-06-02
+
+ALPHABET INC.
+
+DE
+
+001-37580
+
+61-1767919
+
+1600 Amphitheatre Parkway
+
+Mountain View
+
+CA
+
+94043
+
+(650)
+
+253-0000
+
+false
+
+false
+
+false
+
+false
+
+Class A Common Stock, $0.001 par value
+
+GOOGL
+
+Class&#160;C Capital Stock, $0.001 par value
+
+GOOG
+
+false
+
+EXCEL
+
+9
+
+Financial_Report.xlsx
+
+IDEA: XBRL DOCUMENT
+
+begin 644 Financial_Report.xlsx
+M4$L#!!0    ( !V(R%8'04UB@0   +$    0    9&]C4')O
+QLOD&1#LD)^OCG!CVX>;QA&WPIG
+M*N*I#BV&5(_C(I(/ !47BK9.7:=N')=HI6-Y #OGD
+K7A.YNJQ
+J=0U[R;UEA_6\#MI7E!+ P04
+M    "  =B,A6Q OF!^X    K @  $0   &1O8U!R;W!S+V-O
+&ULS9+!
+M:L,P#(9?9?B>R$E8&2;UI:.G#@8K;.QF;+4UBV-C:R1]^R5>FS*V!]C1TN]/
+MGT"M#D+[B,_1!XQD,=V-KNN3T&'-3D1! "1]0J=2.27ZJ7GPT2F:GO$(0>D/
+M=42H.5^!0U)&D8(96(2%R&1KM- 1%?EXP1N]X,-G[#+,:, .'?:4H"HK8'*>
+M&,YCU\(-,,,(HTO?!30+,5?_Q.8.L$MR3'9)#
+\GK%K9/
+MI'J-TZ]D!9T#KMEU\FNS>=QOF:QYW11\5?"'?5T)SL5]\SZ[_O"["3MO[,'^
+M8^.KH&SAUUW(+U!+ P04    "  =B,A6F5R
+621A'^_1S80RY8-[9)-NIL\!"SI^\Y%1^?H.'GS[BYBZ(:(E/)X
+M8-DOV]:[MR_>X%
+#BVR]*+
+M
+41B1%G\@M
+MNN01.+5)#3(3/PB=AIAJ4!P"I DQEJ&&^+3&K!'@$WVWO@C(WXV(]ZMOFCU7
+MH5A)VH3X$$8:XIQSYG/1;/L'I4;1]E6\W*.76!4!EQC?-*HU+,76>)7 \:V
+@S
+M&L%&KQMUAVC2/'K^!?F
+ACA*FNVB
+PTG!Z(++9OVX?H;5,VPLCO='U!=*Y \FIS_I,C0'
+MHYI9";V$5FJ?JH
+,@H%\;D>/N5Z> HWEL:\4*Z">P'_T=HWPJOX@L Y
+M?RY]SZ7ON?0]H=*W-R-]9\'3BUO>1FY;Q/NN,=K7-"XH8U=RS
+TS0LS0[=R2^JVE+ZU)CA*
+M]+',
+RPP[9SR2';9WH!TU^_9==N0CI3!3ET.X&D*^ VVZG=PZ.)Z8D;D*
+MTU*0;\/YZ
+?8T='[Y\%1L*/O/)8=QXCRHB'NH8:8S\-#
+MAWE[7YAGE
+APYY=
+KRMYEL
+F4Q9Z;RWRT,"2Q;B%D2XDU=[=7GFYRN>B)V^I=W
+MP6#R_7#)1P_E.^=?]%U#KG[VW>/Z;I,[2$R<>
+ >LX=SFWJXPD6L_UC6'ODRWSEPVSK> U[F
+M$RQ#I'[!?8J*@!&K8KZZKT_Y)9P[M'OQ@2";_-;;I/;=X Q\U*M:I60K$3]+
+M!WP?D@9CC%OT-%^/%&*MIK&MQMHQ#'F 6/,,H68XWX=%FAHSU8NL.8T*;T'5
+M0.4_V]0-:/8--!R1!5XQF;8VH^1."CS
+&PO=V]R:W-H965T
+&UL
+MM9AK;^I&$(;_RLJMJE9*@KWFEA20''(Y].1" ^V1>M0/B[W *K;77:]#^/>=
+MM8E->\R8$RE?P ;/R^/9F7D7#S92/:=KSC5YC
+ S?+*6*F(93M6JEB>(LR(.BL$5MN]N*F(BMT2#_;*I& YGI4,1\JDB:11%3
+MVTL>RLW0
+\?$W,I"RF=S,@F&EFV(>,A];208O+WP,0]#HP0
+#^\9OZ37[S
+
+DLF
+\!6PE("T!::[G-@%ZM8#DZQT$D(GF4?IW
+M'6VAWJY7-S5_D2;,YT,+BCKEZH5;HY]^
+[Y&BC.KNTC8%$L1#2%_!7\IEOZXAP)=NVG6Z'VNTV@M4IL3JH
+M6+FT\VW"ZUCP\/[I9P2B6T)TCX.8
+>7GI=]4^[V2K7?,
+MNCWQE4AAY0#R@46U9+B.=S?]Y%U>S\GD87R&
+N
+M9JQ]#-&
+
+[-V4+>QAB;!\#K$:_@\_N_P,6[0&$4R5?1.S7IQ37''L86N4&SE%V4*)-
+M9:K!%OX2R
+5A%%S@YV['_@5#J8S!P>?Y
+MG?0A*].UC+$YTB!".^XIF"8Z1RH[
+R5#X0HMX1>ZAP)5@82T/KM+(4\U^!Q_
+@H)>&^:$
+MQ;5[Q0;!1K2]_P#X>#9Y [
+(5/[CC;!!Z\&97WN\84V4)%)_H)9-#%V0N=%C/
+MT^ KN]+95=),2__YA/QHG\%.CR1,D1
+WAN,:IT$D+YTB46/R5D_?WSYN94,N[AK-[=,@8-JGCJ2U
+M]Y3,/'&\9\;G4A+R)>C89SV8(*IXB%>
+&ULW5=M:]LP$/XK0C]@;F)JXI$8MD!AL(U"\V%?E5AV!'KQ9+ES
+M^NNGLVPG:75EW8>QS:')W3VZNT=W)YFN6W>2_.'(N2.]DKK=T*-SS?LD:0]'
+MKEC[SC1<>Z0R5C'G55LG;6,Y*UMP4C)9WMQDB6)"TV*M.W6G7$L.IM-N0V]H
+M4JPKH\^6E :#7\H4)X],;NB62;&W8EC+E)"G8%Z"X6"DL
+05TK*B/\.M,DP#HG%%>* 6K
+MC68#A\EC%'S8 Y?R 5KXK;J*W5
+B'_2^FO-CT1=X=-8T\O1!BEHK'O;^RPF+
+M-9O\R-%8\>2SP:0
+)P:?EA6;/CO9NFJ:]PSLM_D/.?K7/--;=,
+M7I+VH_\W5_DMC)/Q]%P
+ZC+N.HL?X;[:)'-M[#/)73)
+M>UYN1]76^T$D7O!9QP
+&%Y_J?]K-#]! SC
+MMHHB*]1GA?H$KQBR'3Y8GKA/[I_X3O,\3;,,J^AV&V6PQ>J69? 7CX9Q P\L
+M#V1Z6ZWQ;N,3\OH
+*3B.T4KS4@\;J!1Y['NXWE 0^L"]CL0/YX
+M'IBIN$^:0E
+RHY_U=3_ 102P,$%     @ '8C(5I>*NQS
+M$P(   L   !?
+3T\$MP>:4#M.*2VBZD8_1!2:5K5N %(MB6/:
+(7->=I3W;+T]!;X"O.DQQ
+M0FE(2S,.\,W2?S+W\PPU1>5*(Y5;&GC3Y?YVX$G1H2)8%II%R=.B':5_'
+FR-9V87YTC'?8Q']>5=
+M2(6NF9MYEJ6R!F_236P@R*2*Y U+2X
+3[+O,&@EXN1:T/9
+M=1,92L88!.R '
+A^[
+C(,=D",Y1]XVXG\-/O4(VSV'T:$%'J6"V&%E+C?Z/F-:#R!+ ]=
+MR_$)'0.M#,,SQ;;!
+"CVN*!.L>@PL(:EU&*ADMW,JI]=V
+::W=Y-[2:AU[D&P]_ :C1W-CQ^W_ %02P,$%     @
+M'8C(5B0>FZ*M    ^ $  !H   !X;"]?
++7_O
+MR4Z?:!1W;J"V\R1&:P;*9,OL[P"D6[2*+L[C,$]J%ZSB688&O-*]:A"2*+I!
+MV#-DGNZ9HIP\_D-T==UI?#C]LCCP#S"\7>BI160I2A4:Y$S":+8VP5+BRTR6
+MHJ@R&8HJEG!:(.+)(&UI5GVP3TZTYWD7-_=%KLWC":[?#'!X=/X!4$L#!!0
+M   ( !V(R%9ED'F2&0$  ,\#   3    6T-O;G1E;G1?5'EP97-=+GAM;*V3
+M34[#,!"%KQ)E6R4N+%B@IAM@"UUP 6-/&JO^DV=:TMLS3MI*H!(5A4VL>-Z\
+MSYZ7K-Z/$;#HG?78E!U1?!0"50=.8ATB>*ZT(3E)_)JV(DJUDUL0]\OE@U#!
+M$WBJ*'N4Z]4SM')OJ7CI>1M-\$V9P&)9/(W"S&I*&:,U2A+7Q
+=(\G=560C
+M2&2FKW@ALO7L^T%.6X.^D
+&PO=&AE;64O=&AE;64Q+GAM;%!+ 0(4 Q0    ( !V(R%8UBF;FR@0  %85
+M   8              " @0T(  !X;"]W;W)K
+&PO
+D/  !?
+&PO
+M7W)E;',O=V]R:V)O;VLN>&UL+G)E;'-02P$"% ,4    "  =B,A699!YDAD!
+M  #/ P  $P              @ $C$P  6T-O;G1E;G1?5'EP97-=+GAM;%!+
+4!08     "0 ) #X"  !M%      !
+
+end
+
+XML
+
+10
+
+Show.js
+
+IDEA: XBRL DOCUMENT
+
+// Edgar(tm) Renderer was created by staff of the U.S. Securities and Exchange Commission.  Data and content created by government employees within the scope of their employment are not subject to domestic copyright protection. 17 U.S.C. 105.
+var Show={};Show.LastAR=null,Show.showAR=function(a,r,w){if(Show.LastAR)Show.hideAR();var e=a;while(e&&e.nodeName!='TABLE')e=e.nextSibling;if(!e||e.nodeName!='TABLE'){var ref=((window)?w.document:document).getElementById(r);if(ref){e=ref.cloneNode(!0);
+e.removeAttribute('id');a.parentNode.appendChild(e)}}
+if(e)e.style.display='block';Show.LastAR=e};Show.hideAR=function(){Show.LastAR.style.display='none'};Show.toggleNext=function(a){var e=a;while(e.nodeName!='DIV')e=e.nextSibling;if(!e.style){}else if(!e.style.display){}else{var d,p_;if(e.style.display=='none'){d='block';p='-'}else{d='none';p='+'}
+e.style.display=d;if(a.textContent){a.textContent=p+a.textContent.substring(1)}else{a.innerText=p+a.innerText.substring(1)}}}
+
+XML
+
+11
+
+report.css
+
+IDEA: XBRL DOCUMENT
+
+/* Updated 2009-11-04 */
+/* v2.2.0.24 */
+
+/* DefRef Styles */
+..report table.authRefData{
+	background-color: #def;
+	border: 2px solid #2F4497;
+	font-size: 1em;
+	position: absolute;
+}
+
+..report table.authRefData a {
+	display: block;
+	font-weight: bold;
+}
+
+..report table.authRefData p {
+	margin-top: 0px;
+}
+
+..report table.authRefData .hide {
+	background-color: #2F4497;
+	padding: 1px 3px 0px 0px;
+	text-align: right;
+}
+
+..report table.authRefData .hide a:hover {
+	background-color: #2F4497;
+}
+
+..report table.authRefData .body {
+	height: 150px;
+	overflow: auto;
+	width: 400px;
+}
+
+..report table.authRefData table{
+	font-size: 1em;
+}
+
+/* Report Styles */
+..pl a, .pl a:visited {
+	color: black;
+	text-decoration: none;
+}
+
+/* table */
+..report {
+	background-color: white;
+	border: 2px solid #acf;
+	clear: both;
+	color: black;
+	font: normal 8pt Helvetica, Arial, san-serif;
+	margin-bottom: 2em;
+}
+
+..report hr {
+	border: 1px solid #acf;
+}
+
+/* Top labels */
+..report th {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+	text-align: center;
+}
+
+..report th.void	{
+	background-color: transparent;
+	color: #000000;
+	font: bold 10pt Helvetica, Arial, san-serif;
+	text-align: left;
+}
+
+..report .pl {
+	text-align: left;
+	vertical-align: top;
+	white-space: normal;
+	width: 200px;
+	white-space: normal; /* word-wrap: break-word; */
+}
+
+..report td.pl a.a {
+	cursor: pointer;
+	display: block;
+	width: 200px;
+	overflow: hidden;
+}
+
+..report td.pl div.a {
+	width: 200px;
+}
+
+..report td.pl a:hover {
+	background-color: #ffc;
+}
+
+/* Header rows... */
+..report tr.rh {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+}
+
+/* Calendars... */
+..report .rc {
+	background-color: #f0f0f0;
+}
+
+/* Even rows... */
+..report .re, .report .reu {
+	background-color: #def;
+}
+
+..report .reu td {
+	border-bottom: 1px solid black;
+}
+
+/* Odd rows... */
+..report .ro, .report .rou {
+	background-color: white;
+}
+
+..report .rou td {
+	border-bottom: 1px solid black;
+}
+
+..report .rou table td, .report .reu table td {
+	border-bottom: 0px solid black;
+}
+
+/* styles for footnote marker */
+..report .fn {
+	white-space: nowrap;
+}
+
+/* styles for numeric types */
+..report .num, .report .nump {
+	text-align: right;
+	white-space: nowrap;
+}
+
+..report .nump {
+	padding-left: 2em;
+}
+
+..report .nump {
+	padding: 0px 0.4em 0px 2em;
+}
+
+/* styles for text types */
+..report .text {
+	text-align: left;
+	white-space: normal;
+}
+
+..report .text .big {
+	margin-bottom: 1em;
+	width: 17em;
+}
+
+..report .text .more {
+	display: none;
+}
+
+..report .text .note {
+	font-style: italic;
+	font-weight: bold;
+}
+
+..report .text .small {
+	width: 10em;
+}
+
+..report sup {
+	font-style: italic;
+}
+
+..report .outerFootnotes {
+	font-size: 1em;
+}
+
+XML
+
+12
+
+FilingSummary.xml
+
+IDEA: XBRL DOCUMENT
+
+3.23.1
+
+html
+
+3
+
+22
+
+1
+
+false
+
+2
+
+0
+
+false
+
+0
+
+false
+
+false
+
+R1.htm
+
+100000 - Document - Document and Entity Information
+
+Sheet
+
+http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation
+
+Document and Entity Information
+
+Cover
+
+1
+
+false
+
+false
+
+All Reports
+
+Book
+
+All Reports
+
+[ix-0514-Hidden-Fact-Eligible-For-Transform] WARN: 2 fact(s) appearing in ix:hidden were eligible for transformation: dei:SecurityExchangeName -  d442583d8k.htm 7
+
+d442583d8k.htm
+
+d442583dex1001.htm
+
+goog-20230602.xsd
+
+goog-20230602_def.xml
+
+goog-20230602_lab.xml
+
+goog-20230602_pre.xml
+
+http://xbrl.sec.gov/dei/2022
+
+true
+
+false
+
+JSON
+
+15
+
+MetaLinks.json
+
+IDEA: XBRL DOCUMENT
+
+{
+ "instance": {
+  "d442583d8k.htm": {
+   "axisCustom": 0,
+   "axisStandard": 1,
+   "baseTaxonomies": {
+    "http://xbrl.sec.gov/dei/2022": 25
+   },
+   "contextCount": 3,
+   "dts": {
+    "definitionLink": {
+     "local": [
+      "goog-20230602_def.xml"
+     ]
+    },
+    "inline": {
+     "local": [
+      "d442583d8k.htm"
+     ]
+    },
+    "labelLink": {
+     "local": [
+      "goog-20230602_lab.xml"
+     ]
+    },
+    "presentationLink": {
+     "local": [
+      "goog-20230602_pre.xml"
+     ]
+    },
+    "schema": {
+     "local": [
+      "goog-20230602.xsd"
+     ],
+     "remote": [
+      "http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xl-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xlink-2003-12-31.xsd",
+      "http://www.xbrl.org/2005/xbrldt-2005.xsd",
+      "http://www.xbrl.org/2006/ref-2006-02-27.xsd",
+      "http://www.xbrl.org/dtr/type/nonNumeric-2009-12-16.xsd",
+      "http://www.xbrl.org/dtr/type/numeric-2009-12-16.xsd",
+      "https://www.xbrl.org/2020/extensible-enumerations-2.0.xsd",
+      "https://www.xbrl.org/dtr/type/2020-01-21/types.xsd",
+      "https://xbrl.fasb.org/srt/2022/elts/srt-2022.xsd",
+      "https://xbrl.fasb.org/srt/2022/elts/srt-roles-2022.xsd",
+      "https://xbrl.fasb.org/srt/2022/elts/srt-types-2022.xsd",
+      "https://xbrl.fasb.org/us-gaap/2022/elts/us-gaap-2022.xsd",
+      "https://xbrl.fasb.org/us-gaap/2022/elts/us-roles-2022.xsd",
+      "https://xbrl.fasb.org/us-gaap/2022/elts/us-types-2022.xsd",
+      "https://xbrl.sec.gov/country/2022/country-2022.xsd",
+      "https://xbrl.sec.gov/dei/2022/dei-2022.xsd",
+      "https://xbrl.sec.gov/naics/2022/naics-2022.xsd"
+     ]
+    }
+   },
+   "elementCount": 29,
+   "entityCount": 1,
+   "hidden": {
+    "http://xbrl.sec.gov/dei/2022": 4,
+    "total": 4
+   },
+   "keyCustom": 0,
+   "keyStandard": 22,
+   "memberCustom": 1,
+   "memberStandard": 1,
+   "nsprefix": "goog",
+   "nsuri": "http://www.google.com/20230602",
+   "report": {
+    "R1": {
+     "firstAnchor": {
+      "ancestors": [
+       "span",
+       "p",
+       "div",
+       "div",
+       "body",
+       "html"
+      ],
+      "baseRef": "d442583d8k.htm",
+      "contextRef": "duration_2023-06-02_to_2023-06-02",
+      "decimals": null,
+      "first": true,
+      "lang": "en-US",
+      "name": "dei:DocumentType",
+      "reportCount": 1,
+      "unique": true,
+      "unitRef": null,
+      "xsiNil": "false"
+     },
+     "groupType": "document",
+     "isDefault": "true",
+     "longName": "100000 - Document - Document and Entity Information",
+     "menuCat": "Cover",
+     "order": "1",
+     "role": "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation",
+     "shortName": "Document and Entity Information",
+     "subGroupType": "",
+     "uniqueAnchor": {
+      "ancestors": [
+       "span",
+       "p",
+       "div",
+       "div",
+       "body",
+       "html"
+      ],
+      "baseRef": "d442583d8k.htm",
+      "contextRef": "duration_2023-06-02_to_2023-06-02",
+      "decimals": null,
+      "first": true,
+      "lang": "en-US",
+      "name": "dei:DocumentType",
+      "reportCount": 1,
+      "unique": true,
+      "unitRef": null,
+      "xsiNil": "false"
+     }
+    }
+   },
+   "segmentCount": 2,
+   "tag": {
+    "dei_AmendmentFlag": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.",
+        "label": "Amendment Flag",
+        "terseLabel": "Amendment Flag"
+       }
+      }
+     },
+     "localname": "AmendmentFlag",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_CityAreaCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Area code of city",
+        "label": "City Area Code",
+        "terseLabel": "City Area Code"
+       }
+      }
+     },
+     "localname": "CityAreaCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_CoverAbstract": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Cover page.",
+        "label": "Cover [Abstract]",
+        "terseLabel": "Cover [Abstract]"
+       }
+      }
+     },
+     "localname": "CoverAbstract",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "xbrltype": "stringItemType"
+    },
+    "dei_DocumentPeriodEndDate": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period.  The format of the date is YYYY-MM-DD.",
+        "label": "Document Period End Date",
+        "terseLabel": "Document Period End Date"
+       }
+      }
+     },
+     "localname": "DocumentPeriodEndDate",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "dateItemType"
+    },
+    "dei_DocumentType": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.",
+        "label": "Document Type",
+        "terseLabel": "Document Type"
+       }
+      }
+     },
+     "localname": "DocumentType",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "submissionTypeItemType"
+    },
+    "dei_EntityAddressAddressLine1": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Address Line 1 such as Attn, Building Name, Street Name",
+        "label": "Entity Address, Address Line One",
+        "terseLabel": "Entity Address, Address Line One"
+       }
+      }
+     },
+     "localname": "EntityAddressAddressLine1",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressCityOrTown": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Name of the City or Town",
+        "label": "Entity Address, City or Town",
+        "terseLabel": "Entity Address, City or Town"
+       }
+      }
+     },
+     "localname": "EntityAddressCityOrTown",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressPostalZipCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Code for the postal or zip code",
+        "label": "Entity Address, Postal Zip Code",
+        "terseLabel": "Entity Address, Postal Zip Code"
+       }
+      }
+     },
+     "localname": "EntityAddressPostalZipCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressStateOrProvince": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Name of the state or province.",
+        "label": "Entity Address, State or Province",
+        "terseLabel": "Entity Address, State or Province"
+       }
+      }
+     },
+     "localname": "EntityAddressStateOrProvince",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stateOrProvinceItemType"
+    },
+    "dei_EntityCentralIndexKey": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.",
+        "label": "Entity Central Index Key",
+        "terseLabel": "Entity Central Index Key"
+       }
+      }
+     },
+     "localname": "EntityCentralIndexKey",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "centralIndexKeyItemType"
+    },
+    "dei_EntityEmergingGrowthCompany": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Indicate if registrant meets the emerging growth company criteria.",
+        "label": "Entity Emerging Growth Company",
+        "terseLabel": "Entity Emerging Growth Company"
+       }
+      }
+     },
+     "localname": "EntityEmergingGrowthCompany",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_EntityFileNumber": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.",
+        "label": "Entity File Number",
+        "terseLabel": "Entity File Number"
+       }
+      }
+     },
+     "localname": "EntityFileNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "fileNumberItemType"
+    },
+    "dei_EntityIncorporationStateCountryCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Two-character EDGAR code representing the state or country of incorporation.",
+        "label": "Entity Incorporation State Country Code",
+        "terseLabel": "Entity Incorporation State Country Code"
+       }
+      }
+     },
+     "localname": "EntityIncorporationStateCountryCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "edgarStateCountryItemType"
+    },
+    "dei_EntityRegistrantName": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.",
+        "label": "Entity Registrant Name",
+        "terseLabel": "Entity Registrant Name"
+       }
+      }
+     },
+     "localname": "EntityRegistrantName",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityTaxIdentificationNumber": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.",
+        "label": "Entity Tax Identification Number",
+        "terseLabel": "Entity Tax Identification Number"
+       }
+      }
+     },
+     "localname": "EntityTaxIdentificationNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "employerIdItemType"
+    },
+    "dei_LocalPhoneNumber": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Local phone number for entity.",
+        "label": "Local Phone Number",
+        "terseLabel": "Local Phone Number"
+       }
+      }
+     },
+     "localname": "LocalPhoneNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_PreCommencementIssuerTenderOffer": {
+     "auth_ref": [
+      "r3"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.",
+        "label": "Pre Commencement Issuer Tender Offer",
+        "terseLabel": "Pre Commencement Issuer Tender Offer"
+       }
+      }
+     },
+     "localname": "PreCommencementIssuerTenderOffer",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_PreCommencementTenderOffer": {
+     "auth_ref": [
+      "r4"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.",
+        "label": "Pre Commencement Tender Offer",
+        "terseLabel": "Pre Commencement Tender Offer"
+       }
+      }
+     },
+     "localname": "PreCommencementTenderOffer",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_Security12bTitle": {
+     "auth_ref": [
+      "r0"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Title of a 12(b) registered security.",
+        "label": "Security 12b Title",
+        "terseLabel": "Security 12b Title"
+       }
+      }
+     },
+     "localname": "Security12bTitle",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "securityTitleItemType"
+    },
+    "dei_SecurityExchangeName": {
+     "auth_ref": [
+      "r2"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Name of the Exchange on which a security is registered.",
+        "label": "Security Exchange Name",
+        "terseLabel": "Security Exchange Name"
+       }
+      }
+     },
+     "localname": "SecurityExchangeName",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "edgarExchangeCodeItemType"
+    },
+    "dei_SolicitingMaterial": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.",
+        "label": "Soliciting Material",
+        "terseLabel": "Soliciting Material"
+       }
+      }
+     },
+     "localname": "SolicitingMaterial",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_TradingSymbol": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Trading symbol of an instrument as listed on an exchange.",
+        "label": "Trading Symbol",
+        "terseLabel": "Trading Symbol"
+       }
+      }
+     },
+     "localname": "TradingSymbol",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "tradingSymbolItemType"
+    },
+    "dei_WrittenCommunications": {
+     "auth_ref": [
+      "r6"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.",
+        "label": "Written Communications",
+        "terseLabel": "Written Communications"
+       }
+      }
+     },
+     "localname": "WrittenCommunications",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "goog_CapitalClassCMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Capital Class C [Member]",
+        "terseLabel": "Capital Class C [Member]"
+       }
+      }
+     },
+     "localname": "CapitalClassCMember",
+     "nsuri": "http://www.google.com/20230602",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "goog_DocumentAndEntityInformationLineItems": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document And Entity Information [Line Items]",
+        "terseLabel": "Document And Entity Information [Line Items]"
+       }
+      }
+     },
+     "localname": "DocumentAndEntityInformationLineItems",
+     "nsuri": "http://www.google.com/20230602",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    },
+    "goog_DocumentAndEntityInformationTable": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document And Entity Information [Table]",
+        "terseLabel": "Document And Entity Information [Table]"
+       }
+      }
+     },
+     "localname": "DocumentAndEntityInformationTable",
+     "nsuri": "http://www.google.com/20230602",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    },
+    "us-gaap_ClassOfStockDomain": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Class of Stock [Domain]",
+        "terseLabel": "Class of Stock [Domain]"
+       }
+      }
+     },
+     "localname": "ClassOfStockDomain",
+     "nsuri": "http://fasb.org/us-gaap/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "us-gaap_CommonClassAMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Common Class A [Member]",
+        "terseLabel": "Common Class A [Member]"
+       }
+      }
+     },
+     "localname": "CommonClassAMember",
+     "nsuri": "http://fasb.org/us-gaap/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "us-gaap_StatementClassOfStockAxis": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Class of Stock [Axis]",
+        "terseLabel": "Class of Stock [Axis]"
+       }
+      }
+     },
+     "localname": "StatementClassOfStockAxis",
+     "nsuri": "http://fasb.org/us-gaap/2022",
+     "presentation": [
+      "http://www.google.com//20230602/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    }
+   },
+   "unitCount": 0
+  }
+ },
+ "std_ref": {
+  "r0": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "b",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r1": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "b-2",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r2": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "d1-1",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r3": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "13e",
+   "Subsection": "4c",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r4": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "14d",
+   "Subsection": "2b",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r5": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "14a",
+   "Subsection": "12",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r6": {
+   "Name": "Securities Act",
+   "Number": "230",
+   "Publisher": "SEC",
+   "Section": "425",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  }
+ },
+ "version": "2.2"
+}
+
+ZIP
+
+16
+
+0001193125-23-163590-xbrl.zip
+
+IDEA: XBRL DOCUMENT
+
+begin 644 0001193125-23-163590-xbrl.zip
+M4$L#!!0    ( !V(R%;WB4OKK!T   I\ 0 .    9#0T,C4X,V0X:RYH=&WM
+M7>MSV[:R_]Z9_@\8];;CS$ 27^)#=GQ&
+=% I"X2BI^RQX7^JD::]>K3XV>5A)F%=IQ_=5
+M>%#5%$TKY07[23D=]%@R+-URDV8EYNUJ\62B>!1'4;\[+/SP\% 1U>,+?LJK
+M^$85"I6A%..!5[SW& ;1MXG7'G3QDNHX3E4\+8K.E!PVH"F*7L7'33=A1?%V
+M'+
+9R5#R=7WY4M)IR-TI:
+M,>^Z*; +UE0K*UI9,\
+3:O81?NNRU"58
+M0YG]W0_NWY?.XBAE45J^ T8N$2_[]KZ4LL>T*FHD57ROFE=*"#EIQO[@],0/
+M[DF2#D+VON0'22]T!R@LK'1*3H+'.A9G//\
+GP?IX/S1Z[A1FUVY7?:7W^=B/OY"SBXK)DSM7VD\_BTG4?DV=5/6
+MA;Z?A6Z2?&W=IK'WK?$8),,29W&W&T?B<>,+ZS89\'$$C4#_65"?UWQ.C\?T
+MAK6@U';[
+[(DQ4;];4#]
+M/K;Q*73;*W:T=-IRPX2M.#WG$4C>X R:Y&YX$?GL\3
+]+2=#MA:C-Q&\=CET1
+M4U$8F
+/7>[Q&%7!TF9L"P;R]*0Z.9Y\]!,C%M^3N,^SKT*KUW-RB]E;
+M@MS%:TQ,WO!KX.,/K8!Q(KK YMJ
+S"CL3_\"N:&IQ]!
+M:DY'?2O>'#T;]=5?4+9X,FQVV$YU@CKK4>N%2G'KI,[IQ=K8M?R[#^T]]L+
+M"]*L'\0/X'&&1_/>UA>.IW1:%)D=T$EU;OTC6H\Z\GWQP&(E_R8Y (=3GS.
+L(HT[M7'OC;C
+M-(V[XI=FS*'KQ2]J[Y$D
+HH;TYQO2UFYHK%H#
+M*B&S R MF)IR$OR7U55[^+WE=H-P4+\#KDW(%7L@-W'7C8[%LX>LW\TX](_G
+M3,_O5Q=WYQ_)[5WC[OQV
+4'77G]OSL]YN+NXOS6]*X^DC._SS[W+CZ]9R
++V]N+KU8OZJ&VBCW^X22>(VFD
+#*73$O/DR=\13G[[>?"$G2
+4J.BN_,!>3#
+MDI2P>RA)N'C,7@-EG]5,UP*^G6>H;E4513(WZ/M2\)C6?
+-$GQQ5J%)3;9I3:89F^"
+
+;85ZBC[/?V6Z0O@K[SLOBO3
+Q\#@RQ-.%5,W62[9(R9R 0WU04?D:FQ $] #\?A][3L/F'B,CUU$7DQ!WLL
+M%))PQ)S%_2CE@[/8?Y'!P[U"=)VDK,?C>VP6+=Y'%KH/8/P6(O=EV:#@^9GR
+M6Z'AVBN
+U^AM9[1\)_8 +HSCM,$[^ \N1Q _$LFDE2*)NH7.
+M0H)Q7?8N,ZW[$8O]3A-NEP1)\AIF!34?R83V.YZ0BYM;
+UEO+4>,,/G[E=_%#M#(MOB#J
+("*X5.W'66#X&9:+AZQB09OA_06\=U'KJ&(KQG.ME#UHC
+M'QNNKWL
+E]T@PRRA:/;"/B[LR'^#'HS=9T]XUO8NOLBC
+M#4!2:\W4D5E3WLWRR-HH\S(&.W'=B:-UX;E6@X_P9[F=B#TPT
+YR!8FKFOA86NXI0T>KB]C^9H_Z3\!(M;0+V9SXN+M2Y\
+M=3,I!2*V2.:4!Z2"VH^$;E(XNZ7G:QM;4L]Q&1B4#O.^$;#NQ.WU> QJ%!
+>UB-AP%&)-6D&(TA(D(#HIBWR8\S2&:>_VP]2-6-Q/
+MP@%)0'DDK8%H(7\A;@*Y,MP59TV/>4[[4 _P4S0HGK7B$#J)[Z$+)4! GY"C
+MA#'R*XL8!VMP$
+96
+++(+?_ @A7G%A50_RI%R\F)O6#..PZ8+
+D!!!@G".F-;9_>](%)#*V6LW$Z
+MN6&)^Y1'JD7./MT035
+G_$VQ,[\ 5G/UN;9BB5K,9W8PA1"L$FA>":,]3;&*
+9D4IKW-I4=KT$FT,)&9K(
+X5:C*-;95UW"R;%@M'-D:*];.7=X&CGCX+B5
+M_
+3>#?MSPLKV%!:UB(BYPLGD?;
+SU\EG;4K5K,
+7=CUJ^[ND@I^!]ZFB\A'!QPCS0'Q
+M1'  U/@-\#H3$
+?R0=M"/U\-=>C
+3Z8"4#I $
+^TG3)0"$N5A+IC>+Q !)UEJ
+M$R2):"L
+_?@#*/=Y?*FR[@Q?XD]C
+M%KO)8.;!8H
+)_:\JGDGGHYJVVRBFQ]_
+MF-G5^_#UYN/Y3?GLZ^5EX_KVO%Y\>-V[>JHZ=UN/B(_ 2+/[5;-'M"X [&7
+,@2A'[XI/9]]!JL"AQH?B -#A'%82EDWG%*V3G>VES
+M8"%^KB-@#[S2J
+)PID\:8:_C-@&P7T0>)MS1U!S'7X=0V;.!
+MS!OI>"/-]O.BJ \6X@MCPCP 445/.C#AC LB3W;V"&.:-=!KX^,6G.$S+S\'
+M5A>[I*A3H9G\[7Q0XFWU^!WIL- GP XS^1C($79KQ5;$BQ-#R=MK%PW2X3B&
+M0=G)^$!%L.H]6EN,7"V2;8IIX]FT%3PJJ#9!D[ES/#VK:PYKO(YI&H*]#B(/
+M%%>.&)*.RQ%=)(S?"^BA6@H%6X3_9P\SJ1GW4WBYGT(0H_)$FH,L^\>+N0[P
+M>^+QH#<>D#M-JHSHH2 C0+\4Y^
+#_;V#HB;0.>(Z,LW2 LSO,#8J,((*7^V$H%HL+"$L)'C3HB6!G
+ML5V"3309RGU&%1
+6\A9V])^SIC
+'A:;D)W6B\0#7>X*\^P
+'R ^IQ.%W6:"&?E%
+MZ!T^;?+X&SQYUH[@G12BH
+4 _14=+W/!!;K+[C(E!$S>/WP\&HFS!90^A1?\*6
+M:]L.^-N,K
+\Y=_F#+?M6'$W?3SI\+TIO(C/?WYL"M65ZEX
+M1W&+:\4
+:;7;GR8M1
+M. %(:D. FOL%IR)QUXAF@[7$YH,I]CF@1F8 #VQ0(]M]6 -[%GU\$"BE$*JH
+M_*\Q)+(6*80R&QF8C>[$'S==[UN;QX"AR[GS'XP[:[66B6E:5:F-N_J1Y+@[
+M(
+B;ZM@^0T9?
+MAWJ]9;S-!N0##Z*#TJ^*$)Z:;DOA&>I7U5&H86F2(H5^M1T;-(HI"?+6].L!
+MX-K;/@9:D>O Z[C!(:E>4Z.JKE%;4:5
+ WXZ>O:G@P
+C4!,UKV#4I5X(HM@;4
+%?&*\W4_PM"BO'(RF!8RKVE35+6I;
+
+S!*5J.:
+M 8MF#!73Y#HQEQ] M[:BT)JD2,$F#M5K&E5LJ6+?G(H] (1[$S
+8UW=8,
+M +VSU#*8)JD5>!-W6+N3>3//>92DN42YW=XQ^3?8Y#:YO+S&=#(SR:K08O:8
+M,)N3-\ UP\ ;SQ;
+V
+MTZ;J4%/!S4]S+E[
+%'>&XU^W0>N3>(QA1J&QHF.:!V;5[
+MVI:0$75,D]H D+2YH1K;:57+?.>ZN;N!3KL==X@!C4D,2$6F:?C/OP\2O'>E
+MZ29!0H
++A.+^FA68YCA.12=Q_
+M.J>YQ( 2 TH,*#&@Q( 2 [XZRGQW&-"AIH/'4$T 8_-R76W)(4=5/.N)D4+J
+MO#B&+4% G5JF0^VYP; '!P%K%=(80WS9-2$9,&MQ]G>?19ZX-VJB1'9G3X;'
+M%L+"12@0&IRL6L^HA_N+">',8T%Q'ULG:'=8DL[
+*$6@_D:$%WL=2;O#@56XC;Y^KA2M3>%*U5G8PA5V3R
+8GDG\74CFY1RS(!
+M
+KJ:&KE%U;IZ8+3FM+7&XT)B;(GD_:X>W&7*JRY#3
+MG8:
+; _S(60_67O.\]%&
+^A
+;F:#\Y5;RV%T;PX:O/,MRY1FD1I$J5)E"91VNN@BD1I$J7E**)&:RH "75W
+MD:V8=U+3LU#>N7=;; DOP2AUA2JU>6?J#PZBV
+P.(AH.-56#&G-39!T
+$DA),03D(X">'V314)
+MX22$RS
+'(!3E:40
+M7*
+ +4E8DA3YC 1TRT9"D@ S'TH )P&
+,I]("EB+%]T@-%[ 4L\[#VN.L!'[-$HG.)SB4ZE^A
+IF:*3R+]@[O:MPG3*LM!=-ZC /0ZN;X
+M[#Z "O*[%!M]/\BNV#Z+N[TP$$7@8S=(4\8DBI,H3J(XB>(DBMLW522*D[NG
+MQ2D4Q0(TAQBGML,X-U5D[5-T )'*#F]>M&G- 0!I[:[)PSR%4I.G4'9["F69
+MBTR:@]!]2(C;99&_Z+9Q";
+'CON+@]G;,4+ !)
+M8"1!"X8=I5DU%5%:/9:05$)2"4DE))605$+2UTD9"4GW#$E5JADF-50'[][;
+M.RA5::VF4,M6J*9N[731,CT!H%ZS 0UN[[#1:P>ER]Q"P_[NP_>DXW*6%[J/
+M90),"3PE\)3 4P+/UT 5"3R_)^"Y:"->W#UC&@;5=AAU8%/;M*B"ETCO,&FZ
+MIE$%!EM3=G>X:)\H;?'],SW.$NP@2&XJHD4U1=-)(XH0LGUA+!6;V/U4 +,@
+M\L*^#V6#:%3VFL>/ W*;NBD3A[Q'N.^>)>+UN#41G2KZ0?I1D,K4/1(!2@0H
+M$:!$@'NGBD2 ,OBT &3.+K,
+2FX&(FW@5*'!_A-$"= K#+0:1I!9$WH/X\K8O'MRJ0#%-J473X(9N*)BPP
+M2J
+6
+A"%003T#6/OVTL[G#'S[-]7
+M
+Y>W
+15R$-/$2"3C&P/S
+.$+K7K
+M$$SR2=5=2,GO9]96WH]?:
+LVV0^
+MSA6FM\R]I1="T9$_/]Q
+->Y^OSF?
+M1H7+["B,APTY/Z^(2:_[/.EC8'$:"U[G[.]^P'.\G.>AN&5>GP
+1I9:&9)A,1S? @
+MC@A 8?BAXX8MTAR(BOHP$IX7Z##.^A&\(ZJ#J>G$' ;F'R9Z7F+_P+ V[J+?
+M_#["J)/;])XMYR3;6KS;-FMN7%Y_;GPXO\O>N[@ZJ^S96*\.>\>5DK9Z*&/I
+M])_]B&7CMZG8K]QF\.+6V61-3(?*["E0)Y[/HKI5RNZ)J=ZR>+YH2=U[G%[]
+MK206U:1*?G/3#A]$Y(\*^>R&X>223T[E*C7/D%*2
+DJI@6?*2Q$M
+BNB  (-%LOK7S]GN
+MB@M*LJV8X["K*Q9)+'
+'!X]N\>?X8=[
+G.13YOET]^/'B4EW>2K,C/RI_N%&K1WJ%GO=.7
+MK;+Z+"_OMM7ZR>&Z?9K(YVG5MM6*OUI497NWR?^CGAS9SXMLE1>73T[SE6J2
+M-^HB>5^M,GC3Y/6KG]_\=*?.SY;PJF
+R^>/[OW#B
+9!,?CUY
+'"?O3SZ
+G^AQOGC[_OCD_5U8_]>3=Q].GN@_
+M-HXF'/J=A!_STYW#.\G+D]>OWTV.CU^]^=E\_O!N\E)__N>KX]-??KIS='CX
+MW1T>S_ND:2\+E?R4W%EG9^KNM%;9[W?SLLGGZDEV7N5SN?!8W_SPNSO)/V1%
+M8(G-ZC M'!T J1WK6]R?O)N>.Q23^"23?.Y^/4V",3W[[?F[KEY7C4JJ1=(N
+M5?*NR,IG]WY[3OM" X;_O,?_X/[
+U:MI&C_AEM5IGY662E?,DAZ^;MIK]OJR*N:J;9'J)-Y_G\[P\HZO5
+M:EU4EPI>C-?/JK+IBC8KXX];J=44GU(MQB/\[465U7.\\#BOU:RMX*>+O%W"
+MF/  Y.?RU%I=P'4-CER5LZJK@7SPV2O\!E[9YF6'$Z'W-:H^SV
+Y:K/ZTLP>[UYW==/I>155>787?ELE9W5UT2Y3O&V1M]DT+_*6G[?(RZR
+Z6.5
+M3/! I73%HBJ*Z@*OG]M9)MEZ75SB\;(/R
+3HKU,INJ%C_]".]0&="'_A)IZB %IGJL
+MB@R(2@$_!OE79TA&!]
+!=I%C(
+M1Z2=.8A:T!R0P5QJ,;K*VU8I9$16=TA
+0?'!&.&$=9)5=PJ^:#2\J4!"$N\I[##]-
+M\2*5S98X;;H#%(TUO JO?)FM09
+3.U![J?,9+ENSA-GCO?/(;_2L#O@[7J#D@GD.JARHA8GZH\O/
+MLP(%"+^"%)R]A5Q7P
+$KD0.A9CD=_SC3C_#K9L>LOPJYG6\NN^X:8Q[L'
+M;#7XH/6 G:B_9=J9;RWM>*(LJB3BE]\_;9*71=8TO  O@
+'
+MAT?).JL3D$-@SJ^!$Q+[3Y%1 G
++JVK
+M+:9U$,V!&1UHN8$J2TXE5': 5CV*^M&C*/26[TCJ]DAJL;TD5
+-0
+!G,^ZG*VBO&DZ1;IBK3IX3;WC>+=+GF=;
+M3)YB=_1H]+7*,"2PS-?),5!I4:U1B*;('HL.I2B1&)H6JFS8>K5&S 8K'FU!
+M%.=B#.E;B.H'%%&6]6 H5T#E_2.!_VI2AT?Z]E#%+[K(P497'U4]PS_P%U!
+MR*HC):$#.[8V?O^NG,DA:IK\K.2@BF^,TK'Q7; [9O\GG:;E-I\F-+3CKE3-
+MMX%4,.[VH9O"\N19G:-/9U85!:H/
+LY6,'-*8)IGM5)DW: 55==H"]''50:\$EU4KKN5/*3(/\
+WTAMLEU']O+:&>?&2[.YG,VI[J\(%->*0>
+M]SI6
+_9O7O(!O_@3XAEXXXMF!"*JCAL;NH
+M%UTA:A+U"\/:^2R;PNK.LU:1YJG]Z
+^+?7=5IDB\H -54,#CDDVBD:9UVGEUR "1?K13(]A:D>8+A'44)-5/0FTO,
+M(X'K**PT,"6
+(ITQ&5\2AX9$TY-652H)9,
+M\1W4F=M6M-LZHY .!3/Z4^19Z?6:YO,OMEKRA&LL6&11WDP^'$_^M\Q02*FJ
+MQR,G[A*;"SQIT=5@+BQ9.J)4Y/BC)J2_F]2?5^6\ POZ$DQU,K
+!LH@$T>'/E4]3>B=W3H6>/1QH=-G=A2
+M) :;EYP.5N'AR9M9K5C"OZE:/(I-"_JK3CLQ.Y32;BX4&$-9D0)C0T) 1;>H
+M9O!Z(-D*U8OLHTP 'V!B5V1K^>:@_:WI1?_4BO)6*+L+7F-78CSREN*ZLPW#
+MQ*#PD$&(PRJKDM8@)V+&/:?Y4V0PFU=KV>P\8HWN=*+;%6C%U@JT38[CJE3(
+M
+CQ*Z/_/UKQ1?OJ:6O66
+M []R=G*JX%S 3A87V66#2=K/?GF??'CU?V%E']S1CZ3
+HRZ$_+HOF$&44G3&IQ1(FK&@4XGMI*LK3:$)=L
+!:9[_SCX1(09^ET-FGNC^AE0
+M(A5T?''PA(Q'(0E^OXMA_WGT5VTO_9$BS:F-+VQJX^8P]D9&[%'9#T)EX]&.
+MS&Z?S-9;2V8.L82DI7-S4?3;BJ$P41
+8])LWB0)M,$=9C
+T\:7&?P]5:J,IGQXL4:ZE$UV
+MN'S1%068C:IM"W:WS-#4+/ #7)PZA1GD05$9F*"2:HP&,9PO53>H0&&5EQ0@
+M59AONE0Y_J,^JEE'X=$@U$\7B?U,J
++
+M'%T
+[#NA=O
+8_QR-D^'/Y'F0.9;_@[_IO^MW\L*[@O) _=(59
+MK/*Q :%%?M(R5S/X7*KU4EVDR;._OWUS:OP>R[Q5=YMU-E-/RNJBSF!=K[Q@
+M11Y3V/^[17:1/KN'US^7?Z[[^/%HPR6+[/-?L.$"X#NW]NQYUITMVRL&OW'R
+M5[YB6KOK'[P I/T76"!*9QJ8@L-@T1V-"@O5Z:".L\S7S7[*20+$W\G*%$T#
+M](K^
+++'?OAVB3H-2()2"GFT3H?/3=JZXY)J]LS '8V25XG"1+H4
+M/>31X7?Z'$Y5J18Y155TB0H^;5$!A^>(T
+
+VHF%%T-?#7NK4
+;**UF\,_?3^
+M_B1?X2N?//[NQLAN:--^S%?=*BD[[
+-E40_5QIN#WH_3AH\/T_N%A>OCP4)(*&QUIR
+J1#/&ET%@8[O\2BH
+M$=
+4T\M\M)F#Y,/ KDD19K 9LHTJ9Y.0$TW_PS$CS%#DFS0EP(UP
+M?)L.\Q,%' :^@Q5?@@W J:9!/J
+U3W\$KM[9J_207K?
+M1..\P559R&GHB.(S"6;(25
+Z=9XIRF==:XPGW3J8[SM1Z.)!TFX1K,BJ_,%XK-13E4D>S5^
+M!C#_&J@J6";*I=*1R44ED#0(-S?,9'"9\$5+53#&9'8I:RDUE3:GV;4JX$HL
+M%6H6G&6-F
+
+ID@-D-R2/KJ,Y1%,?(M.GU(.JA 
+@G7,!.56>&)$+XP#J
+M,]4%'@999G!A0>!CWC.%]NHS7!'
+/
+MOG_P:&_&,>Q7&C4!)_LKT':-T8DKK0M\Q-VC?6U8V#-" L>(FT"VARPFJBZ(
+M--YE
+&]L+'X^3T4D+A25
+!\>)H+#&9C= I_F;ZQ3.31
+ZV:-H(^'K(XC936*S'[23L.?FV/D#OS&(3/0'ZO1:K=C>/SRZOVT.P5ZG
+M!\GQ;
++MOI]2)D/*
+M$3_-%*26JJ[.&1_$2",P)*JN]D47O6>BKSZ&1Z#!7AEK$;[T\7?[/DLSRL#,
+MI+0)2OE9:!0H[T4I@^\XMD8VY!8UK] \#
+QQ+GBA#9TJ*DOW
+M_33.E,:CGF (3+D]AA"@L7N.AP!K/-NG@H,
+O)
+/OI_>?: ?C*V0NN(LLPS>+S(P
+M19-N;
+PB$:00CT91.BV'YB8V=/.()FS,8 M0B]2HV
+MJ@V6;(5^,Y >EVN&#Q$]/%; I25.^&S0= JC@*Q!\M:ZNU2SQD6CQDZYUS"B
+MA^7HAN#FJE!G\5+SMAJ/N$YK.K-?
++2^TLP0O"HGS3@>9G52+:##S!=*))7F
+7\=RS^
+M
+ +@@6$JXEQ@TLAE"4R?(.TLLLSI.@(]F-2;G1GNA^J
+!?A(1LM!5&/!OV8\*[T2JYM(T.)T)(U
+M8:47A@Q 9"1P[&A ]^!&EOET)44S;")&]I&C@T0QLN_]9^%E^+R!"'=[&>.8
+M%K87B=O)97 
+-D$%=V/CYY]^"UB[?WPZ+NGR;E"LLJ*NQ0'>$*&3-,^
+MNP=W/#
+3$ZS$B#;=RGTPF#/TK
+M
+
+X.\1&Q^=LDBKLF,+T6&+6GM!2,0Y 0
+M"K(VX*IHYZ=\T
+
+MHC7=IVK#C>:H^\S=MKIR'$VA3%XA2F2_T1CWK^U+Y:CSYU( )UUXRE2OA]4M
+M9C/0^6M:[G-E].Z8ED0,!7>$?(W
+K#;^8O)0%1A7H9/
+M(",)>5Q!25@;VN]D?!U"ZA$,PG'T]MM22B^%9SQR9D78%L!__^C@$R9V25*/
+MSKLS7=.N\U(A,L>(L)E^KI9'*TRFH!&T6!6*9094U,DN3MMS=5@![A$&]KRS
+ME#QQI\]8)OZ1
+UY)L;M0J[4
+MQK,2/G\3L2RS.17_.E"N"Y
+NN^ $8=#/?2 E/ M9&P@"*
+M-)GFXNOF(T0-*,X)?998(JZQ$@= 7#WT'^^G,7EB:865S5.;UAB10!=55\PY
+MVR?K&F5D#VTI.9;GG3@5@@SBN"CZ1K-]H@+V\$O(U[
+![N(\DC(*YE;747
+M%JB?5GA%.TY^E@'N575>S1U-M7?,LRA @'/XYQU!"5RQ&C@ICINYP:K4[8AY
+MD>DPO",5Y:R*^'56D=NR>PM)7T774KJ:#B\;-^
+&=O8QI9T"]6&
+MF6FOGVK3!RH?>*>-#":1[J:6'Q,+-@_QG#^>2)-'&*H/+F
+?4,L!/W4(N0OL-S%V/
+8"B:66Y>RB$K&
+F502&CZ4^]L5+* MU;)HXZO'A!@(7C_FLY$
++!YO(HO-6L%6
+MMHTD-3/@0&3@LQN*R,7S1)6Z]Q;'3/%?$-3BU*&?Q$?D=6?B.E0.2 X5B#>6
+M!6[JO%3%O'=QKL8*KB*',QC"!H'BJL04YVE/$S@XVK['0Y+"9R8 R
+W*HRV3O2\6VJ;1']:/,
+8YF@\
+M#T=7H=)!TF/>L?Y;)N)MA($4*\14,U/34L+-+]3\C'NN8OT!5
+Y?ZMB[6YH[O>0D-@2[8OV2DE0)MJ>9*9WY@$GHT\YD
+M"X4RR:B]](!\H>BPA'DV@CC43[>[GFJ9#@25I%A_H.VJ-NM
+.NMC?Z1I N
+M(Z%\ )@1I97-5#]&[]IBHI8%>1"4FZ>\Y>*CJ%$AIJJ]4(+FX>9'ADFY&NH,
+MOW>-H]T1_#)'
+
+$V
+>E%4Y-%_&O"V@4-QY>Z4F?L5J-R#0XJC=.\\B%](V53;
+MJ6R^5WAJ@1\
+>P($7E)0)FF*IG+M6L+P4=)[685=J#5"MF1$Z&
+MA0M %").A0")^GE4JHKG/6]TR4HJJ![R!J]CB2T"*$T-F\U:$@'&HC6;6>5T
+MJ:&X,F!A7#7[)-F;R+,*Y-%:O]V$E\WLRV-):;+WPAU2[]4HSYTJ3UDW?)N(
+M]=\./APD9XR9 -HK5C>LZ>H9@=4RBCTHU?D:"\_W>&V IGZ>3-Y1Y(76A[ A
+M]E[*4"2LP3MK1H_PO,3$+U#!0+4_F"QSLF981. /-.R"2LP]UL9(A1I+A94)
+M7@Y^?VI0)[!86@2?-MH95MBK3_+CGQ0FEV=7LUG'")*]2D*!'TY=\.%K-/-L
+MUG"2JL7"Z0\IS@1!@)D)EH7X]7B#GP:2;Y  "">$ +6 TL7B">B $D:S@J-O
+M\O=9EW.:N6!YBXM3,)-9GO .[3)(;YA!^L.69I"VT1Y?6Y12RE:NAP)>Z>-[
+M5Z-@"$0>B@D7*D'#L+%,P?/+)3%2E"'9TE=6YJ)B[+6O!AV73@P>%7O9?C_X
+MQCJ;L>(/DG^Z,3;CX6!>3.5,8?
+7E>%0);HD,#
+M)%P(6&]8@ZV\
+=#S>8>R2DR-77MBZ#\>>6O;D&,AV5K$&P'
+M1I7:A'L_J\79"(MHC+ DXI.5+^T>P9-F]DFB&U/J/,%*L/6QQN7/60[4^=D2
+M5P&4AQ)(FM4*5[(,?8.]6>A&AU8T)N)
+
+M]0&Z
+QXSQ8,B.!SG
+MKAKJID+KQ^T46B^1L80V];9)K.@@_0*(& C$ID3)>&0XK%:T8@PQZ7R$B5IM
+MP OLP^IIQ\1!?#;:TQ$@NTI"%_,7=(FIF@&SM @=Y/+]LDNJ=F8+)#8$,=68
+MR8"ZKN, .F$^N'RGM=Z0 3S>3@8P,=UBFN0W!%YY"22&E>4OR5[[:KS@@UNZ
+M>ZF-,CG'0PX)[>6F P^B.G5%-]9H&W10
+=Z7WB.8ASJF&EZ@QY
+MP)-=Q/L;K^R2KE(3#U+[YYIJ
+_CJIM>&18Q Y1C.>9N.1V!N\*')_R-YE]JKA-*Z*N"4\M
+:SRPOZUHOX@!YJ@F>$
+M8W*LY&\@^%?L@!4FJKU&+\6MRPQ@.[EH[LQH[LPHSE.#]K4;& [\WA7D,N.^
+M'FA)(2]MF!>.1QZKO"X7ZP.VA&QZ#W'7*,U'G%57/W8_]0-#UUD2KVN&1(S4
+MW$2X""9CW;H>-M3I9AY!^"BE(:05
+.B[3CS-B9-:Y/R5]+$ME5GC>J)KA+HZ%XZ
+M'(Q\%.^WFHICE0ZW'2:
+MJK[]"T]7GP%7ATID#
+MU*^#,L-*XB;.I6*@.BZ'\B 3%KIT2G>,]9>MJ
+
+%^6T28U#C'
+M5SKTR_SFA @2JK$"G8QZ
+BR9)LDGJ=\A11/,4T%
+M+M80MAC]3JDKS88H7^K;@E=&R4+_DV^B#C>51.O4T9-TRAR]F>/TMOC
+:PDQP13L
+M9._^QJSVP<>&NZOQ8X H=K ,M\L87VPA8PR;0[C.]VOSNQ $7-B=!B
+X@O5H?]OU/%/A
+IK>:=N.A8G!
+M^/GVPE0Z\\S]SY)W@KF39Z%XC1%X9 %VX#1_P=(2-CTES6(+K
+-./K(;>
+M_S!&ZAI9C#$M688S,CQM=[M*S@]W"6F2QWO3?5!O]F9L8:(&:S6;&+(.YV\
+MVZQJN 8K7^B0Z[C##6H(4EU$
+JJ4ZF78.000TEG0Y8PV1,
+MNNV*,,Q)+)IS+OLA7(KV@*TM+),2SK!",1X-B*9P-
+/0\0U:O
+
+*:"6[K@K[!VC)$.UHJIFLWVYR9T]_.8:Y
+MV$*&&4^
+AP_)O7S)YROKRR\,=7]IOA?BX!F_49Z7AD^RV!V!/()"HC
+MCS3F&?97Q9F/S"ZV$S
+*;?5!HHB8I#MN T
+MGWS$&DXD9O416Q WY*KKP[=21U;76G#+,Q")@2?43UWS
+*IOW.A.EU[!M:9FHN7AHXAKCF"L+;+/J--8\
+.;H
+7'' H>U \( \(BDDD"/1
+M%L[PH7"SA;@NULCR($=3? _3JOJ=:^=JA6WZ K 1JS?8,NBX!A$
+?]D7YPFE,V5BWL:SH@KJ?Z8P%'K3,F)PE*-"=(*^7.:77 E&R&+XE:A0>
+M';K@@5('3$QHR@6(;=T1U&_%EB+'!4RC2IO:(3895B(9
+J=J0R/&2RI&B 4"\P6FA%VHV@!CX)JZ34SA,V4EDV\=ET76VBH^
+M@DRH1_4UNFAZK42K*>@IK !CR;]J,)Z2-]+ 5:$]#ON^Z+A0!?:K\1!/N1Q"
+M=XBEI!NJQW
+D ^'R =WW
+0@F;D=BC7 @+,&AI_7
+MXG%5'PFK &'?-F!\]+LH[V#N_WJU=&\JK4@$IL2LR/(560":W6N5(M)^VR@7
+MC/UIE%"=8:Q5//%Q]NYGG%CW7#OG2!0Q@522PO^^LLN$'7\XG3[W^9[/,OA!
+M\D5$O7(&4E*ZB>**??_]= 9!L^;V;U.&S&]Y3 TIBY\\A!N=RIVJ%56U[F^G
+MJO7!.JY_S8".ZET#RK^H#F7B'
+3O
+MB./7"K9@ &/KX-=:XQN&)2L@
+40,.:LDW8QA N(+K
+
+8?@/4\]:
+M)'1SK>G+*B^:8G\ ^J)09^A
+MD#J9;G=C"( ,VAQIEYK"7*N!^XQ'IXDYZ=IP#7>,DLO&I
+M1[[%?(K'/AZY?,K%-!_.8B)T4':1ZJ4NI>0F*Y-X%U)?SGW"NL:
+0FF EVO5B&!B*18:=[/@ LJ*P9'!
+W6!("! _Q6YA&@LV[2T$$0DV
+M-JR1AY>H0N0(!(PT/J^SB^ L(.E64RH09@IFYSW3KB1MK+,\K"GAVHJ;)?/O
+M3+.H:?9@.TTS1 _2/>=.LX_7AD?
+TD
+L
+F\ TFWG)[7-U!UI,OJ6YJ9=;20E&9A('!7(D-(KO(UHV]
+M0
+D_EG>> !+#L;M7-IM1*BA]KI4QX,RNLY[/)+QV9=9=Z:>8RSO
+MI%?QZ50/Y>40->]?@S[TC@G8&
+12W(%
+MM?A-PLV^[3(]OV&AMXV6+OJF289LG=2;L 6L"FDHU(^'^G#QRWZ3*P
+C4Y8E!%JWI,
+7K75C5G^V(X70M
+O ?VK:TR_'H?MR[W/9[$Q
+MYK1U'!:U\%V6ZTW\>P^WT[\W 7J?:T/K5-+T7(7R*Y9W8)SI147X-HOD&,[F
+M# X,-P[R\J*Z9BT]$9!".==1>9F7M3H7PS[#^5)35$YE%*-\/+H ;;*IT(F#
+M[4J9.G6%!2Y :KY=5A=X&7TI_OM^%17Y@;PP4AIR&
+6ME:@ZO+ZHX>WG9=77)%6=V-BK
+\^:K-6\F_6
+Q9EW5N;'ZP(^[K$O?WVTG
+
+M@CHQS6:_?[VZVT_-9[S(!1462!3;/J:!I%RC!MJV7"7I]K8+=2GSQ'4%WU]J
+M&&QR4?7S;R(Y-_A2_1 MQ#99T_TV=-Q"/B,LX8:S!7.C ' QBBY_@7]3*1V
+M/>S)*=0]*81)PHKR+/QV+&$]36#*ZQI)R>K4>4B>^,8UG*&N0 #DC"059BFR
+MHD!IAKJ#GVT)7%[Z70
+T[
+9QS>TDC[PX+$1U  6L_4OYGOA C"6WOA/+WN"5?6:+10-Q)
+M^]F\25'$GIR TT8CQANCU[XD.I,TJA8U_>WF%-5+[1.==>1L0.-XOLI+KC"H
+MZHV!$&6R&)';VMKT2M
+E^[ BMIV3!
+MYS@Z]%)2\ .TX%9.K'O_=6X>S$G1#61Q@&!%56[F8.3R" 6@;8O2S
+OE)P*5SY6A1.I4"\G7:O
+MHD^W?T14#HNO32OG^LO[0,^D(I!?:%IAIJ
+R,M:?QB%)$(D%5
+MRIR&
+*
+3
+_ ,RCP2. D'ZANQ"TGL#5I4M$ 0L
+M>.2#!YOTVF?W7KP]_A=\^
+?#IZOV[RP]A2(:WHP
+?![%W7-R?4\^>RN23'@&3:C*
+MEYK/%Y;\E/Q,/&JHI 0A8$ENN60RX4R0+W7$OY"13#KD6@@R=C"#81K03Y!V
+M*JLO)HU-LH",O7]'".9+FEBBR2(;!"X151Y>IEITE)[3U&IJESE05 I1"S1/
+M@@;TV[A7&"R$DY@5
+3YS .B?K]/
+MO70KI-1N,JBLG]-2N)G-.6-Y:S*=8$V86:OYM+!PJW0VA!DK!'HIY#\%$WS&
+M(?5:V-892+NALZEAF9Z#?6 9F)PE
+Z
+=C@AK$+;Z.1[NN":M[ K7L14F5+
+)
+M82U'>*!TYJL1$(X7BC&J/QZDO@JQ#G*=@ZNHZW[X.5!;:"Z93$EICC3L7=)M
+M(]OV"P/I[_+*KQ,FDD*L>JT"5QK[@-M=>CARL\3MN&JW+E
+CV^*IV-L>
+9OZ;'!^ZN
+(-IH:L.DEP(YVH06%V@488V-4ML
+M_4Q/)(H9]][-(60;RB
+L)Q;)FX$,^;F'K(IZ)I4JZBD4'Y5QJG*
+M&)
+2#QMT4U 2[1-#$4:))78?]]+6DS\D!PIM3HS6L62>0_/H
+FI$$\J58(D&!-4(11P@WW?M!Z-/Z,\5>A?=$4:P(BC&2A.)?D\HB[KM
+M9KO=:C5/&L?K89)@@X
+G ;3KH%:[>]3J-D]0_PI=6!2.1C0FZZ%B
+MOI1T.M/HI_!G9*/.!>>$,;)$EY1C'E+,T+UC_ L:\K"!^HRA.Q.F@*8B\I%$
+MC1254?YY;'C#4''5\XSX5/MB+%E#R"FP:W8"U]!;M>R:ZQ+-%XINM'[JN+:M
+MX.^KC_?AC,38A\'6H.$E:J>7-*YU>GH:V&^?FT+WD7YNN\[F*%A]"4T5[2K;
+MU4
+W
+MSZ,+KJE>#OE$R-BF@4WM!M1W:%;D'0 ]E ':'-AU-3#'*:>F[4>XW&A.%IKP
+MB$0.Q-"O1*VEXP@Q$;ZBWMQYV 
+4XSGYA&V \*T
+,J)6@],;#O88B
+MP= 8,*S4S>1>B_!S?T$+Z2@ 4C']]0[/TX19G'=6]#=&^*%=/641QX+;KOM7
+M:;XO03DC^DVK;X#G5&-FD0;%>>3'EA@V14+(C8]!1.AJQ.##RT#!Q
+
+Z!V94@5/A>LR
+M"R [M@)Z\+8JY%Q(N\G:76L@$IA%RX&(2K)]!:H"\I>4D>ND:-[+CJN U@@O
+MAA%,+CJAJU?>MW#,!:F 
+FW9$WS8FE P&L*;.)]>P
+N%_&8U%X.FX%59"6+V(BI]#%!RF>] R>TQSSDJ\#
+M.1#/9%]\L;X,-Y"Q#!UJZAD6M+Q7,1,IXG*>3MJY*.Y7"0G3M.=!G3&'$M[,
+MCYX';_Z) JIB;AK:Y&*MTVXHN"8+?
+PP]L=\%
+?9O2\HTU)^SH:Q/VMAR=;]$YH;\VOL()^G:Q
+M6[Z?4WE2+Y4Y)J)3>UHOM9O69"JRTZFGR"V?TZE]5R^UV:ZI$WM41[&OF*Y.
+M^W$=M:_;N$YHS3:>5[Q@I[J6&U&FJ>P4UVPSRO6G4[WOFC76N^-R.]&M&HO>
+M
+&ULS9QA;]LV$(:_%^A_N'E?-J"VXP0M%J-IX3G)$"QI@L;=
+MA@5#(
+VSB!9R1D]:*1*W/G]Z^^?A3NPVG
+MYQ=?H WW
+$K"8@7
+M$0B]*"8"?E_08-(_/#@\[/4.?NM\R(
+AUY9G
+M7WY:?IHFHOU([[_DOCZ%%@5"X0CU4SL;UE:[VKW#]E&OLXPFK4\J87IVO#$)
+M+N46: ]]P0-2DE@=UME;Z?AX-9?CR3(F;$)2Y2=M[J>C[@69)JJ*/2T9$;\S
+MXP_=":&*D$.UT58;JL*?Y0_?AUSB/AA'L?#\>#U?H$X1%]E.;>*D90CJKA>D
+MQ@V$OZ;E"3_3D9L[_*
+&BL(DW'#0>_!^/ 6*8B26ZI
+M[B:L_>UVE]=$*&],D(@OA,2KRD>K_7S2RG"7:?_WL?N
+9"KU^^&]"GW%ZIO1K)Z6Y+78QH"V%@XWS[F@NNV#A*EF3 H
+M96
+C)0:3B300I?]
+2U&_)'M!7X^_#5@
+M;[!C@OYY&!KRFY(U :_2 !>@$N'"CFV@#'4[%XB8ZXN":W$C^ -E?L5KVR*-
+MUP!\D3$3]1MCT= WZM;$?W)U)]')LN$V02U6RCJA@A_$=KCA4>P%_])Y]1L]
+M9H77T IF4Z9&6!N)U@8&U9J:(,D$,A7FS9OZ;)0U@+47QQ5]RJ @7A7@UV.:
+M6L]G*IQO'W-:S;>E@P2N_G]>*>-PBE_GVDH^RV+=0%1+;(.;>\XJWC3
+16.CE
+M8.I=%W$]G=I/',H4&L+8PA3?-=(%ZUVJ2'C+-)#/ TDBT)F
+UCL
+-EI@QOE,47YT\.$@(5WM>7HG8\ FV6K=*1>AONTR\L9V
+E]&)D.GE9'/R6$.YW2[3L57M*6\5V??;VY=\DE
+M9>0B)J'5;? J:J^Q6[;-VG3,4U1M7;.1X:4Z1Z4%G;?F]D'V5ZF%K$R63;BF
+M7C36!2RB]LSSYLFLBP1QE.UYGGZE.[[K)3"JK&'@1='U]#;F_H_!DEIUF85(
+M \UE;XU;#-ZWE2R%D3I(BP.?@I:'.Y7 K55>J/ZU-0#53&"W0M[@*0\]:K4J
+MMRRZ0?A+S/"R4:ZX%RG6Q'F2 H?TNDHO0WQG_>B0\S#D3)
+_E:UB_787!T-O3F,OT+)#>W:+
+M8YN:^)
+2I,,T7P-LV^E-
+M1M@'T*PL>201X-]7LJT6@R%FM]M$7/ AZQR=]SRR+,GFXN,JH>@9A"2
+$@JS&),.8.NMP;I?;Q\_^[B.]]'5S>#>^2CN5*I
+M[ 3!
+:#KM5'8ZIR&G>89ZMVAZ\P+0V.2P*8I
+M3]>"S.8*_1#]B#*K*\X84 IK=$,89A'!%(ULQ#^A 8L:J$
+*6&?.^9M8H)'[]\A_=)Y9#(K[7HF&T4R5A-!&US,=+C-=F"-O$V;U8[1
+MLIV9A.?GYT%VM%Q?DJK:NH$P^//N=A3-(
+D(S-/MSS*4E]#%MI;P_SR;37?%/EARV^'C96,O4O39)Y5P2D,88K,YZ?A
+MH-3FC/,9A:Q#9?";9\U6H/"*,YZL V,17/%HD0!3]K/'XFNFB%H/V)2+)-/A
+MH2REG;F :=
+CK&D5JG^JR0)$DI>"C84),*W7.8RFK?ZH*2
+M :P4L!ABZ\8(^"9Z+W.B1;?E44F_/7$S7!(BW>IS$ ,Q+;;,%Y.
+X
+M2;$GHE([6$2V#?UU!V'Y)"AJ!"D6VI\?S?5P9ZVG@B>5V2I:X_6CYR(&T?5:
+MH8=20;C0E?0O#RVD#HZGIB:FYAA,00B(;_/D[ T[BUF/K!*RFM\ H#XW8* @
+MD?\)Q UOKP;RR#Y;A^Z&+$NX]3J$2V/&%,M)YDE/%F88I_G  51)6_+O"%(4
+M/(TT S Z^Q1+^3 =*1Y][JU(+?XUG#B$O8::@O8KG
+TW_:-$]H?N.5S^@9.MI=GV".(%B;$ZU4TQVP&]SBI-;?=;_MV
+MKX:[\SY^2(@%^7-#+W6=@-G3RF.C_H;B65V*6T8.XMM28+E]
+)9;GN3,\K?JQSF]=C&4;!^F5!130VFWGH#V"CE7K
+MCJ_TK/M8>EO&#F/
+UM,'3.SJ;9UD&:U$ OSU#&8 Q9Q
+MD7*1:
++=9_'1[)]P96SJ%_09
+I9G.%!_$H^#,QSW%\
+M"=H='Z[SW1%D(8=N0G[D4F'Z%TF/GS!7>W =\)8
+ZVF2
+M \8.HMRCQ/)T9WMIQ"F)B")L=J
+ ZVP=)!DE0R+T9V]HD
+\N @UD-R+%YW=I*VU RD7(#X>L@5?MQ'72'* G=G
+M2\D^EQ&V)F.BZCUT76WG(-!=$1:@._M&8X'-7WM&ZV3":U]2MXP
+EH.!V
+MZMK.T'4"8J9U_"KX4LWUZ))B=N1C*7M
+)2^NL'0  "GP!  X
+M     ( !     &0T-#(U.#-D.&LN:'1M4$L! A0#%     @ '8C(5BX+U+61
+M,@  "T4! !(              ( !V!T  &0T-#(U.#-D97@Q,# Q+FAT;5!+
+M 0(4 Q0    ( !V(R%;;\M1%_P,  !,0   1              "  9E0  !G
+M;V]G+3(P,C,P-C R+GAS9%!+ 0(4 Q0    ( !V(R%9 42"]P 4  .8S   5
+M              "  
+&UL4$L! A0#%     @ '8C(5FNC$?]R!0  ;S

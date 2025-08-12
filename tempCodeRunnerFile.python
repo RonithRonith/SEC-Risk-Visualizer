@@ -1,0 +1,116 @@
+from pyspark.sql import SparkSession
+from pyspark.ml.feature import Tokenizer, CountVectorizer
+from pyspark.sql.functions import udf, col
+from pyspark.sql.types import IntegerType, FloatType
+from textblob import TextBlob
+import os
+
+# Initialize Spark with MLlib support
+spark = SparkSession.builder \
+    .appName("SECRiskScoring") \
+    .config("spark.jars.packages", "org.apache.spark:spark-mllib_2.12:3.3.0") \
+    .getOrCreate()
+
+# Risk keyword weights (customize as needed)
+RISK_KEYWORDS = {
+    "litigation": 3, "lawsuit": 3, "breach": 4, "cybersecurity": 4,
+    "fraud": 5, "regulation": 3, "compliance": 3, "debt": 2,
+    "competition": 2, "pandemic": 4, "recession": 3, "default": 5
+}
+
+# 1. Load parsed filings
+def load_filings(spark, input_dir):
+    from pyspark.sql.types import StructType, StructField, StringType
+    
+    schema = StructType([
+        StructField("ticker", StringType()),
+        StructField("form", StringType()),
+        StructField("filing_date", StringType()),
+        StructField("file_path", StringType()),
+        StructField("content", StringType())
+    ])
+    
+    data = []
+    for root, _, files in os.walk(input_dir):
+        for file in files:
+            if file.endswith(".txt"):
+                path = os.path.join(root, file)
+                with open(path, "r", encoding="utf-8") as f:
+                    content = f.read()
+                parts = path.split(os.sep)
+                data.append((
+                    parts[-3],  # ticker
+                    parts[-2],  # form type
+                    file.split("_")[-1].replace(".txt", ""),  # date
+                    path,
+                    content
+                ))
+    
+    return spark.createDataFrame(data, schema=schema)
+
+# 2. Define scoring functions
+def keyword_score(text):
+    score = 0
+    text_lower = text.lower()
+    for word, weight in RISK_KEYWORDS.items():
+        score += text_lower.count(word) * weight
+    return min(50, score)  # Cap at 50 points
+
+def sentiment_score(text):
+    return float(TextBlob(text).sentiment.polarity)
+
+# Register UDFs
+keyword_score_udf = udf(keyword_score, FloatType())
+sentiment_score_udf = udf(sentiment_score, FloatType())
+
+# 3. Feature engineering pipeline
+def create_features(df):
+    # Tokenize text
+    tokenizer = Tokenizer(inputCol="content", outputCol="words")
+    words_df = tokenizer.transform(df)
+    
+    # Count risk keywords
+    cv = CountVectorizer(vocabulary=list(RISK_KEYWORDS.keys()), 
+                        inputCol="words", 
+                        outputCol="keyword_counts")
+    model = cv.fit(words_df)
+    return model.transform(words_df)
+
+# 4. Calculate final risk score
+def calculate_risk(df):
+    return df.withColumn("keyword_score", keyword_score_udf(col("content"))) \
+            .withColumn("sentiment_raw", sentiment_score_udf(col("content"))) \
+            .withColumn("sentiment_score", (1 - (col("sentiment_raw") + 1)/2) * 30) \
+            .withColumn("length_score", (length(col("content")) / 1000).cast(FloatType())) \
+            .withColumn("risk_score", 
+                col("keyword_score") + col("sentiment_score") + col("length_score")) \
+            .withColumn("risk_category",
+                when(col("risk_score") >= 80, "Very High")
+                .when(col("risk_score") >= 60, "High")
+                .when(col("risk_score") >= 40, "Moderate")
+                .when(col("risk_score") >= 20, "Low")
+                .otherwise("Very Low"))
+
+# Main execution
+if __name__ == "__main__":
+    INPUT_DIR = "C:/codes/Data_Analytics/sec_data_parsed"
+    OUTPUT_DIR = "C:/codes/Data_Analytics/risk_scores_spark"
+    
+    # Load and process data
+    filings_df = load_filings(spark, INPUT_DIR)
+    features_df = create_features(filings_df)
+    results_df = calculate_risk(features_df)
+    
+    # Select and save final columns
+    final_df = results_df.select(
+        "ticker", "form", "filing_date", "file_path",
+        "risk_score", "risk_category"
+    )
+    
+    final_df.write.mode("overwrite").csv(OUTPUT_DIR, header=True)
+    
+    # Show sample results
+    print("Risk scoring complete!")
+    final_df.show(5)
+    
+    spark.stop()

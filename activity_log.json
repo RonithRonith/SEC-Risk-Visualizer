@@ -1,0 +1,23 @@
+[
+    {
+        "timestamp": "2025-04-17 11:41:49",
+        "action": "encrypt",
+        "file": "C:\\Users\\Vipin\\Desktop\\AC Project\\sample_tests\\s3.txt",
+        "status": "success",
+        "details": ""
+    },
+    {
+        "timestamp": "2025-04-17 11:44:20",
+        "action": "password_fail",
+        "file": "C:\\Users\\Vipin\\Desktop\\AC Project\\sample_tests\\s3.txt.enc",
+        "status": "failure",
+        "details": "Attempt 1"
+    },
+    {
+        "timestamp": "2025-04-17 11:44:28",
+        "action": "decrypt",
+        "file": "C:\\Users\\Vipin\\Desktop\\AC Project\\sample_tests\\s3.txt.enc",
+        "status": "success",
+        "details": ""
+    }
+]

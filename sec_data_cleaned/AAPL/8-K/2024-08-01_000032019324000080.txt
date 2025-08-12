@@ -1,0 +1,4762 @@
+0000320193-24-000080.txt : 20240801
+
+0000320193-24-000080.hdr.sgml : 20240801
+
+20240801163026
+ACCESSION NUMBER:		0000320193-24-000080
+CONFORMED SUBMISSION TYPE:	8-K
+PUBLIC DOCUMENT COUNT:		16
+CONFORMED PERIOD OF REPORT:	20240801
+ITEM INFORMATION:		Results of Operations and Financial Condition
+ITEM INFORMATION:		Financial Statements and Exhibits
+FILED AS OF DATE:		20240801
+DATE AS OF CHANGE:		20240801
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Apple Inc.
+		CENTRAL INDEX KEY:			0000320193
+		STANDARD INDUSTRIAL CLASSIFICATION:	ELECTRONIC COMPUTERS [3571]
+		ORGANIZATION NAME:           	06 Technology
+		IRS NUMBER:				942404110
+		STATE OF INCORPORATION:			CA
+		FISCAL YEAR END:			0928
+
+	FILING VALUES:
+		FORM TYPE:		8-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-36743
+		FILM NUMBER:		241167232
+
+	BUSINESS ADDRESS:	
+		STREET 1:		ONE APPLE PARK WAY
+		CITY:			CUPERTINO
+		STATE:			CA
+		ZIP:			95014
+		BUSINESS PHONE:		(408) 996-1010
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE APPLE PARK WAY
+		CITY:			CUPERTINO
+		STATE:			CA
+		ZIP:			95014
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE INC
+		DATE OF NAME CHANGE:	20070109
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+
+8-K
+
+1
+
+aapl-20240801.htm
+
+8-K
+
+aapl-20240801
+
+false
+
+0000320193
+
+0000320193
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+us-gaap:CommonStockMember
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A0.000Notesdue2025Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A0.875NotesDue2025Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A1.625NotesDue2026Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A2.000NotesDue2027Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A1.375NotesDue2029Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A3.050NotesDue2029Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A0.500Notesdue2031Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A3.600NotesDue2042Member
+
+2024-08-01
+
+2024-08-01
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+Washington, D.C. 20549
+
+FORM 
+8-K
+
+CURRENT REPORT
+
+Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934
+
+August&#160;1, 2024
+
+Date of Report (Date of earliest event reported)
+
+Apple Inc.
+
+(Exact name of Registrant as specified in its charter)
+
+California
+
+&#160;
+
+001-36743
+
+&#160;
+
+94-2404110
+
+(State or other jurisdiction
+of incorporation)
+
+&#160;
+
+(Commission
+File Number)
+
+&#160;
+
+(I.R.S. Employer
+Identification No.)
+
+One Apple Park Way
+
+Cupertino
+, 
+California
+
+95014
+
+(Address of principal executive offices) (Zip Code)
+
+(
+408
+) 
+996-1010
+
+(Registrant&#8217;s telephone number, including area code)
+
+Not applicable
+
+(Former name or former address, if changed since last report.)
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the Registrant under any of the following provisions:
+
+&#9744;
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+&#9744;
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+&#9744;
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+&#9744;
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Securities registered pursuant to Section&#160;12(b)&#160;of the Act:
+
+Title of each class
+
+Trading symbol(s)
+
+Name of each exchange on which registered
+
+Common Stock, $0.00001 par value per share
+
+AAPL
+
+The Nasdaq Stock Market LLC
+
+0.000% Notes due 2025
+
+&#8212;
+
+The Nasdaq Stock Market LLC
+
+0.875% Notes due 2025
+
+&#8212;
+
+The Nasdaq Stock Market LLC
+
+1.625% Notes due 2026
+
+&#8212;
+
+The Nasdaq Stock Market LLC
+
+2.000% Notes due 2027
+
+&#8212;
+
+The Nasdaq Stock Market LLC
+
+1.375% Notes due 2029
+
+&#8212;
+
+The Nasdaq Stock Market LLC
+
+3.050% Notes due 2029
+
+&#8212;
+
+The Nasdaq Stock Market LLC
+
+0.500% Notes due 2031
+
+&#8212;
+
+The Nasdaq Stock Market LLC
+
+3.600% Notes due 2042
+
+&#8212;
+
+The Nasdaq Stock Market LLC
+
+Indicate by check mark whether the Registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter).
+
+Emerging growth company        
+
+&#9744;
+
+If an emerging growth company, indicate by check mark if the Registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.
+
+&#9744;
+
+Item 2.02&#160;&#160;&#160;&#160;Results of Operations and Financial Condition.
+
+On August&#160;1, 2024, Apple&#160;Inc. (&#8220;Apple&#8221;) issued a press release regarding Apple&#8217;s financial results for its third fiscal quarter ended June&#160;29, 2024. A copy of Apple&#8217;s press release is attached hereto as Exhibit&#160;99.1.
+
+The information contained in this Current Report shall not be deemed &#8220;filed&#8221; for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), or incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in such a filing.
+
+&#160;
+
+Item 9.01&#160;&#160;&#160;&#160;Financial Statements and Exhibits.
+
+(d)
+
+Exhibits.
+
+Exhibit
+Number
+
+Exhibit Description
+
+99.1
+
+Press release issued by Apple Inc. on 
+
+August
+
+1
+
+, 2024.
+
+104
+
+Inline XBRL for the cover page of this Current Report on Form 8-K.
+
+SIGNATURE
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+Date:
+
+August 1, 2024
+
+Apple Inc.
+
+By:
+
+/s/ Luca Maestri
+
+Luca Maestri
+
+Senior Vice President,
+Chief Financial Officer
+
+EX-99.1
+
+2
+
+a8-kex991q3202406292024.htm
+
+EX-99.1
+
+Document
+
+Exhibit 99.1
+
+Apple reports third quarter results
+
+June quarter records for Revenue and EPS
+
+Services revenue reaches new all-time high
+
+CUPERTINO, CALIFORNIA &#8212; Apple
+
+&#174;
+
+ today announced financial results for its fiscal 2024 third quarter ended June 29, 2024. The Company posted quarterly revenue of $85.8 billion, up 5 percent year over year, and quarterly earnings per diluted share of $1.40, up 11 percent year over year.
+
+&#8220;Today Apple is reporting a new June quarter revenue record of $85.8 billion, up 5 percent from a year ago,&#8221; said Tim Cook, Apple&#8217;s CEO. &#8220;During the quarter, we were excited to announce incredible updates to our software platforms at our Worldwide Developers Conference, including Apple Intelligence, a breakthrough personal intelligence system that puts powerful, private generative AI models at the core of iPhone, iPad, and Mac. We very much look forward to sharing these tools with our users, and we continue to invest significantly in the innovations that will enrich our customers&#8217; lives, while leading with the values that drive our work.&#8221;
+
+&#8220;During the quarter, our record business performance generated EPS growth of 11 percent and nearly $29 billion in operating cash flow, allowing us to return over $32 billion to shareholders,&#8221; said Luca Maestri, Apple&#8217;s CFO. &#8220;We are also very pleased that our installed base of active devices reached a new all-time high in all geographic segments, thanks to very high levels of customer satisfaction and loyalty.&#8221;
+
+Apple&#8217;s board of directors has declared a cash dividend of $0.25 per share of the Company&#8217;s common stock. The dividend is payable on August 15, 2024 to shareholders of record as of the close of business on August 12, 2024.
+
+Apple will provide live streaming of its Q3 2024 financial results conference call beginning at 2&#58;00 p.m. PT on August 1, 2024 at apple.com&#47;investor&#47;earnings-call. The webcast will be available for replay for approximately two weeks thereafter.
+
+Apple periodically provides information for investors on its corporate website, apple.com, and its investor relations website, investor.apple.com. This includes press releases and other information about financial performance, reports filed or furnished with the SEC, information on corporate governance, and details related to its annual meeting of shareholders.
+
+This press release contains forward-looking statements, within the meaning of the Private Securities Litigation Reform Act of 1995. These forward-looking statements include without limitation those about payment of the Company&#8217;s quarterly dividend and future business plans. These statements involve risks and uncertainties, and actual results may differ materially from any future results expressed or implied by the forward-looking statements. Risks and uncertainties include without limitation&#58; effects of global and regional economic conditions, including as a result of government policies, war, terrorism, natural disasters, and public health issues&#59; risks relating to the design, manufacture, introduction, and transition of products and services in highly competitive and rapidly changing markets, including from reliance on third parties for components, technology, manufacturing, applications, and content&#59; risks relating to information technology system failures, network disruptions, and failure to protect, loss of, or unauthorized access to, or release of, data&#59; and effects of unfavorable legal proceedings, government investigations, and complex and changing laws and regulations. More information on these risks and other potential factors that could affect the Company&#8217;s business, reputation, results of operations, financial condition, and stock price is included in the Company&#8217;s filings with the SEC, including in the &#8220;Risk Factors&#8221; and &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8221; sections of the Company&#8217;s most recently filed periodic reports on Form 10-K and Form 10-Q and subsequent filings. The Company assumes no obligation to update any forward-looking statements, which speak only as of the date they are made.
+
+Apple revolutionized personal technology with the introduction of the Macintosh in 1984. Today, Apple leads the world in innovation with iPhone, iPad, Mac, AirPods, Apple Watch, and Apple Vision Pro. Apple&#8217;s six software platforms &#8212; iOS, iPadOS, macOS, watchOS, visionOS, and tvOS &#8212; provide seamless experiences across all Apple devices and empower people with breakthrough services including the App Store, Apple Music, Apple Pay, iCloud, and Apple TV+. Apple&#8217;s more than 150,000 employees are dedicated to making the best products on earth and to leaving the world better than we found it.
+
+Press Contact&#58;
+
+Josh Rosenstock
+
+Apple
+
+jrosenstock&#64;apple.com
+
+(408) 862-1142
+
+Investor Relations Contact&#58;
+
+Suhasini Chandramouli
+
+Apple
+
+suhasini&#64;apple.com
+
+(408) 974-3123
+
+NOTE TO EDITORS&#58; For additional information visit Apple Newsroom (www.apple.com&#47;newsroom), or email Apple&#8217;s Media Helpline at media.help&#64;apple.com.
+
+&#169; 2024 Apple Inc. All rights reserved. Apple and the Apple logo are trademarks of Apple. Other company and product names may be trademarks of their respective owners.
+
+Apple Inc.
+
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (Unaudited)
+
+(In millions, except number of shares, which are reflected in thousands, and per-share amounts)
+
+Three Months Ended
+
+Nine Months Ended
+
+June 29,
+2024
+
+July 1,
+2023
+
+June 29,
+2024
+
+July 1,
+2023
+
+Net sales&#58;
+
+&#160;&#160;&#160;Products
+
+$
+
+61,564&#160;
+
+$
+
+60,584&#160;
+
+$
+
+224,908&#160;
+
+$
+
+230,901&#160;
+
+&#160;&#160;&#160;Services
+
+24,213&#160;
+
+21,213&#160;
+
+71,197&#160;
+
+62,886&#160;
+
+Total net sales 
+
+(1)
+
+85,777&#160;
+
+81,797&#160;
+
+296,105&#160;
+
+293,787&#160;
+
+Cost of sales&#58;
+
+&#160;&#160;&#160;Products
+
+39,803&#160;
+
+39,136&#160;
+
+140,667&#160;
+
+146,696&#160;
+
+&#160;&#160;&#160;Services
+
+6,296&#160;
+
+6,248&#160;
+
+18,634&#160;
+
+18,370&#160;
+
+Total cost of sales
+
+46,099&#160;
+
+45,384&#160;
+
+159,301&#160;
+
+165,066&#160;
+
+Gross margin
+
+39,678&#160;
+
+36,413&#160;
+
+136,804&#160;
+
+128,721&#160;
+
+Operating expenses&#58;
+
+Research and development
+
+8,006&#160;
+
+7,442&#160;
+
+23,605&#160;
+
+22,608&#160;
+
+Selling, general and administrative
+
+6,320&#160;
+
+5,973&#160;
+
+19,574&#160;
+
+18,781&#160;
+
+Total operating expenses
+
+14,326&#160;
+
+13,415&#160;
+
+43,179&#160;
+
+41,389&#160;
+
+Operating income
+
+25,352&#160;
+
+22,998&#160;
+
+93,625&#160;
+
+87,332&#160;
+
+Other income&#47;(expense), net
+
+142&#160;
+
+(265)
+
+250&#160;
+
+(594)
+
+Income before provision for income taxes
+
+25,494&#160;
+
+22,733&#160;
+
+93,875&#160;
+
+86,738&#160;
+
+Provision for income taxes
+
+4,046&#160;
+
+2,852&#160;
+
+14,875&#160;
+
+12,699&#160;
+
+Net income
+
+$
+
+21,448&#160;
+
+$
+
+19,881&#160;
+
+$
+
+79,000&#160;
+
+$
+
+74,039&#160;
+
+Earnings per share&#58;
+
+Basic
+
+$
+
+1.40&#160;
+
+$
+
+1.27&#160;
+
+$
+
+5.13&#160;
+
+$
+
+4.69&#160;
+
+Diluted
+
+$
+
+1.40&#160;
+
+$
+
+1.26&#160;
+
+$
+
+5.11&#160;
+
+$
+
+4.67&#160;
+
+Shares used in computing earnings per share&#58;
+
+Basic
+
+15,287,521&#160;
+
+15,697,614&#160;
+
+15,401,047&#160;
+
+15,792,497&#160;
+
+Diluted
+
+15,348,175&#160;
+
+15,775,021&#160;
+
+15,463,175&#160;
+
+15,859,263&#160;
+
+(1)
+
+&#160;Net sales by reportable segment&#58;
+
+Americas
+
+$
+
+37,678&#160;
+
+$
+
+35,383&#160;
+
+$
+
+125,381&#160;
+
+$
+
+122,445&#160;
+
+Europe
+
+21,884&#160;
+
+20,205&#160;
+
+76,404&#160;
+
+71,831&#160;
+
+Greater China
+
+14,728&#160;
+
+15,758&#160;
+
+51,919&#160;
+
+57,475&#160;
+
+Japan
+
+5,097&#160;
+
+4,821&#160;
+
+19,126&#160;
+
+18,752&#160;
+
+Rest of Asia Pacific
+
+6,390&#160;
+
+5,630&#160;
+
+23,275&#160;
+
+23,284&#160;
+
+Total net sales
+
+$
+
+85,777&#160;
+
+$
+
+81,797&#160;
+
+$
+
+296,105&#160;
+
+$
+
+293,787&#160;
+
+(1)
+
+&#160;Net sales by category&#58;
+
+iPhone
+
+$
+
+39,296&#160;
+
+$
+
+39,669&#160;
+
+$
+
+154,961&#160;
+
+$
+
+156,778&#160;
+
+Mac
+
+7,009&#160;
+
+6,840&#160;
+
+22,240&#160;
+
+21,743&#160;
+
+iPad
+
+7,162&#160;
+
+5,791&#160;
+
+19,744&#160;
+
+21,857&#160;
+
+Wearables, Home and Accessories
+
+8,097&#160;
+
+8,284&#160;
+
+27,963&#160;
+
+30,523&#160;
+
+Services
+
+24,213&#160;
+
+21,213&#160;
+
+71,197&#160;
+
+62,886&#160;
+
+Total net sales
+
+$
+
+85,777&#160;
+
+$
+
+81,797&#160;
+
+$
+
+296,105&#160;
+
+$
+
+293,787&#160;
+
+Apple Inc.
+
+CONDENSED CONSOLIDATED BALANCE SHEETS (Unaudited)
+
+(In millions, except number of shares, which are reflected in thousands, and par value)
+
+June 29,
+2024
+
+September 30,
+2023
+
+ASSETS&#58;
+
+Current assets&#58;
+
+Cash and cash equivalents
+
+$
+
+25,565&#160;
+
+$
+
+29,965&#160;
+
+Marketable securities
+
+36,236&#160;
+
+31,590&#160;
+
+Accounts receivable, net
+
+22,795&#160;
+
+29,508&#160;
+
+Vendor non-trade receivables
+
+20,377&#160;
+
+31,477&#160;
+
+Inventories
+
+6,165&#160;
+
+6,331&#160;
+
+Other current assets
+
+14,297&#160;
+
+14,695&#160;
+
+Total current assets
+
+125,435&#160;
+
+143,566&#160;
+
+Non-current assets&#58;
+
+Marketable securities
+
+91,240&#160;
+
+100,544&#160;
+
+Property, plant and equipment, net
+
+44,502&#160;
+
+43,715&#160;
+
+Other non-current assets
+
+70,435&#160;
+
+64,758&#160;
+
+Total non-current assets
+
+206,177&#160;
+
+209,017&#160;
+
+Total assets
+
+$
+
+331,612&#160;
+
+$
+
+352,583&#160;
+
+LIABILITIES AND SHAREHOLDERS&#8217; EQUITY&#58;
+
+Current liabilities&#58;
+
+Accounts payable
+
+$
+
+47,574&#160;
+
+$
+
+62,611&#160;
+
+Other current liabilities
+
+60,889&#160;
+
+58,829&#160;
+
+Deferred revenue
+
+8,053&#160;
+
+8,061&#160;
+
+Commercial paper
+
+2,994&#160;
+
+5,985&#160;
+
+Term debt
+
+12,114&#160;
+
+9,822&#160;
+
+Total current liabilities
+
+131,624&#160;
+
+145,308&#160;
+
+Non-current liabilities&#58;
+
+Term debt
+
+86,196&#160;
+
+95,281&#160;
+
+Other non-current liabilities
+
+47,084&#160;
+
+49,848&#160;
+
+Total non-current liabilities
+
+133,280&#160;
+
+145,129&#160;
+
+Total liabilities
+
+264,904&#160;
+
+290,437&#160;
+
+Commitments and contingencies
+
+Shareholders&#8217; equity&#58;
+
+Common stock and additional paid-in capital, $0.00001 par value&#58; 50,400,000 shares authorized&#59; 15,222,259 and 15,550,061 shares issued and outstanding, respectively
+
+79,850&#160;
+
+73,812&#160;
+
+Accumulated deficit
+
+(4,726)
+
+(214)
+
+Accumulated other comprehensive loss
+
+(8,416)
+
+(11,452)
+
+Total shareholders&#8217; equity
+
+66,708&#160;
+
+62,146&#160;
+
+Total liabilities and shareholders&#8217; equity
+
+$
+
+331,612&#160;
+
+$
+
+352,583&#160;
+
+Apple Inc.
+
+CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS (Unaudited)
+
+(In millions)
+
+Nine Months Ended
+
+June 29,
+2024
+
+July 1,
+2023
+
+Cash, cash equivalents and restricted cash, beginning balances
+
+$
+
+30,737&#160;
+
+$
+
+24,977&#160;
+
+Operating activities&#58;
+
+Net income
+
+79,000&#160;
+
+74,039&#160;
+
+Adjustments to reconcile net income to cash generated by operating activities&#58;
+
+Depreciation and amortization
+
+8,534&#160;
+
+8,866&#160;
+
+Share-based compensation expense
+
+8,830&#160;
+
+8,208&#160;
+
+Other
+
+(1,964)
+
+(1,651)
+
+Changes in operating assets and liabilities&#58;
+
+Accounts receivable, net
+
+6,697&#160;
+
+7,609&#160;
+
+Vendor non-trade receivables
+
+11,100&#160;
+
+13,111&#160;
+
+Inventories
+
+41&#160;
+
+(2,570)
+
+Other current and non-current assets
+
+(5,626)
+
+(4,863)
+
+Accounts payable
+
+(15,171)
+
+(16,790)
+
+Other current and non-current liabilities
+
+2&#160;
+
+2,986&#160;
+
+Cash generated by operating activities
+
+91,443&#160;
+
+88,945&#160;
+
+Investing activities&#58;
+
+Purchases of marketable securities
+
+(38,074)
+
+(20,956)
+
+Proceeds from maturities of marketable securities
+
+39,838&#160;
+
+27,857&#160;
+
+Proceeds from sales of marketable securities
+
+7,382&#160;
+
+3,959&#160;
+
+Payments for acquisition of property, plant and equipment
+
+(6,539)
+
+(8,796)
+
+Other
+
+(1,117)
+
+(753)
+
+Cash generated by investing activities
+
+1,490&#160;
+
+1,311&#160;
+
+Financing activities&#58;
+
+Payments for taxes related to net share settlement of equity awards
+
+(5,163)
+
+(5,119)
+
+Payments for dividends and dividend equivalents
+
+(11,430)
+
+(11,267)
+
+Repurchases of common stock
+
+(69,866)
+
+(56,547)
+
+Proceeds from issuance of term debt, net
+
+&#8212;&#160;
+
+5,228&#160;
+
+Repayments of term debt
+
+(7,400)
+
+(11,151)
+
+Repayments of commercial paper, net
+
+(2,985)
+
+(5,971)
+
+Other
+
+(191)
+
+(508)
+
+Cash used in financing activities
+
+(97,035)
+
+(85,335)
+
+Increase&#47;(Decrease) in cash, cash equivalents and restricted cash
+
+(4,102)
+
+4,921&#160;
+
+Cash, cash equivalents and restricted cash, ending balances
+
+$
+
+26,635&#160;
+
+$
+
+29,898&#160;
+
+Supplemental cash flow disclosure&#58;
+
+Cash paid for income taxes, net
+
+$
+
+19,230&#160;
+
+$
+
+7,020&#160;
+
+EX-101.SCH
+
+3
+
+aapl-20240801.xsd
+
+XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT
+
+0000001 - Document - Cover Page
+
+link:presentationLink
+
+link:calculationLink
+
+link:definitionLink
+
+EX-101.DEF
+
+4
+
+aapl-20240801_def.xml
+
+XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT
+
+EX-101.LAB
+
+5
+
+aapl-20240801_lab.xml
+
+XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT
+
+0.875% Notes due 2025
+
+0.875% Notes Due 2025 [Member]
+
+0.875% Notes Due 2025 [Member]
+
+Entity Information [Line Items]
+
+Entity Information [Line Items]
+
+Document Period End Date
+
+Document Period End Date
+
+2.000% Notes due 2027
+
+2.000% Notes Due 2027 [Member]
+
+2.000% Notes Due 2027 [Member]
+
+Common Stock, $0.00001 par value per share
+
+Common Stock [Member]
+
+Pre-commencement Tender Offer
+
+Pre-commencement Tender Offer
+
+Class of Stock [Domain]
+
+Class of Stock [Domain]
+
+Soliciting Material
+
+Soliciting Material
+
+City Area Code
+
+City Area Code
+
+Entity Address, Postal Zip Code
+
+Entity Address, Postal Zip Code
+
+1.375% Notes due 2029
+
+1.375% Notes Due 2029 [Member]
+
+1.375% Notes Due 2029 [Member]
+
+Entity Central Index Key
+
+Entity Central Index Key
+
+3.600% Notes due 2042
+
+3.600% Notes Due 2042 [Member]
+
+3.600% Notes Due 2042 [Member]
+
+Entity Address, City or Town
+
+Entity Address, City or Town
+
+Security Exchange Name
+
+Security Exchange Name
+
+Title of 12(b) Security
+
+Title of 12(b) Security
+
+Written Communications
+
+Written Communications
+
+Local Phone Number
+
+Local Phone Number
+
+Trading Symbol
+
+Trading Symbol
+
+0.000% Notes due 2025
+
+0.000% Notes due 2025 [Member]
+
+0.000% Notes due 2025 [Member]
+
+Entity Incorporation, State or Country Code
+
+Entity Incorporation, State or Country Code
+
+No Trading Symbol Flag
+
+No Trading Symbol Flag
+
+Entity Address, State or Province
+
+Entity Address, State or Province
+
+1.625% Notes due 2026
+
+1.625% Notes Due 2026 [Member]
+
+1.625% Notes Due 2026 [Member]
+
+Pre-commencement Issuer Tender Offer
+
+Pre-commencement Issuer Tender Offer
+
+3.050% Notes due 2029
+
+3.050% Notes Due 2029 [Member]
+
+3.050% Notes Due 2029 [Member]
+
+Cover [Abstract]
+
+Cover [Abstract]
+
+Entity Emerging Growth Company
+
+Entity Emerging Growth Company
+
+Document Type
+
+Document Type
+
+Amendment Flag
+
+Amendment Flag
+
+Class of Stock [Axis]
+
+Class of Stock [Axis]
+
+Entity File Number
+
+Entity File Number
+
+Entities [Table]
+
+Entities [Table]
+
+Entity Tax Identification Number
+
+Entity Tax Identification Number
+
+Entity Address, Address Line One
+
+Entity Address, Address Line One
+
+Entity Registrant Name
+
+Entity Registrant Name
+
+0.500% Notes due 2031
+
+0.500% Notes due 2031 [Member]
+
+0.500% Notes due 2031 [Member]
+
+EX-101.PRE
+
+6
+
+aapl-20240801_pre.xml
+
+XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT
+
+GRAPHIC
+
+7
+
+aapl-20240801_g1.jpg
+
+begin 644 aapl-20240801_g1.jpg
+M_]C_X  02D9)1@ ! 0$ 8 !@  #_VP!#  @&!@
+7J#A(6&AXB)BI*3E)66EYB9FJ*CI*6FIZBIJK*SM+6VM[BYNL+#Q,7&
+MQ\C)RM+3U-76U]C9VN'BX^3EYN?HZ>KQ\O/T]?;W^/GZ_\0 'P$  P$! 0$!
+M 0$! 0        $" P0%!@
+'EZ@H.$
+MA8:'B(F*DI.4E9:7F)F:HJ.DI::GJ*FJLK.TM;:WN+FZPL/$Q
+;GZ.GJ\O/T]?;W^/GZ_]H # ,!  (1 Q$ /P#W^BBB@ HH
+MHH *P_$_BW1_"&F_;=7NA$AX1!R[GT [UN5\J>.K?Q)\2/BC?6>GV=Q/#:S&
+MVA^4B.)5."Q/09.30!] >!/'-KX[L+N]L[2:WA@E\M3+C+\9SQ75US7@3PG!
+MX,\+6VDQL'E4;YI!_$YZ_A72T %%%% !1110 4444 4=8U:TT+2+K4[Z01VU
+MM&7=OZ?4U\J>,?C'XE\27LJV5Y+INGY(CAMVVL1ZLPYS7JW[1>I2VO@RPL8V
+M*I=W?[S'
++="N!+::Y=L,Y,
+>;6[,J8B%CO,;1./IZBOE?0-/&J^(-/L&.%N)TC/T)K[DTZPM]
+M+TZWLK6-8X84"*JC@ 4 6J*** "BBB@ HHHH \
+]>R44 ?'FC_  >\9ZO=>4=+
+M>T0'#27!"@?XUOZE^SYXJL[0S6T]I>.!DQ(Q!_#-?4E% 'R%H'P
+
+XML
+
+9
+
+R1.htm
+
+IDEA: XBRL DOCUMENT
+
+/* Do Not Remove This Comment */
+
+							function toggleNextSibling (e) {
+							if (e.nextSibling.style.display=='none') {
+							e.nextSibling.style.display='block';
+							} else { e.nextSibling.style.display='none'; }
+							}
+
+v3.24.2.u1
+
+Cover Page
+
+Aug. 01, 2024
+
+Entity Information [Line Items]
+
+&#160;
+
+Document Type
+
+8-K
+
+Document Period End Date
+
+Aug.  01,  2024
+
+Entity Registrant Name
+
+Apple Inc.
+
+Entity Incorporation, State or Country Code
+
+CA
+
+Entity File Number
+
+001-36743
+
+Entity Tax Identification Number
+
+94-2404110
+
+Entity Address, Address Line One
+
+One Apple Park Way
+
+Entity Address, City or Town
+
+Cupertino
+
+Entity Address, State or Province
+
+CA
+
+Entity Address, Postal Zip Code
+
+95014
+
+City Area Code
+
+408
+
+Local Phone Number
+
+996-1010
+
+Written Communications
+
+false
+
+Soliciting Material
+
+false
+
+Pre-commencement Tender Offer
+
+false
+
+Pre-commencement Issuer Tender Offer
+
+false
+
+Entity Emerging Growth Company
+
+false
+
+Amendment Flag
+
+false
+
+Entity Central Index Key
+
+0000320193
+
+Common Stock, $0.00001 par value per share
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+Common Stock, $0.00001 par value per share
+
+Trading Symbol
+
+AAPL
+
+Security Exchange Name
+
+NASDAQ
+
+0.000% Notes due 2025
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+0.000% Notes due 2025
+
+No Trading Symbol Flag
+
+true
+
+Security Exchange Name
+
+NASDAQ
+
+0.875% Notes due 2025
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+0.875% Notes due 2025
+
+No Trading Symbol Flag
+
+true
+
+Security Exchange Name
+
+NASDAQ
+
+1.625% Notes due 2026
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+1.625% Notes due 2026
+
+No Trading Symbol Flag
+
+true
+
+Security Exchange Name
+
+NASDAQ
+
+2.000% Notes due 2027
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+2.000% Notes due 2027
+
+No Trading Symbol Flag
+
+true
+
+Security Exchange Name
+
+NASDAQ
+
+1.375% Notes due 2029
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+1.375% Notes due 2029
+
+No Trading Symbol Flag
+
+true
+
+Security Exchange Name
+
+NASDAQ
+
+3.050% Notes due 2029
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+3.050% Notes due 2029
+
+No Trading Symbol Flag
+
+true
+
+Security Exchange Name
+
+NASDAQ
+
+0.500% Notes due 2031
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+0.500% Notes due 2031
+
+No Trading Symbol Flag
+
+true
+
+Security Exchange Name
+
+NASDAQ
+
+3.600% Notes due 2042
+
+&#160;
+
+Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+3.600% Notes due 2042
+
+No Trading Symbol Flag
+
+true
+
+Security Exchange Name
+
+NASDAQ
+
+X
+
+- Definition
+
+Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_AmendmentFlag
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Area code of city
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_CityAreaCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period.  The format of the date is YYYY-MM-DD.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_DocumentPeriodEndDate
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:dateItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_DocumentType
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:submissionTypeItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Address Line 1 such as Attn, Building Name, Street Name
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressAddressLine1
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the City or Town
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressCityOrTown
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Code for the postal or zip code
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressPostalZipCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the state or province.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressStateOrProvince
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:stateOrProvinceItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityCentralIndexKey
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:centralIndexKeyItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Indicate if registrant meets the emerging growth company criteria.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityEmergingGrowthCompany
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityFileNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:fileNumberItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Two-character EDGAR code representing the state or country of incorporation.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityIncorporationStateCountryCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:edgarStateCountryItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityInformationLineItems
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:stringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityRegistrantName
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityTaxIdentificationNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:employerIdItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Local phone number for entity.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_LocalPhoneNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true only for a security having no trading symbol.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_NoTradingSymbolFlag
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:trueItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 13e
+ -Subsection 4c
+
++ Details
+
+ Name:
+
+dei_PreCommencementIssuerTenderOffer
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 14d
+ -Subsection 2b
+
++ Details
+
+ Name:
+
+dei_PreCommencementTenderOffer
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Title of a 12(b) registered security.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b
+
++ Details
+
+ Name:
+
+dei_Security12bTitle
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:securityTitleItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the Exchange on which a security is registered.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection d1-1
+
++ Details
+
+ Name:
+
+dei_SecurityExchangeName
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:edgarExchangeCodeItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Section 14a
+ -Number 240
+ -Subsection 12
+
++ Details
+
+ Name:
+
+dei_SolicitingMaterial
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Trading symbol of an instrument as listed on an exchange.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_TradingSymbol
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:tradingSymbolItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Securities Act
+ -Number 230
+ -Section 425
+
++ Details
+
+ Name:
+
+dei_WrittenCommunications
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=us-gaap_CommonStockMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=aapl_A0.000Notesdue2025Member
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=aapl_A0.875NotesDue2025Member
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=aapl_A1.625NotesDue2026Member
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=aapl_A2.000NotesDue2027Member
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=aapl_A1.375NotesDue2029Member
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=aapl_A3.050NotesDue2029Member
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=aapl_A0.500Notesdue2031Member
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=aapl_A3.600NotesDue2042Member
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+EXCEL
+
+10
+
+Financial_Report.xlsx
+
+IDEA: XBRL DOCUMENT
+
+begin 644 Financial_Report.xlsx
+M4$L#!!0    ( ,N# 5D'04UB@0   +$    0    9&]C4')O
+QLOD&1#LD)^OCG!CVX>;QA&WPIG
+M*N*I#BV&5(_C(I(/ !47BK9.7:=N')=HI6-Y #OGD
+K7A.YNJQ
+J=0U[R;UEA_6\#MI7E!+ P04
+M    " #+@P%9Y^!50^\    K @  $0   &1O8U!R;W!S+V-O
+&ULS9)1
+M2\,P$,>_BN2]O:05T=#E9
+4GW$/09NC
+MWB-4G-^!1])6DX8)6(2%R%1CC301-?7QC+=FP8?/V,XP:P!;]-A1 E$*8&J:
+M&$YCV\ 5,,$(HT_?!;0+
+MW!=
+M(MT9S+^2DW0*N&*7R6_U>K-]9*KBU6W![PLNMA67-9?BX6-R_>%W%?:]=3OW
+MCXTO@JJ!7W>AO@!02P,$%     @ RX,!69E
+&UL[5I;
+V23;J;/ 0LZ?O.14?GZ#AY\^XN8NB&B)3R
+M>&#9+]O6N[
+!3+
+MUES@6QHO(];JM-O=5H1I;*$81V1@?5XL:$#05%%:;U\@M.4?,_@5RU2-9:,!
+M$U=!)KF(M/+Y;,7\VMX^9
+A(5M>5 TR
+M6'!VULS2 Y9>*?IUE!K9';O=05SP6.XYB1'^QL4$UFG2&98T1G*=D 4. #?$
+MT4Q0?*]!MHK@PI+27)#6SRFU4!H(FLB!]4>"(
+K;YH]
+M5Z%82=J$^!!&&N*
+KR2.FJW"$2M"/F(9
+M-AIRM1:!MG&IA&!:$L;1>$[2M!'\6:PUDSY@R.S-D77.UI$.$9)>-T(^8LZ+
+MD!&_'H8X2IKMHG%8!/V>7L-)P>B"RV;]N'Z&U3-L+([W1]072N0/)J
+G@*-Y;&O%"N@GL!_]':-\*K^(+
+M.7\N?
+AD6R4)RU3393>*
+M$IY"&V[I4_5*E=?EK[DHN#Q;Y.FOH70^+,_Y/%_GM,T+,T.W
+F)&Y
+M"M-2D&_#^>G%>!KB.=D$N7V85VWGV-'1^^?!4;"C[SR6'<>(\J(A[J&&F,_#
+M0X=Y>U^89Y7&4#04;6RL)"Q&MV"XU_$L%.!D8"V@!X.O40+R4E5@,5O& RN0
+MHGQ,C$7H
+77%_CT9+CVZ9EM6ZO*7
+9;'!51W/55OR
+ML+YJ/;053L_^6:W(GPP13A8+$DACE!>F2J+S&5.^YRM)Q%4XOT4SMA*7&+SC
+MYL=Q3E.X$G:V#P(RN;LYJ7IE,6>F\M\M# DL6XA9$N)-7>W5YYN
+TB42%(JP# 4A
+M%W+C[^^3:G>,U_HL@6V$5#)DU1?*0XG!/3-R0]A4)?.NVB8+A=OB5,V[&KXF
+M8$O#>FZ=+2?_VU[4/;07/4;SHYG@'K.'
+
+MYA,L0Z1^P7V*BH 1JV*^NJ]/^26
+ ,?-2K6J5D*Q$_
+M2P=\'Y(&8XQ;]#1?CQ1BK::QK
+,9FV-J/D3@H\W/[O#;#"Q([A[8N_ 5!+ P04
+M" #+@P%9^U/,'FT&   8*P  &    'AL+W=O
+YV.,+Y=
+D0M&HWI0FO0\QPEZ*8VSSO"R?F\BAI>\E$F
+LH0OKSINY]L;G^/Y0E9O](:7.9VS*9-_Y1.A]GI;E2A.65;$/$."
+MS:XZ(_?-VR"H!M1'_!VS9;&SC:I3>>#\L=JYC:XZ3N6()2R4E015+T]LS)*D
+M4E(^OFY$.]N_60W
+)L!7NU[_8=J
+ME^^HI,-+P9=(5$
+]
+MVPLW8]^NQWH'QH[*>1
+W?#^H8="M96OS79' M2)H%JQ7]ILAIR*XZ:LD63#RQSO#G']S ^0VPB[=V
+M,:0^?,?#4JU/B>Y7>>/LP
+%%%29O*-IHS-89Y3GB5H$6=@%3 5;4T$;4TJ-BYR+
+M>IF=H:E4
+9E*LU&O4Z!06'X\ AQ=;AQ=M'-[$ZJ3ORO2!B28CL(;C
+MN.
+=@
+6W#U?
+M9HWA"\N-RYP)&6
+# ?=5YK8-,1'\*
+[U* X\!T7"CA7(\"%0[RNX4A=#AVV @L0IP\9T1APX?3^P$,U)Y,%
+MSZ#0,(@,!L&YZX!=Z>KP=^'4_B)B*5FF)B9-RVP3&46C*UAH1I."099T]+MP
+M/$]Y$H>QZIDY^JB6MXAITN@'5C'ZT4'OPBD]$>P\5-/#5'^MKR18%JG+L4^S
+MV8'ZP7I&9SKR73BAOW-V6Q2E
+K0=UNE_G7*Q+RJY^]*02ZJQ9;3
+M;-5H#18T6?-TSGMP,(_4A$7UI-TD=-YXU0H+&*WH5/=:I?I8F1$J'FY5\9[1
+M>]8X/P8I1_W#GN,.H$L*;^=2'X[@*A74%
+:E PI
+MN*%B045CJ,+B1U[W>SKU/6S]BPJ(@6,=:SQX
+-$ \PV5^-?L_H3LN68$B-?GJFYO?: G4.7;Y
+M:9QX?>L- Y+D6,>:+QZ,@]
+N.%]SQ+?.$?\4'/$U
+M1WQK'#$HM:C1OL>=G\1M
+T1SQ3?>U_)
+
+MV7FNRA9'#$*'>Z2W\YQC]
+,1DQ4!ZC/9UQ59K-3/4VY?1AV^#]02P,$%     @ RX,!69^@&_"Q
+M @  X@P   T   !X;"]S='EL97,N>&ULW5=M:]LP$/XK0C]@;F)JXI$8MD!A
+ML(U"\V%?E5AV!'KQ9+ES^NNGLVPG:75EW8>QS:')W3VZNT=W)YFN6W>2_.'(
+MN2.]DKK=T*-SS?LD:0]'KEC[SC1<>Z0R5C'G55LG;6,Y*UMP4C)9WMQDB6)"
+MTV*M.W6G7$L.IM-N0V]H4JPKH\^6E :#7\H4)X],;NB62;&W8EC+E)"G8%Z"
+MX6"DL
+05T
+MK*B/\.M,DP#HG%%>* 6KC68#A\EC%'S8 Y?R 5KXK;J*W5
+B'_2^FO-CT1=X
+M=-8T\O1!BEHK'O;^RPF+-9O\R-%8\>2SP:0
+)P:?EA6;/CO9NF
+MJ:]PSLM_D/.?K7/--;=,7I+VH_\W5_DMC)/Q]%P
+ZC+
+MN.HL?X;[:)'-M[#/)73)>UYN1]76^T$D7O!9QP
+&%Y_J?]K-#]! SCMHHB*]1GA?H$KQBR'3Y8GKA/[I_X3O,\3;,,J^AV
+M&V6PQ>J69? 7CX9Q P\L#V1Z6ZWQ;N,3\OH
+*3B.T4KS4@\;J!
+M1Y['NXWE 0^L"]CL0/YX'IBIN$^:0E
+RHY_U=3_ 102P,$%
+M  @ RX,!69>*NQS     $P(   L   !?
+3T\$MP>:4#M.*2VBZD8
+M_1!2:5K5N %(MB6/:
+(
+M7->=I3W;+T]!;X"O.DQQ0FE(2S,.\,W2?S+W\PPU1>5*(Y5;&GC3Y?YVX$G1
+MH2)8%II%R=.B':5_'
+B4?'D78FYJD6:>IK&HP=MX1PT$G53$WHI"/J:Q8;!EK '$
+MNW2:9;/46PQFN1BUMIS> A(H!"DHV1%[A$O\G7
+D(GP&LK\,S4-AB.G8RF2&]B]#V,YU#BG/]3(U45
+M%K"FHO409.B1P74&0ZRQB28)UD-N5G0&3K;V"%TH?653#@%%G=W4Q7/4 6_*
+MP>-HK(0* Y1OJA65UY**+2?=T>M,[Q\FCUI&Z]Q*N??P2K8
+&PO7W)E;',O=V]R:V)O;VLN
+M>&UL+G)E;'.UD3T.@S ,A:\2Y0 U4*E#!4Q=6"LN$ 7S(Q(2Q:X*MR^% 9 Z
+M=&&RGBU_[\E.GV@4=VZ@MO,D1FL&RF3+[.\ I%NTBB[.XS!/:A>LXEF&!KS2
+MO6H0DBBZ0=@S9)[NF:*
+'3^
+M 5!+ P04    " #+@P%999!YDAD!  #/ P  $P   %M#;VYT96YT7U1Y
+O,^>EZS>CQ&PZ)WUV)0=47P4 E4'3F(=(GBNM"$Y2?R:MB)*M9-;
+M$/?+Y8-0P1-XJBA[E.O5,[1R;ZEXZ7D;3?!-F
+I6.5Z*U .EK >MKB
+MRAE#VQH%.JB]XY8:8P*IL0,@9^O1=#%-)IXPC,^[V?S!9@K(RDT*$3FQ!'_'
+MG2/)W55D(TADIJ]X(;+U[/M!3EN#OI'-X_T,:3?D@6)8YL_X>\87_QO.\1'"
+M[K\_L;S63AI_YHOA/UY_ 5!+ 0(4 Q0    ( ,N# 5D'04UB@0   +$    0
+M              "  0    !D;V-0
+&UL4$L! A0#%     @
+MRX,!6>?@54/O    *P(  !$              ( !KP   &1O8U!R;W!S+V-O
+M
+&UL4$L! A0#%     @ RX,!69E
+&PO=V]R:W-H965T
+&UL4$L! A0#%     @ RX,!69^@&_"Q @  X@P   T
+M ( !L0X  'AL+W-T>6QE
+&PO=V]R:V)O;VLN
+M>&UL4$L! A0#%     @ RX,!620>FZ*M    ^ $  !H              ( !
+MVA,  'AL+U]R96QS+W=O
+9(9 0  SP,  !,              ( !OQ0  %M#;VYT96YT7U1Y
+
+XML
+
+11
+
+Show.js
+
+IDEA: XBRL DOCUMENT
+
+// Edgar(tm) Renderer was created by staff of the U.S. Securities and Exchange Commission.  Data and content created by government employees within the scope of their employment are not subject to domestic copyright protection. 17 U.S.C. 105.
+var Show={};Show.LastAR=null,Show.showAR=function(a,r,w){if(Show.LastAR)Show.hideAR();var e=a;while(e&&e.nodeName!='TABLE')e=e.nextSibling;if(!e||e.nodeName!='TABLE'){var ref=((window)?w.document:document).getElementById(r);if(ref){e=ref.cloneNode(!0);
+e.removeAttribute('id');a.parentNode.appendChild(e)}}
+if(e)e.style.display='block';Show.LastAR=e};Show.hideAR=function(){Show.LastAR.style.display='none'};Show.toggleNext=function(a){var e=a;while(e.nodeName!='DIV')e=e.nextSibling;if(!e.style){}else if(!e.style.display){}else{var d,p_;if(e.style.display=='none'){d='block';p='-'}else{d='none';p='+'}
+e.style.display=d;if(a.textContent){a.textContent=p+a.textContent.substring(1)}else{a.innerText=p+a.innerText.substring(1)}}}
+
+XML
+
+12
+
+report.css
+
+IDEA: XBRL DOCUMENT
+
+/* Updated 2009-11-04 */
+/* v2.2.0.24 */
+
+/* DefRef Styles */
+..report table.authRefData{
+	background-color: #def;
+	border: 2px solid #2F4497;
+	font-size: 1em;
+	position: absolute;
+}
+
+..report table.authRefData a {
+	display: block;
+	font-weight: bold;
+}
+
+..report table.authRefData p {
+	margin-top: 0px;
+}
+
+..report table.authRefData .hide {
+	background-color: #2F4497;
+	padding: 1px 3px 0px 0px;
+	text-align: right;
+}
+
+..report table.authRefData .hide a:hover {
+	background-color: #2F4497;
+}
+
+..report table.authRefData .body {
+	height: 150px;
+	overflow: auto;
+	width: 400px;
+}
+
+..report table.authRefData table{
+	font-size: 1em;
+}
+
+/* Report Styles */
+..pl a, .pl a:visited {
+	color: black;
+	text-decoration: none;
+}
+
+/* table */
+..report {
+	background-color: white;
+	border: 2px solid #acf;
+	clear: both;
+	color: black;
+	font: normal 8pt Helvetica, Arial, san-serif;
+	margin-bottom: 2em;
+}
+
+..report hr {
+	border: 1px solid #acf;
+}
+
+/* Top labels */
+..report th {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+	text-align: center;
+}
+
+..report th.void	{
+	background-color: transparent;
+	color: #000000;
+	font: bold 10pt Helvetica, Arial, san-serif;
+	text-align: left;
+}
+
+..report .pl {
+	text-align: left;
+	vertical-align: top;
+	white-space: normal;
+	width: 200px;
+	white-space: normal; /* word-wrap: break-word; */
+}
+
+..report td.pl a.a {
+	cursor: pointer;
+	display: block;
+	width: 200px;
+	overflow: hidden;
+}
+
+..report td.pl div.a {
+	width: 200px;
+}
+
+..report td.pl a:hover {
+	background-color: #ffc;
+}
+
+/* Header rows... */
+..report tr.rh {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+}
+
+/* Calendars... */
+..report .rc {
+	background-color: #f0f0f0;
+}
+
+/* Even rows... */
+..report .re, .report .reu {
+	background-color: #def;
+}
+
+..report .reu td {
+	border-bottom: 1px solid black;
+}
+
+/* Odd rows... */
+..report .ro, .report .rou {
+	background-color: white;
+}
+
+..report .rou td {
+	border-bottom: 1px solid black;
+}
+
+..report .rou table td, .report .reu table td {
+	border-bottom: 0px solid black;
+}
+
+/* styles for footnote marker */
+..report .fn {
+	white-space: nowrap;
+}
+
+/* styles for numeric types */
+..report .num, .report .nump {
+	text-align: right;
+	white-space: nowrap;
+}
+
+..report .nump {
+	padding-left: 2em;
+}
+
+..report .nump {
+	padding: 0px 0.4em 0px 2em;
+}
+
+/* styles for text types */
+..report .text {
+	text-align: left;
+	white-space: normal;
+}
+
+..report .text .big {
+	margin-bottom: 1em;
+	width: 17em;
+}
+
+..report .text .more {
+	display: none;
+}
+
+..report .text .note {
+	font-style: italic;
+	font-weight: bold;
+}
+
+..report .text .small {
+	width: 10em;
+}
+
+..report sup {
+	font-style: italic;
+}
+
+..report .outerFootnotes {
+	font-size: 1em;
+}
+
+XML
+
+14
+
+FilingSummary.xml
+
+IDEA: XBRL DOCUMENT
+
+3.24.2.u1
+
+html
+
+10
+
+23
+
+1
+
+false
+
+9
+
+0
+
+false
+
+0
+
+false
+
+false
+
+R1.htm
+
+0000001 - Document - Cover Page
+
+Sheet
+
+http://www.apple.com/role/CoverPage
+
+Cover Page
+
+Cover
+
+1
+
+false
+
+false
+
+All Reports
+
+Book
+
+All Reports
+
+aapl-20240801.htm
+
+aapl-20240801.xsd
+
+aapl-20240801_def.xml
+
+aapl-20240801_lab.xml
+
+aapl-20240801_pre.xml
+
+aapl-20240801_g1.jpg
+
+http://xbrl.sec.gov/dei/2023
+
+true
+
+false
+
+JSON
+
+16
+
+MetaLinks.json
+
+IDEA: XBRL DOCUMENT
+
+{
+ "version": "2.2",
+ "instance": {
+  "aapl-20240801.htm": {
+   "nsprefix": "aapl",
+   "nsuri": "http://www.apple.com/20240801",
+   "dts": {
+    "inline": {
+     "local": [
+      "aapl-20240801.htm"
+     ]
+    },
+    "schema": {
+     "local": [
+      "aapl-20240801.xsd"
+     ],
+     "remote": [
+      "http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xl-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xlink-2003-12-31.xsd",
+      "http://www.xbrl.org/2005/xbrldt-2005.xsd",
+      "http://www.xbrl.org/2006/ref-2006-02-27.xsd",
+      "http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd",
+      "http://www.xbrl.org/lrr/role/net-2009-12-16.xsd",
+      "https://www.xbrl.org/2020/extensible-enumerations-2.0.xsd",
+      "https://www.xbrl.org/dtr/type/2020-01-21/types.xsd",
+      "https://www.xbrl.org/dtr/type/2022-03-31/types.xsd",
+      "https://xbrl.fasb.org/srt/2023/elts/srt-2023.xsd",
+      "https://xbrl.fasb.org/srt/2023/elts/srt-roles-2023.xsd",
+      "https://xbrl.fasb.org/srt/2023/elts/srt-types-2023.xsd",
+      "https://xbrl.fasb.org/us-gaap/2023/elts/us-gaap-2023.xsd",
+      "https://xbrl.fasb.org/us-gaap/2023/elts/us-roles-2023.xsd",
+      "https://xbrl.fasb.org/us-gaap/2023/elts/us-types-2023.xsd",
+      "https://xbrl.sec.gov/country/2023/country-2023.xsd",
+      "https://xbrl.sec.gov/dei/2023/dei-2023.xsd"
+     ]
+    },
+    "definitionLink": {
+     "local": [
+      "aapl-20240801_def.xml"
+     ]
+    },
+    "labelLink": {
+     "local": [
+      "aapl-20240801_lab.xml"
+     ]
+    },
+    "presentationLink": {
+     "local": [
+      "aapl-20240801_pre.xml"
+     ]
+    }
+   },
+   "keyStandard": 23,
+   "keyCustom": 0,
+   "axisStandard": 1,
+   "axisCustom": 0,
+   "memberStandard": 1,
+   "memberCustom": 8,
+   "hidden": {
+    "total": 2,
+    "http://xbrl.sec.gov/dei/2023": 2
+   },
+   "contextCount": 10,
+   "entityCount": 1,
+   "segmentCount": 9,
+   "elementCount": 37,
+   "unitCount": 0,
+   "baseTaxonomies": {
+    "http://xbrl.sec.gov/dei/2023": 46
+   },
+   "report": {
+    "R1": {
+     "role": "http://www.apple.com/role/CoverPage",
+     "longName": "0000001 - Document - Cover Page",
+     "shortName": "Cover Page",
+     "isDefault": "true",
+     "groupType": "document",
+     "subGroupType": "",
+     "menuCat": "Cover",
+     "order": "1",
+     "firstAnchor": {
+      "contextRef": "c-1",
+      "name": "dei:DocumentType",
+      "unitRef": null,
+      "xsiNil": "false",
+      "lang": "en-US",
+      "decimals": null,
+      "ancestors": [
+       "span",
+       "div",
+       "body",
+       "html"
+      ],
+      "reportCount": 1,
+      "baseRef": "aapl-20240801.htm",
+      "first": true,
+      "unique": true
+     },
+     "uniqueAnchor": {
+      "contextRef": "c-1",
+      "name": "dei:DocumentType",
+      "unitRef": null,
+      "xsiNil": "false",
+      "lang": "en-US",
+      "decimals": null,
+      "ancestors": [
+       "span",
+       "div",
+       "body",
+       "html"
+      ],
+      "reportCount": 1,
+      "baseRef": "aapl-20240801.htm",
+      "first": true,
+      "unique": true
+     }
+    }
+   },
+   "tag": {
+    "aapl_A0.000Notesdue2025Member": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://www.apple.com/20240801",
+     "localname": "A0.000Notesdue2025Member",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "0.000% Notes due 2025",
+        "label": "0.000% Notes due 2025 [Member]",
+        "documentation": "0.000% Notes due 2025 [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "aapl_A0.500Notesdue2031Member": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://www.apple.com/20240801",
+     "localname": "A0.500Notesdue2031Member",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "0.500% Notes due 2031",
+        "label": "0.500% Notes due 2031 [Member]",
+        "documentation": "0.500% Notes due 2031 [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "aapl_A0.875NotesDue2025Member": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://www.apple.com/20240801",
+     "localname": "A0.875NotesDue2025Member",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "0.875% Notes due 2025",
+        "label": "0.875% Notes Due 2025 [Member]",
+        "documentation": "0.875% Notes Due 2025 [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "aapl_A1.375NotesDue2029Member": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://www.apple.com/20240801",
+     "localname": "A1.375NotesDue2029Member",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "1.375% Notes due 2029",
+        "label": "1.375% Notes Due 2029 [Member]",
+        "documentation": "1.375% Notes Due 2029 [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "aapl_A1.625NotesDue2026Member": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://www.apple.com/20240801",
+     "localname": "A1.625NotesDue2026Member",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "1.625% Notes due 2026",
+        "label": "1.625% Notes Due 2026 [Member]",
+        "documentation": "1.625% Notes Due 2026 [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "aapl_A2.000NotesDue2027Member": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://www.apple.com/20240801",
+     "localname": "A2.000NotesDue2027Member",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "2.000% Notes due 2027",
+        "label": "2.000% Notes Due 2027 [Member]",
+        "documentation": "2.000% Notes Due 2027 [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "aapl_A3.050NotesDue2029Member": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://www.apple.com/20240801",
+     "localname": "A3.050NotesDue2029Member",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "3.050% Notes due 2029",
+        "label": "3.050% Notes Due 2029 [Member]",
+        "documentation": "3.050% Notes Due 2029 [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "aapl_A3.600NotesDue2042Member": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://www.apple.com/20240801",
+     "localname": "A3.600NotesDue2042Member",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "3.600% Notes due 2042",
+        "label": "3.600% Notes Due 2042 [Member]",
+        "documentation": "3.600% Notes Due 2042 [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_AmendmentFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AmendmentFlag",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Amendment Flag",
+        "label": "Amendment Flag",
+        "documentation": "Boolean flag that is true when the XBRL content amends previously-filed or accepted submission."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_CityAreaCode": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "CityAreaCode",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "City Area Code",
+        "label": "City Area Code",
+        "documentation": "Area code of city"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "us-gaap_ClassOfStockDomain": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://fasb.org/us-gaap/2023",
+     "localname": "ClassOfStockDomain",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Class of Stock [Domain]",
+        "label": "Class of Stock [Domain]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "us-gaap_CommonStockMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://fasb.org/us-gaap/2023",
+     "localname": "CommonStockMember",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Common Stock, $0.00001 par value per share",
+        "label": "Common Stock [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_CoverAbstract": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "CoverAbstract",
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Cover [Abstract]",
+        "label": "Cover [Abstract]",
+        "documentation": "Cover page."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentPeriodEndDate": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentPeriodEndDate",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Document Period End Date",
+        "label": "Document Period End Date",
+        "documentation": "For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period.  The format of the date is YYYY-MM-DD."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentType": {
+     "xbrltype": "submissionTypeItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentType",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Document Type",
+        "label": "Document Type",
+        "documentation": "The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntitiesTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntitiesTable",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entities [Table]",
+        "label": "Entities [Table]",
+        "documentation": "Container to assemble all relevant information about each entity associated with the document instance"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressAddressLine1": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressAddressLine1",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Address, Address Line One",
+        "label": "Entity Address, Address Line One",
+        "documentation": "Address Line 1 such as Attn, Building Name, Street Name"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressCityOrTown": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressCityOrTown",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Address, City or Town",
+        "label": "Entity Address, City or Town",
+        "documentation": "Name of the City or Town"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressPostalZipCode": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressPostalZipCode",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Address, Postal Zip Code",
+        "label": "Entity Address, Postal Zip Code",
+        "documentation": "Code for the postal or zip code"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressStateOrProvince": {
+     "xbrltype": "stateOrProvinceItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressStateOrProvince",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Address, State or Province",
+        "label": "Entity Address, State or Province",
+        "documentation": "Name of the state or province."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityCentralIndexKey": {
+     "xbrltype": "centralIndexKeyItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityCentralIndexKey",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Central Index Key",
+        "label": "Entity Central Index Key",
+        "documentation": "A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK."
+       }
+      }
+     },
+     "auth_ref": [
+      "r1"
+     ]
+    },
+    "dei_EntityEmergingGrowthCompany": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityEmergingGrowthCompany",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Emerging Growth Company",
+        "label": "Entity Emerging Growth Company",
+        "documentation": "Indicate if registrant meets the emerging growth company criteria."
+       }
+      }
+     },
+     "auth_ref": [
+      "r1"
+     ]
+    },
+    "dei_EntityFileNumber": {
+     "xbrltype": "fileNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityFileNumber",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity File Number",
+        "label": "Entity File Number",
+        "documentation": "Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityIncorporationStateCountryCode": {
+     "xbrltype": "edgarStateCountryItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityIncorporationStateCountryCode",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Incorporation, State or Country Code",
+        "label": "Entity Incorporation, State or Country Code",
+        "documentation": "Two-character EDGAR code representing the state or country of incorporation."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityInformationLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityInformationLineItems",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Information [Line Items]",
+        "label": "Entity Information [Line Items]",
+        "documentation": "Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityRegistrantName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityRegistrantName",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Registrant Name",
+        "label": "Entity Registrant Name",
+        "documentation": "The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC."
+       }
+      }
+     },
+     "auth_ref": [
+      "r1"
+     ]
+    },
+    "dei_EntityTaxIdentificationNumber": {
+     "xbrltype": "employerIdItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityTaxIdentificationNumber",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Entity Tax Identification Number",
+        "label": "Entity Tax Identification Number",
+        "documentation": "The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS."
+       }
+      }
+     },
+     "auth_ref": [
+      "r1"
+     ]
+    },
+    "dei_LocalPhoneNumber": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "LocalPhoneNumber",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Local Phone Number",
+        "label": "Local Phone Number",
+        "documentation": "Local phone number for entity."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_NoTradingSymbolFlag": {
+     "xbrltype": "trueItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "NoTradingSymbolFlag",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "No Trading Symbol Flag",
+        "label": "No Trading Symbol Flag",
+        "documentation": "Boolean flag that is true only for a security having no trading symbol."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_PreCommencementIssuerTenderOffer": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PreCommencementIssuerTenderOffer",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Pre-commencement Issuer Tender Offer",
+        "label": "Pre-commencement Issuer Tender Offer",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r3"
+     ]
+    },
+    "dei_PreCommencementTenderOffer": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PreCommencementTenderOffer",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Pre-commencement Tender Offer",
+        "label": "Pre-commencement Tender Offer",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r4"
+     ]
+    },
+    "dei_Security12bTitle": {
+     "xbrltype": "securityTitleItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "Security12bTitle",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Title of 12(b) Security",
+        "label": "Title of 12(b) Security",
+        "documentation": "Title of a 12(b) registered security."
+       }
+      }
+     },
+     "auth_ref": [
+      "r0"
+     ]
+    },
+    "dei_SecurityExchangeName": {
+     "xbrltype": "edgarExchangeCodeItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "SecurityExchangeName",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Security Exchange Name",
+        "label": "Security Exchange Name",
+        "documentation": "Name of the Exchange on which a security is registered."
+       }
+      }
+     },
+     "auth_ref": [
+      "r2"
+     ]
+    },
+    "dei_SolicitingMaterial": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "SolicitingMaterial",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Soliciting Material",
+        "label": "Soliciting Material",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r5"
+     ]
+    },
+    "us-gaap_StatementClassOfStockAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://fasb.org/us-gaap/2023",
+     "localname": "StatementClassOfStockAxis",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Class of Stock [Axis]",
+        "label": "Class of Stock [Axis]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_TradingSymbol": {
+     "xbrltype": "tradingSymbolItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "TradingSymbol",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Trading Symbol",
+        "label": "Trading Symbol",
+        "documentation": "Trading symbol of an instrument as listed on an exchange."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_WrittenCommunications": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "WrittenCommunications",
+     "presentation": [
+      "http://www.apple.com/role/CoverPage"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "terseLabel": "Written Communications",
+        "label": "Written Communications",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r6"
+     ]
+    }
+   }
+  }
+ },
+ "std_ref": {
+  "r0": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "b"
+  },
+  "r1": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "b-2"
+  },
+  "r2": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "d1-1"
+  },
+  "r3": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "13e",
+   "Subsection": "4c"
+  },
+  "r4": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "14d",
+   "Subsection": "2b"
+  },
+  "r5": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Section": "14a",
+   "Number": "240",
+   "Subsection": "12"
+  },
+  "r6": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "425"
+  }
+ }
+}
+
+ZIP
+
+17
+
+0000320193-24-000080-xbrl.zip
+
+IDEA: XBRL DOCUMENT
+
+begin 644 0000320193-24-000080-xbrl.zip
+M4$L#!!0    ( ,N# 5G_I.N?920  &21 @ ;    83@M:V5X.3DQ
+GOILR+M]P.JZQP&J&UFJPJFH*?/
+M?IJCV K1E&-[_(#*_OJ]DNV00 )Q"+&2J&=.D
+3&.Z&_O1BP^'%+^_B/+Z+EV6AS?
+ML[ 8'NF:]A_OQ*T?/PR2N(#W9?!\];$:YLE@!?U1')*(W
+L&G^WYCR'KLP+Y?D^?G>HTQ"2[!:"+)#URTF:*
+9B>FCVA)#
+>.DC -0\@,6DSA@)&JD4C YXW]9#I.O
+MU/RL_-(XA">%A!@^%G?TT,V0@G$8I20>(\ +-R#U_=%XPG_) /WD 791GT41
+M( ZC,D4V2FD6
+!-?,)"QAX&@9]BL$@YOQV%+"KY._(AR:IQ]9ZE
+MB?%T?
+0.LF0$HPB4
+MD-L$BQ?JQR@G+$0W; 342[[CZM5"N-SC')V>7_90/;6S,N,3*8:3&6!T3^'_
+M0 #Z(V"
+3,D-Y,BCN.=U2$!O@MU&.2"&N
+M@#\1A6#1*3H#X*($)@^32.(!O 3&Q'S0J SY/"H
+#CGH>1(#$[.INU ^!NX
+"X=C5,(GYC*Y(6+'J%Q+TT)\4 ;^-T:@,AB@"E'*! F %
+M;CBWUCC,*?R0P+#WK!@*V$M@G+P:Z9Z_)@:ZE_PNF/X=S8$508VP 3!:7( X
+ML%A,AP&Z8
+NAPHQC@ ]R#WY>K^:8+9"B>:S*P:@EI
+A!.8#LN4"3*
+MDXK_X$8P.&%%2 X[B_,"9@0_
+*]GY!*W88,&*I(0$4-20YX#"*@ 4>@8 *8)BBRN%+,6L\0JOC!8!4/
+M!G,R
+\3O+F
+M94&45'2?L/_40$9MQZ6G0J7?TBSA>!&Z#-X/K#OB@L;5,BCTOYD55IXZ-\'$
+ME "-8)P^A> J%O85(MJ?W]O>L::AM#?JH:N;:?S4>(:[")]%#RCU\WO+/:Y4
+M
+P3FGG^$8;/D!QN!!@+U
+M4MPG\"CE8C6$^9(!J+ MH TP.$M"[O0"##6-
+0LD*P1?>98TSP8!,4"4#
+M-X
+-C=XD]N;:[W)
+Y
+M6LS%H G'[
+!+,#AA7HC"/ :ASEG.5.;&>U^>G>&9$^/\#
+M=+=
+4%C533\OV4S9HB/PH,?(T.GF
+["
+$1TL\3[F O?&0J=\)-(\T69R:F_QUFS0 IN:6'PEL[%-Q]
+M1*)[,L[?K3_=LV%)$&PWPVW"ER-@?QM7\)#[A9RT8)'!%:W,*.>AVJ
+XL :R!
+?'J;H']?(KE0"=Y$3@0S0D"#*&' :E]Q'
+M R3RF159$I;"8ZN&+3*@)*L4VX K>'ZU0E3>Y)J A[D+"%0!+9R"/ DG4^"!
+MI"SDOX/#>,M?/B+9=UK,X$!0$F;'A$\NV)&G'E)@-$X ;C[XL!!Y5;XG#88Q
+M2/3M>'KN,%!E04"6:RSS]W,QA,
+"OPHD_
+,4Y0 BJEMCG X55*IU*ZSUFU
+M(
+9A*-)Z*1\3S\&$L(M
+D6>+@9O>..$2!!2/$DPS2E,";L-:T_
+M&Z"_D !^3G(14NN^QS.G/.57Q_8B'R.
+:^*S' *SB.LYL,2 =1YX@?H(,JX5>?Q53:_)0 A]-Q+I
+M.,!L4D5[ /%,4F_*T#2"R]$%(Z%KD%7:(.$+J)B@^7+%,
+HR0$==]/*4!P;6&@9?XC*)D3/G\,CY7'M_4WOJ(?&_>W^
+L8XG(7'7$SNP-.\7Y#G&H:Y;ALR,
+M?M&D&KY-4@TR
+71BD+;0]# W8.B-K1?Z7V>
+M)1#:'=S?W_=F4ZAQ?>T7$0G1$411CVSR%["Y! $4*9\53\*.^"^](?PR2^F.
+MS*>W% )_?J\[$-6)1')3O0S _P _2/0?\7"4>S
+A2\M+O;0I0C(@L9OYTF RAM!,>$>/,^
+ 2__+0A@W"-0"
+M$W(1HU%5,(8PC_X(: J"78[Z(/--@6 2;A.1 AU$(----B0IX>5ADQVDV6%5
+MA^2N \3IBP&?;3^
+X.^:(ST!GOF.L1MUQ"D^.N-^&M)138'PH@.GKJ 2;I!
+M;[O2TQ3>12)1,Y]*][T]9ZR;B?;PE2\P7Y\$WV\S7FTYK-F(#OC_GI,[2;B2
+MYX^TX^E_K^IZTV,.;0.KAI:$>-UZ9CF@?WH5;,>/U_C) 92C8]NQ*AJ^!CXN
+M$BWA?$[67GKE8WE5;"8YFVG8]A2;*39[6Z ,P\*^YBD^4WSVMGQF:L!G>G=\
+MUMJU'(C_MM*U;-:.+PQ^C'9PSQ48F9C+PH9NMN2M^?1]4QWVZ)4+0ZA=(X^N
+MR",Q>5P=Z[ZKR",I>1P#>Y[3'7DVFI.9JE[7SQ_RFX]T+WW#+7[F(_XF*4C$
+M5XQ4Z434P48E,(]5-RHYT!\U!K22DYJ&2R>[91
+K+*[(;R!-V@_I2O.N0MAZWJHRM[XFH,
+M>
+_P^31S;81O"+/ILBC6QIVG!7]$46?#=#'
+MP8[?H?RHTM$.9U>QT9JU5.Y[@]2QVO8F*.IL3#%[V#';MB@I\FR0/*:K;7WA
+MJ,*R+Z7]K$I$P716Y34QY\ZD^,!CTWQ?T@R?RMV^@K V-E?M2E6$E9BPNNUC
+M
+M&/LKRLI,
+M6
+--ZY7)RRA;?3CK.'_
+]1WO:N&S5&AUU(B\3!
+I8Z-
+M?5>MEI>5.KJ/;5
+5/+Z)'4/5=V0E
+MC^=BT^Q0N4E1WY'"QHK#4RO[*@ZE/:A33;]@OGOC?I5V]-8%>Y6;WA1M#@S'
+M_D7113JZ&+8JALI*FP/;MSJ1&17"UA2X$(85]>D@R2@_EYR?#9_$"+[61A
+JZ\S&O9:O5DGO(&$-[)HK;K2G""LQ82'6]EQ5L-L]PGH.2.R*.:YM6?R^
+M_3[&U5MX%5OH[5I8L]1N=+)2Q\!>ZVJ&HLX&FZG:FW!%GHV1Q\!.ZRW!5#R_
+M?D+P\]&?*T:_K6LHSUD(K8_97!YP2470T+'5>CO5+0MR%/?N*O?J/O9:=_8K
+M[E7
+?L
+M>TE0"H_SC$5E0
+5;):B83'8F6W6C(L5DBLF6]SE7
+M+/ J)E-,MKS/V>%9[QO*
+]08
+M&QI#A6=+% 0FB-FQW35T&QN>B^W6)U')YQ#L,(D
+39/C:
+^X/C1[.G_\,0PDIWR$=Q\/],D&8AO5-I6.
+MX
+>I\ZOE98\&C8TE4&6E3RN@RU-28^TY 'E9N[[Z
+]:Z9F'7V/ZTR,Z2Q\:NK
+8%2@;H)&
+K8V#$5=62E
+MCF%BH\OX2)'G1?*TKG[M6OAJV1*8V9ND(!$_G[WJCEUMN]/]VU&^->"2"J+'
+M%S2M&,M+
+Q;]?L:V+7
+MDU7[RK:^\PU/4%&SW)59JG6EV[VN-" %O4VRL5I-NG]CJ,I-(QCL:IC$*YYJ
+MO),>WQ:MBC%]#&')UN?-%9M)SV9.ZR,G%)LI-FO;8VQAWU%K216?O36?.=CM
+M
+J94CB?7\AKNH2VL&/-Q9K6X>%-JI_PA1XN;P=.HMQ5ZA@&-A1YY"6/
+MCEVK^STB54KG([LBK]F,>0L[U%RL.VW[P.4+'':5.GRS]NT/ZW:5.KH/>EN=
+M1B$K>?C6,[8ZYD "L_HG)1G?A3;'Z/=D1!&)0W02!#3/DXPM:L;=56_/4ZM*
+MI:9.^X9]19V-J707^UWNIJ_(\WRY2\.VH0)9"2SN-
+1VV+$D1SN[
+4UK$9= W:V8\64$I!]%)#7+WA5 J($9'
+#ST=$'A/0N+88V(Z>=J@+2'1T@?YEX6BQ^9
+MFG8  1?-:D)^_-#G,YP)?:;^Y2.P\+=WS OZ@1=2PW2MOJ43W]
+
+MG7^]/C]#\.GZ\O/%V
+>3KZ?GZ/KW\_.;:W3P1TS*D!4T_&4A9!L$
+MY8DF$: 
+'E(=S!R]XIR= =B4K:'N#Y;#SGJ7^6>
+F1#JZNN5K/=YV%E[6>OO#:
+J]EW1-M35Y&5-D^)C+AZ$9UF-KKS!T#2J+"H5E:@V:
+MS!DTS>4HW7B"L*4!K?*XF[(YU?&^U]=@5&8W)9"F+.Q+D+@^+;,,WHU(GM,B
+M?^WN#6O
+!TL"\7V6_%EH8!G;][7>1=I8\/K:U
+MMGN)*-?B#2CQ=QJ'28;B)#XL,A+2*;6Q9QZ&H6&S=6.6\C VZ&%879)'>1@-
+M)2[B.WCU'J[>=+"^ VF7W:6.:79X)JAR*1I"7!9#FJ%@IMZP7ZZ$;F%#K::1
+MF3Q.Z^!PUUP)B5;3K$U5S';PK=C9*1.C&C:VS!T_/6
++SQ
+3;^>^7G\_.OUW__-XS=/
+DE@9*XH=D(A;3_FD[0+312NH%U??LS
+M++M*'A\"C16KM3OC0TC4V?4FB8F=:0#2>7.!L:*O(4US@6KMFK>,U,;FJAMI
+M;4?=?1N6@&[1,E+Y2\33:TA5F5AY_?OD]7L.UGVURZVLY/%M;'@J=2B!?GBZ
+M_FMO:Y*6BS5/)1*E)8^//6O?M[J5*%6P?IVQENYUB3A6-TTP
+C
+75T'SP!$Z1Q\+(]V)$\J#2R)O482F*:
+M@V[Y8=S#) *-DS
+"+:!J&2_4A[XB4Q3#)8!HAW.$?(]W&AF%@
+MP_;%2^"K#0]ICMX\P/*\I*&XF)1%7L '0!1&
+K_*&ZV//5AMC
+M2DL>$WNK[D$A40*@PK*_K"[;*(I/@J 
+"3:A%E,DK!3Z5Q#AX BI(\7TD#;*%].?"PI;?0
+M ,KR;XPRNHXMV^B$-%+$KQ(5*/.%8:RJ CPLQ':P*VW?JRH"O&K+!]V2_%R
+I:LGQ0$6'>+F3[OF/@.C CJ2)8QXZ8:T!/QPZGDA E(6^Y
+MZ6:'$B*,Z:_BI*C&+DR9O&$#>8][YFF2BPS^448AE(:X^?B>A
+T ^\D!JF:_4MG?B^
+M%GCPUPT&_L#7??\?NO:N>6B8/=CT6WK8SRCY?D@&\-(C$MV3
+ -F/G)[IJ&R).D*3#?11STGD Q00;);@$?G",?
+MY7JZF?+IY=>S\Z_7YV
+;:W3Y"9V>7/^./GV^
+M_/,:'?P1DS)D!0U_60CC!H%ZHE0$4 
+8%&XQY
+M.;\Z*JZ17J%T ,J(I#D]:CX
+4OL#?X5?T!>X;9BC
+NPFBM4A&;;=\@
+M^1"C /X5N8,[$DUZX#*:%QD+>"TE$'?U*1B &.!!?1*1.*!/:BEMJ;ZM8=#6
+M!S,:=E_J_>TF9G\I-%>
+@!YH289S$
+M]'F";NK./?!>Q#YL^^*E'.C8=UJLE%$>R@8IX]CZ-B]?D#E@/1V2^)8O:(ZG
+M0U!Q3KV(6!;NTBM3**G"T677JR7B?%8(2BF[XWTVF"
+2ROKLT=X\
+MGIO>(KL*\_;%\A_8V%%[U$A)&0M[CKGUN]1(J@,F47]*QMS5WQ>C?Z#;6'>[
+M21PJH_\":1SL^LKJ=V+UYVT]O^,&INU. \KT;XPRV/=6W!%&-O-OVU(J@].E
+M6@U?XQ3LS/Y$OHXMZW5[+DB_Z
+$M;SL&_9DA)V+>N'UE@=?;OU0YU.
+W7#X#RGFZ^M>WR-Z[S>;(P]:,VX*K-@2'*:HV2 1B3[3NO]-"BX\GOEOQ^8
+M'M;
+)4E :5AC@99,@(E4-22OUZ5L(4I)-/'
+MGMFV85EE^#86U[O8LSOLM=H']V!&->0D4H["1Q>;GDKVR4H=$SR%MAU^REUH
+MI1/(N%I[/$@R" 7_5;)JHTRN&-*,)_Z*,49I1.JZ -^$*>5/[(O;
+S^N*S+32,!SK6=5>E-R2DC&MO?V/2,I7);M#[
+MM#C)YF2R57&2=\9CRU]Q:R55FY2:KF;K!0^J-*E*D]M2FOS$8A('JC2Y4][Y
+M3)ZA(#\H7U-
+E_Q$%ZX'"IJ-4$C[Q5YM121.T#6.5?^2I/2QL6%TV%VV'^Y $R%,
+M:X&]
+4)R A9?@646TVG%2>P.IRSZ, F@6,1"@E*
+4>'YS1ZMLO7,L'
+M2Y_LO3?1G85US5#1G7R4L;!O=+@C\(9.,N[([UM."6!$8PX,ZI.(5X*>>(0K
+M:^:7.5$>?;KP7/970BVIW!D.=LRVVS"U@KSC6%DQ[0XRK8\]?\63\=Z6:=?B
+MT:^Q&7H*6A- "I.2;T(P V[7_=IMI[@A4]T-9U^7:5HU9Y.H,MJ#*+E'(
+WDC-0\V24V1[F.C
+M]1&Z\H65BLWD9C,7:T:'7";T\J]B!R/X&[*[CQ_@GT=>CJ7U>.DC3:K]38[$
+MZB-V1X_O65@,:T"FGZO>
+)'IJ8=@)&D64V(CQ_Z?(8U9L0$
+M9_[M)^$8_@R+4?3Q_P%02P,$%     @ RX,!64O $!4 $@  ^:   !$   !A
+M87!L+3(P,C0P.# Q+FAT;>U=;7?BN)+^/K]"R^S>3I\3&[^!;9)P3X9.S\U.
+M=Y*39';F[)=[A"W T\;VR'8"^^NW2K9YAY@$$DC(AV[ LJ1Z>4JEDE0Z_>>@
+M[Y,'QF,O#,X^J;+RB;# "5TOZ)Y].K]K75Y^^F?SI]/_D*0_?[G]1KZ$3MIG
+M04):G-&$N>312WHDZ3'R1\A_> ^4W/@TZ82\+TG9:ZTP&G*OVTN(IFA&4:QX
+MRANZYJA6Q]"DFN6:DD&9*K69:4NLK;7=FEUSC+9RW&TX%GRSU([$K%I',ER3
+M29;3,23=M:AEV@[MN.S8;;BTHZI.AYJZPPQF=:!FW=$[K.XRM:ZWLW9["= ,
+M= =Q@]+(/ZOTDB1J5*N/CX\RC2*?R4[8KV)W%4M1*WE1EWFCDH,V]^68.7(W
+M?*C" RRL%P7QH3=5J2@>\BX44_2J%\0)#1Q6E/>]X,>*XOBX36,V6;T[TY6\
+M
+ !UGJ#35A-,@1IV@"6@9-JI(BB:IVKB29?2K^D1%HY[.
+5YFF/4;=YVF
+S2BL,$H"/=#^,@(5.]NVLDK!!4A5=JC9_^NFGT\1+?-9$Y90*
+M-3RM9C^>5K.JVZ$[;)ZZW@.)DZ'/SBJN%T
+N
+&OK
+\=CW$B^L06ZEKK\K=I^F=?;A8_3=<>
+M 7M"M_@&^.3)%S#.3:0'-1259_;9J)ONDJ+%D^)[T4AUBN[%;-"VS8:
+"K&M4IN[QIW"9"$[[1\&L?7G;LD='Z
+T^K"ZD>
+RL?;63?,OF8[U(^YM[*1Y7U
+M*?MFOTOY6'LK'UU6:LJ[EX^]M_)1Y-JD_Z:K[U(^JK*W M+E^N0 9&A[+Z#J
+M])2].A$4J;K>0Q8_0;EY3P4._XU3^_$[>
+-V@XP%3&
+MH
++#21$+RJ)7DGCI)*^^'29)V&]@7Q\83SR'
+M^GDCHKWL
+ 4*04V
+2WY6Q-])_EPP;^YA1%V,:#
+41QZ&_)&T58'E$_JT+[G#QN?_L7\!X8\_G0
+I/-JJ
+,>
+M*$D2!L?DB]R2B:;4#'MIAZ?AA$U,J$U])^"KVK)A&'L!W^
+PT
+1B
+MX/1HT&7DW$GP,?AFQDY(IIQM6U\Q;X1+=9$Y6A62K7N!HS1(&B[\(O6ABAZ^
+M)KET* T9Y1(+"DW6*LWSM)O&R3]^5NO*B7HL%G]+:_86^67-L,M8R"ZD&:5\
+MRZ*0)^2H^ Y4^J -"6$/N C.Q6/F?CX,$KL^2"QAM=?ODI@[,PN _^ZJ\E]1
+MMT*H#RK?U;6:8EI=F!#5E3J4@:E1G6I&5F2:.L.*!L\10MV.!H*@U0JTY:%.
+MV[0QR59[;UG7BW'U/+F")X6-T,%&X&8+
+DM3*L6#
+;.&3+!W,Q3VP8]>Z I7SV?0>$VF,9
+-!1N1#D)_!T*_IX/+/*SN"!,QK0'U2M,V)' (#5555JK IDWKIG7A
+M24]&L.](6$@2
+C0OI%,O0]2VUEZCB[E6_E.)A?]R ^'C O139LH
+-SPZL9#QI
+MHY\U=3QW7
+0-Y3_('W0X:Z?)6\28MLJ*%GR\
+MYO?AX\A!M
+V*[?TEOV5[E+3^W,S
++5=@@*XIZEQ8\4UD7C):D!.$H8*( V.]B/J$#9B3)MX#1A
+MZ"S^3(Z 6(+4E@H5V+L [:/RPD4=/N>,3HE3K30-Q9H5YN
+591Q,^L?/EJ::)S%)F,\BI) $@L1C=,G\%$
+$K3@BS%;P>
+P/20RN2]P9BC?S%\(V
+M4)EY-&%6Y43D-(5Z@+G!L'C6"7UH'-_# 
+-DLW$@GW7FM4FP
+^IW3$C
+M=!N@BZ+D > '@+\4X#>
+^:HQM8H[(12R(<>9.Z6&^4SO?4XSC2_8QCQ*!%I8*"M7W9UPQ
+M8&"Q-K,#S@94;J8FT:G5H]WSAZA%UG2T&KO,H!HR"J'XB6=*)GZ;7^G=GN$M
+MM\A[CUF
+!1S@97
+T[%@D0\[+=#_RA>=\M!;8GH=H*XJWRG
+MKQ ?*T; ,""//0]^&9NNK6X1ZGNNZ[.=VF&E385C,F,^5+6V4/B1%V96FEF&
+M)2*.'Q^3_Q2&45%)1#EYH'[*2(1'I'N4SZ
+R,P>R
+:R7@;.F5)J98T-$W@#B GPQ]=,'5
+ /F2@E/
+MQ_Q4
+9]AQH&Q\=V@O5
+M;FUHUP[07L'C6BEHURM-D0QP!MKU#ZJ8M9="V_SHT%ZH=FM#VSI >P6/ZZ6@
+M#9,:;8%#;GY0Q:R_$-JZ\M&AO5#MUH6VKAZ@O8+'9AEHZQJ.VOJ
+Z':K0UMXP#M%3RV2D$;)C4B>^T!VO-,>PZTZQ\=V@O5;FUHFP=H
+MK^"Q70K:%H;1:K,.N:Y^4,6T7PIM^Z-#>Z':K0MM0SE >]4&1*4,M@T5A^WZ
+M++8-[8-JYC37G@%N0_OHX%ZL>&NC6W\ANLML&ERX1^>P/W/C&
+8D?:0..*0
+G5Q(UB7AX])#[
++5-_L]*
+#.\!
+M
+3
+MX'A.TW,IN9>TO>EFRQV\&6'D:4S8RR!QN(3D%2XAF;E7)@HSK#8X\RDF"YJ[
+M:6;
+H_TF&,K'FM.W9>.^'-9
+GL
+.XP@6@\$A
+M?Z
+2%PX>_2"T67GPG6CA
+&\RO2(A[X) )
+M5Z/-P+L'#\8EN2@[GL_
+23T$F6Q85S_HPQW@>A$59ZG?!
+MCS:Z6T)9, T2S+Z!?'"JH!-Y:GAGNC=QZH#+E7=H7E\VY[^7.Y(WDV!SW1O3
+ME,H"74
+_H$KW,*.
+94
+M[[DI*I82W>ELGNBL5RYS\ASR#>%T82GH#%WH([!,&T_>KF>DQS%D22WI!QO8
+MMOJW+BZ*JFNVF"7TDK[(IS$U(Q#S%?#SQE
+D['_@E#W
+MGH)\CBWH6)(F9I^-NZH8;VS;7W?A0GC1Y,]?;K^).3[.C9T0^D4PRC=:5YN)
+M&H!)+%()RVNL0K^OT"AFF-V)V.B;IP._N_SUZOS^]]N+/8J435XEBTK/V=^I
+MQ_,00=F0UH+5.S?UA\2A*:ZX">ADV
+!!FUPJV68_Z'70WL")A
+MAO,"&(Y, WA'5$?3I!=RH,U=/K]>RM&U[AS
+6:N9D4
+M@%I-MDQ[(U7ILJ*L1]^RWS59-5:G)2S=)TNV]7V.,I0;$/'*X,;+=JWM#C&9
+MVT]&]SB_S*^Q]XSXB5MJGXR"J+4589 UO;V]*%82JV_2R9U6JU^&ZYB']T!Q
+M-:Z2;ZE#R7?*P-/QGK.K?!
+&*X[%PZEL]CW4F-IA
+$   $0   &%A
+'-DW5;1
+F
+O,/[\
+MU]TMNN%96T&MT+4 JB!':Z962*T _
+2JH*+"N.%I5WSYIM@RY5"
+M 0DF/:S?%7$89'Y43 (\C?(9GE#P
+",39Z54$WO>>KUVUZ'+
+MQ=(+"/&]S^]O_[%09XLM6?WU +U)1=GC0\]LIU1"#Z>T*0_@M&E*
+>48K
+MB8C?0TT@]IW0K):*UMECZ%P)K+XU(/WC)+WOF7US$,'$QX$^BBHE6-HJ>*/K
+M?P,%;4N5.&W]7TM+5C#(=7-+,.T[ .QM*RJ6H#[0"F1#,Q@3M[A R!2
+ 65J
+5X4"K9KV"SXFYD[GBC
+M&>SUW)_/Y][&-/%X!D
+CIAWRPAC3OLL7IF$#2
+%3N'DXXCQ:UUQ9OEG9KC4-JPO>
+M+>@E4[^X+^(=%/U0>#9OCCC5_HNIR 0O1VSM-8(W(!0#N3^K;("5@")QS,3"
+M_
+[@3U(4Q/$D?J/I30E>B
+=0G*I?
+M4UC-?@OU)4U/5:\I4)XHW!#O]3YB>>)
+F&?G[I[2]Y"OD/,:)FUY>F\
+M0SL=I6T7^S)NAXQW.&6Z]X-)9.;0]FMO2V^:_^7/T+TDY -7(&]:",@D> ]5
+M"D+?'5*I!,WT=4")5K?'S-#$&
+;MK>!MDS@=G"FH]*6C@S_>>.*
+L%T
+M1,X@_ESD3/?3"_U1.0/X\Y#CNY?!=&>>X')$SB#^/.0$C^;ITIN-R!G$GX
+CW9G '\>
+DH  !4   !A87!L+3(P,C0P.# Q7V1E
+M9BYX;6S=G-MRVS@2AN_S%%K/[
+.1$'H'_TU@4:#RL^_G"_+V5>HFZ):O=AC^W1O
+M!JM8I6)U]&+O]\^_$KOWR\MGSW[^!R%__NOCN]GK*IXN8=7.#FKP+:396=$>
+MS]ICF/U1U5^*KWYV6/HV5_62D)?]UPZJDXNZ.#IN9YQRN6FV^;1^+GAD-DM.
+ME$V&2 ^,!#".0. A*:>B#/2?1\^CQ7>690)692*3 6)CED0DZZUQT>
+:C+_:H^FG-*Q7S3>F_=_'RK
+M_9GH6S/GW+S_]%O3IAAJB-VR^9^_O?L4CV'I2;%J6K^*5P;0?&J_??&Z&C6_
+M_!";-L7SIO_^NRKZM@?TW2',[FS1O2.;9J2[1!@G@NV?-VGOY;/9[-)SOHYU
+M5
+2J6\W6;N2]+5-SWT%Z
+E+"Y=EQ#OE/]
+M9LB=*-7)^:GK;3Y:TS$*J>-I ()78=6%^(0:AWH?K_E;7R1!]J=E.Z'B[;XG
+MU5LM?3&E@[>ZGD!MWQ%9PC) /:74&_U>T[D1>5MAUZ4_08/[L5K.>VT'%4[#
+MA_X(OJ_+^Y.2=+,IM;2_?W^Z^O(UXTBY6!7=Q/$.WZY[Z&P]0@:
+J;8TL?H.RO+A(4BS>KMF@OWJZZQ
+-
+M&%$!S6
+"_RT(4=XXRT^M9CW=!T=E+YI/N1/;16_O#HOFH7-
+M6M@8#%$\:R*Y,\2E",3+!)9;[QB5]P1 ]DWH^:PM748!E&VSN7(5#M\5,V%X
+MW+.,#H3+X]A6/\+'0Q$S$OYU/:_[2?]!BA:W%O.)Z&^KF1#[G9G(%?2)
+MP 69*1 B
+, W@
+M:,A!!_>])/U>"SL+
+'@PN9N) PO_&8
+MJ]#DC3'JH3 '+>P\S/%^VX;)Q\%D^YI?%Z77HA37GD9C2#:0,
+^G8PV#>86''84[AMVV88AQ,_FVZN!1EUJ)PUT@I!$X@*-Q68IY  FX4
+M2)04>)92"68?!O,."SL.
+.)E %W@)PF
+M0@W3W&KJK(@/O3,'+>PXS"G\M@U3C8,I]JFB Z(8U3I;K8D%TQW31(O#S)30
+M&% @4\RJ\#"8=UC8
+M_7TL?] !PJ-=-V&IX+J.0ZB+*KU9I=>^!1R55EPZ
+MG!&4$AA3R1'O
+IR2#R).PO&'VR4!]O#,GK!U
+4QQ.QME?,-PQN0"$*H'S:*+"
+5-JSO/=K0K)ZPD7!]BK.J3
+MJNX'V9>P#ZK355M?'%0)(R\Q*KM0ZQXYPK$Z2;SBD;!(DW6"Z^BG('VOB"
+MQ
+MG +_!(N[=]SYZQR5XVZ*Q^ONL/ZT:(]Q[
+5_BY,^-_3*!L.C
+M(=%97%:25\0'(7"C(+E.5@H*X^HB=]M^6K@?[]9MV&X,[&Z6>56#[W70*((R
+M7)&00'=E/-1!,?5W3.3 ;/:4BE%XKUO;>:"/=MU 8614W:O[+4IY>%RM-CF_
+M ,YMRIH$IE%,D()8Z3U))@@7,K-)CN-XV^+.LQSEP@&>HRI=?]1%V\*J>PSK
+M=+7.ZYN%IY"-2(I(9;L5@5/BLLS$"XC94!^#-:.@#IK=>;+CG3F =U2UZU-5
+M%A&=N#KZ#=?\NO#EPN-2CXMZ(I1VFC+'[1J&&%%2L1R%=9F-JU%OV]QYL"/=
+M.$!U5.WJL(8NQ@"3M_XLI/MI3OTAYVXSKIFVB .W:+BH2R,R"10$R
+N6K+=-
+&:>Y\D1EV1V4T"Z39X9H&Z/S
+MR07OV93,MQ0\-?+C7#S ?U21ZQ/$4UQ8+A@/GXNVA$7V.F!J8' 9T:*;>OI'
+M]S317+ $+(,>>
+HTI9GVO?_;[^T\4R5.4"A#?"Q$1R9+)[
+MJ-:1(&T@5 K&I&3*^W'Y\PUS.T_R\
+BK'
+M#CSM,:I>]0KSN=3E=/VTTJ7P0AM)$E"*TXJCF,8'@Y&8@(L$X-BXTZ(;YG8>
+MZN.=-X!Q@@>R#E!*[
+?_P
+3E9*1D9!14]=04E'649&PUQ3Q\#0Q,1$7MW2UL+(1L_8Q AD
+M"",G)R
+7F+B$I)2JFKJ&II:)J9FY
+MA:65LXNKF[N'IU=P2&A8>$1D5')*:EIZ1F96
+T=GUZ3)
+M4Z9.FSYCYJQ%BY
+>OCH\9.GSYZ_>/GJXZ?/7[Y^^_[CYR^0OQ@9F!EA *N_!('^8F)A869A
+M!_F+D:D
+024S%Y
+MJ/H1Y#6PSXCS6!-9/H-[#.&O6PP\S(S R&,69+!G^/Y+8U$#%P@?_FC?75+/
+MD;D_]^J[%H\*%YG=\QVLKSVM6?EX=;U0C<>/Q;7IRV_>\>==
+]8??>S5MFW9-0_73E=,]^R?.B5Z^;/O#G//C@/'=T
+MIN&&RI#\68Y__*K^B5ZZP.@J$@##K++)85LN;.E>Z_?+47;KEM2[^Y=?N7YJ
+MGN&/XX_BA>).;0N?]')7G4>?=-FM(U6;^8KCUOYV?15TZX?1H6-F6M/+Z_
+6,>R;=;3VSQ/CMNTN=@WA^W;_G'ZL:@K=O[?
+MFFZZN9_1N7Q:]ZMM?=3G7QK,69>/_E/>N%-
+W8%[VR_\,
+M+7+ZU_=$/GP^.WJS5I)B\IYC%RU^577]C'>X?&SU(UZ[@WUBCTIZ_G*NWVGR
+MFKM6WV_[IJV]R6TB'*L6-[ R1"WJTF" 8N;C]AEG;=_9B"=6-6MG5[9_XUF2
+M_IEI7_+ZG3:Q"UP?]7-E6=GLD,]L667X3UQFY1\.T8^R?WN/S:ZWG7HGS;I#
+MQ?!$2Q&'Q0*N+X&N#%&7\Y=
+JICFO.Y%X/IO$V+\^?TM^%JJKV\*=)"7R_C/P+XG??7=2G?O
+M:A=V7M6#7.P_KOU;^MNN8M6Y"V=S;9
+N"&IF/>>M7
+MJVZ]-ENU=T?^O?-F#,S[;+-?]?-5U)T^+"6Z;6I"8V)CX;PWU9/?98=U,6@L
+M@N#_-P%02P,$%     @ RX,!6: XFQ+
+)6:MBWRYOGE^]=NGGT%V]8\73Y[\^!
+"::K@#S?/=.;^EB$+3,8LH'EJ
+M0*8M!23/9)8*+6UN&J.KY?J/9_4O2FY,XNBM-\U?GU_=5M7]L^OK+U^^//VJ
+MRM73HKRYQA"2Z_WHJ]WPKR?COY!F-!)"7#?_^CATL^P:Z,RBZ__\\O:COC5W
+M$BS7FTJN=0VP63[;-#]\6VA9-5X?G5?2.Z+^&]@/ _6/ ,* H*=?-_G5BR=)
+MLG5'6:S,K\8F]>^__?JF%U)
+S_*O?6#7$Z9_IOE6IW,]P^0:
+MNN_.-
+%979O'XP+I2Q7\R=,N7"
+OQB+\P:_/9Q/X
+L4U^W\+^WSEHY[LLJ0GPEZ??@KNT&PK=
+M EC5:4Q1'M,KM!^][=I0#P5U>@@SV.0N?QU^^/KD@WE9[J
+5N=LL,",",DZ RW\YH#Q30*:6 9YI(:1(4VF(S\(S#'/AE6
+NVQEP93)C= "*(S=3M52
+MMZ$5F0 PRR77!.)4>.NR$^'"DGS
+:U+#^6NSVR[@,)[,-4V PT2#I
+M#9*)4EVWQ=D$-TCH4&O# \-DMHVK^"F$\""NIKL\2T"8ICK/ +0
+M.P\;
+ 6YCAE&*+4NBSYO0B7'B]V>(E#> /
+MR7_!VFT0)?>R3#[+E?LJWILRV=S*TC/@]WMJ> $Z"_^PQ>>0^AG%-LJD(]I;
+MN5$-E]W#VY!O5M5F_Y/OL;_?_BQ:'*6WU^'XP/ 4^T-I:G/&S;!>93_5[^K*
+M]TY_=?!/"8*" ))+#*@2"&1IA@&V5DFW&];">N?9_3 75J,#!OH .=E")PVV
+M?\8]X*;QM/L\Y,.D&,
+:\"DL/LHL07U
+MS$P''.,9#"?1#8R&@4S#XV$OF7,%Q%. >2-B+\&3D-@_,CPF?BQ62[VLENN;
+M7]S&NES*U0*YV4/.","&&4"9PB!3A#L50FN1(00AKR)4M_D+2^X[8+)'](]\
+M'
+$B>K6LOKTLC7Q5Y&:1
+M*
+:OF1;W
+-U\.
+MHA"'4 L@-%2 
+I?_.A!N; T&]2CXH
+C'";'
+M%MO=6W\15?SHHQU2_#@#_;CB1Z0; HL?(_2&BQ]]#\]8_!B9?[OX,38X-BEX
+MY3[
+K'/S]5_FVT+DA#*;N2Q *>@2946!8&[-H4P2+#%%!'H57'L1YDD%
+M=J!)@YHXV- 
+L=VZCPWD
+(]T0V!X'Z$W'-[['IXQO(_,
+MOQW>QP9/W//7[Q'>EY^*+^L%)HAC)!3(4N16'9MKH-P^'^0"B2PC4AKD5;\9
+MP)AYM]^\5RK*I(:.W.H?^"=PGQ_'>MHFWXMP_ [_E-+T[?V!S3]G;W]*JG=C
+MWS$THH1C]$/I#/WT5=^ZS]*\DW=FP6F:$Z,IP)()0!&G0*50 FMR0PR35F+K
+M7
+PQDQHTH)+3Y9-QO4UE&B:V0))A!9T!)G$EG2Z#\Q5U!NBT
+MRCI#X^*EA;#ZM*Q69J&0$A+6,
+RBQ'1,8Y*0'HW-+J)C&ET".AD3+IY_
+M.SN56=?'A1[6RVV#@LW"4)A;9"1@&=6 4J5!EN
+Y M1F"F1*2B"XXBE"C''H_8JB9?G2R=P6*]F"^0NES7Y
+I0VVI9F$T8G@4-5= ^(J1O Q_M.>;L?2>[B"4GKJTFBOGXL
+M,R 408 K)#G+B9&0AO0CZ42YL%1@QYW(P'XDW
+Q
+M
+;-0.6$
+!,,$")IB!CQNV^4VFE3&%F5
+)^!
+M
+;!E(=]/C#G&2,& 4CK _F
+
+#J)
+R?.'UI
+^B:NVU.^+^(F\X]Z#Q=*/>(EW""Q">_@
+MNNW._ IND-SI&[CAX?%-]S^Y1Q>402Z1"UQ68*=)I"W(.*- DU0RI#.3:^]-
+M[Z'A"XOPL?-\C17>5[^A/BZR6$)AJO+C$M4Z_W#BDSKF-X9F;Y1_./VN_OBM
+M?P\7PDMG(Z_M-%5'@K%EAFM@#36 &A>=9.:"%10ZYT)CC(Q76^H3RQ>6PB-6
+M8.6US7Y
+THW>,.MN,/Q.ZV?EZN]E= L,JT4D@#
+MF!+KMEB2@8P@"E*D;):G1,C4NP_GL?%Y]E4U7O!5F!,_^&Z@XMA%[9I\B$7L
+ME$X93-@>'1B;>4]T2N-T(]0Q)E(R2[/Y)-7*+! U5BI, >%96I_U5R"C*@=.
+M+#B5A! :V)YS;WD.L3BLY/
+ 0IL#02$#AA&N%$5*
+M:.\;EH-(\\08!YZTT2,C3I^_?,//&;P0%8O"'1 1F4;(30A3?99GCEDC!$\#
+MV-@#$T^_[GY[NUP;M.!*0HH5 REU2:"+:2F0$.= 0X,)DEPHZ=7
+8ZZ=
+M@V-E^:NY6=8%M775=&(2 AO-A0 
+*91PO,E&2&W;B83E'9D
+Z'9[VW/3C_XWO;PX/[
+MUIU#9[LDX(\73_8_
+&ULU9Q9
+%C?M(
+M33*5=3);KLWA2CPU4_NBPM&P69%$%TG']K??)FU-[/@(RZ2'THML21 ;_<>/
+M0'
+K7#=NG.#%:Q3,7J^-7.[T>_$;OSZ^L7+W[Y!R%_
+M_OOS^]G;,IXM8=7,]BOP#:39>=&
+B_CE]&B\\L
+MRP2LRD0F \3&+(E(UEOCHL\)NHLNBM77E^U#\#7,T+U5W3U]M7/2-*
+]^Y?3>OBOH9X6;;WYX?W
+M7^()+#TI5G7C5[$U4!
+[!%^XRLFY'V)
+M7]__WQPRZ0_/5W ;BR7>^V[>_LETG#HC]N^=I]M+D_A
+MU4Y=++'9^K63"O*K'>]/%Z0=5&II9_&?WS^\]]WX:04U$M,Y^QY?N+Y&:^T)
+M'8&+!E8)KKQ;FUB4\5:C1:MM6:T_N? !%MVK\P3%O+ORFU WE8_-'!0"184B
+M&5$B,DA+@E6:*&9=DARQ\_ZVWVV?:^QT-Q0UQ-WC\ML>7AB'A(OVGU84T0ER
+MQ]R5,$_K][M54S0%U$
+>*ELAD']OF7N
+M=K]O#NF;*L[**D&%T\?:GJ_BG>&]#>YUB[U37^&%2#PI%FG]Z5R5RS%&JRG'
+MT.YJ9+"_.S-T.T-507I_-3 />M>YUN"L"EW+IP[Z64V.\2:;?T&EH9UU]Q>^
+MKC_E+TT9O[ZY*.JYS5K8& Q1/&LBN3/$I0C$RP266^\8E8] D'T=NEY?6[HB
+M 19-O7[E.Q(_[
+\(T@*,A!QW
+WG)""Y^-9(J$G!V*$3)Q 5.RY'$9ILD;8U1?$.ZUT L$L24@#-=P
+M
+.X*$1\&5]M*Q?B \8*$7"'(K0!A#
+MP\E!X']-:U=.F&LG$@1*(7 "0272QE$D8.Q-HJ3 LY1*,-L/A 
+![JJ;$:]@Z_4MB\25-UV1OZ79$2NU(((Z)8$;IZSH&RS>:Z$7"'8K
+M0!A#P\E!$+OZYOHF^7I]"Y(*B!CBAHPT@W D!)N(
+N(D"X0'4,%Y
+M#A@*#=_.N-?V-"6&
+4C;#OWCD?NL\+
+$UHI+AZN:4@+G
+MMN2(]]GAE&F"URG)(/(H'-PR._&$\#Q /%W8C5@T/L-QT>X!KYJ/?@GSF&/
+M6)>B^QGG2L$\"2X H4I@7)"H
+?GFV:JK+_3(AY8E1V6+='AU";9PD7O%(6*3).L%U]&-0\F@GIBE7/BLT
+MXXF^$0S]5BS@X]E5!9Y%CA&S($:!Q!#,8)[-N$8'4@)O$CHVPJ&:&Q:GJ6$^
+M*QU/E',C4#CR%P
+-C
+>K.:+-@S:)1.K0A9@M\9I+
+M C8KKR43*
+)K*Z-]!R!/%W20^NECJ4W58E=^*5
+O3E$[_#E*&R+Q)N!R6=>,7_RM.N[C;*QL,CX9$
+M9W'I3%X1'X3 !$YRG:P4%(;5S!ZVW:^"1K>1E:=K/#$I[73XI@+?]9M&$93A
+MBH0$NMUKP'Y3S,D
+1\;#M?H1L2Z5T)(TWBY2#NCZ#ZJ8O7AFGN?)$9=GN,M(VQ6*&:!NC
+M\\D%[]F8O-SI03]JMJ5T.JK>4Z\[$,]P[;QD/!P5S0+FV>N D9/!E5*+=H;L
+MSKQKHKE@"5@&/7"K_T>+_=C8EF+I(#TG9N&H\NT/3GRY7(9R,0?AC3 QD1R9
+M;+\%XTB0-A J!6-2,N7]L#SEEKE^%&Q+0?3I2DZ,P,?R5M=_6_CC.5-,0A"
+(C-@)&TTQ+[3P4!HX/5QEH3AQT4O
+&!!9
+M/_;;.7UGBA_,]D-B6\J?PY4=#8U?]NXHBOY]??WB^HWVH?V5M-
+'-D4$L! A0#%     @ RX,!6?@\4P?."0  >DH  !4
+M             ( !B#H  &%A
+&UL4$L%!@     '  
+
+XML
+
+18
+
+aapl-20240801_htm.xml
+
+IDEA: XBRL DOCUMENT
+
+0000320193
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+us-gaap:CommonStockMember
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A0.000Notesdue2025Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A0.875NotesDue2025Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A1.625NotesDue2026Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A2.000NotesDue2027Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A1.375NotesDue2029Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A3.050NotesDue2029Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A0.500Notesdue2031Member
+
+2024-08-01
+
+2024-08-01
+
+0000320193
+
+aapl:A3.600NotesDue2042Member
+
+2024-08-01
+
+2024-08-01
+
+false
+
+0000320193
+
+8-K
+
+2024-08-01
+
+Apple Inc.
+
+CA
+
+001-36743
+
+94-2404110
+
+One Apple Park Way
+
+Cupertino
+
+CA
+
+95014
+
+408
+
+996-1010
+
+false
+
+false
+
+false
+
+false
+
+Common Stock, $0.00001 par value per share
+
+AAPL
+
+NASDAQ
+
+0.000% Notes due 2025
+
+true
+
+NASDAQ
+
+0.875% Notes due 2025
+
+true
+
+NASDAQ
+
+1.625% Notes due 2026
+
+true
+
+NASDAQ
+
+2.000% Notes due 2027
+
+true
+
+NASDAQ
+
+1.375% Notes due 2029
+
+true
+
+NASDAQ
+
+3.050% Notes due 2029
+
+true
+
+NASDAQ
+
+0.500% Notes due 2031
+
+true
+
+NASDAQ
+
+3.600% Notes due 2042
+
+true
+
+NASDAQ
+
+false

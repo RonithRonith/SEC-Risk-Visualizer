@@ -1,0 +1,3479 @@
+0001193125-20-050232.txt : 20200226
+
+0001193125-20-050232.hdr.sgml : 20200226
+
+20200226171049
+ACCESSION NUMBER:		0001193125-20-050232
+CONFORMED SUBMISSION TYPE:	8-K
+PUBLIC DOCUMENT COUNT:		14
+CONFORMED PERIOD OF REPORT:	20200226
+ITEM INFORMATION:		Regulation FD Disclosure
+ITEM INFORMATION:		Financial Statements and Exhibits
+FILED AS OF DATE:		20200226
+DATE AS OF CHANGE:		20200226
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			MICROSOFT CORP
+		CENTRAL INDEX KEY:			0000789019
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-PREPACKAGED SOFTWARE [7372]
+		IRS NUMBER:				911144442
+		STATE OF INCORPORATION:			WA
+		FISCAL YEAR END:			0630
+
+	FILING VALUES:
+		FORM TYPE:		8-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37845
+		FILM NUMBER:		20657010
+
+	BUSINESS ADDRESS:	
+		STREET 1:		ONE MICROSOFT WAY
+		CITY:			REDMOND
+		STATE:			WA
+		ZIP:			98052-6399
+		BUSINESS PHONE:		425-882-8080
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE MICROSOFT WAY
+		CITY:			REDMOND
+		STATE:			WA
+		ZIP:			98052-6399
+
+8-K
+
+1
+
+d896577d8k.htm
+
+8-K
+
+8-K
+
+false
+
+0000789019
+
+0000789019
+
+2020-02-26
+
+2020-02-26
+
+0000789019
+
+us-gaap:CommonStockMember
+
+2020-02-26
+
+2020-02-26
+
+0000789019
+
+msft:NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember
+
+2020-02-26
+
+2020-02-26
+
+0000789019
+
+msft:NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember
+
+2020-02-26
+
+2020-02-26
+
+0000789019
+
+msft:NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember
+
+2020-02-26
+
+2020-02-26
+
+&#160;
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+WASHINGTON, DC 20549
+
+&#160;
+
+FORM 
+8-K
+
+&#160;
+
+CURRENT REPORT
+
+PURSUANT TO SECTION 13 OR 15(D)
+
+OF THE SECURITIES EXCHANGE ACT OF 1934
+
+Date of Report (Date of earliest event reported) 
+February 26, 2020
+
+&#160;
+
+Microsoft Corporation
+
+&#160;
+
+Washington
+
+&#160;
+
+001-37845
+
+&#160;
+
+91-1144442
+
+(State or Other Jurisdiction
+
+of Incorporation)
+
+&#160;
+
+(Commission
+
+File Number)
+
+&#160;
+
+(IRS Employer
+
+Identification No.)
+
+One Microsoft Way
+, 
+Redmond
+, 
+Washington
+
+&#160;
+
+98052-6399
+
+(
+425
+) 
+
+882-8080
+
+www.microsoft.com/investor
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):
+
+&#9744;
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+&#9744;
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+&#9744;
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+&#9744;
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+Title of each class
+
+&#160;
+
+Trading Symbol
+
+&#160;
+
+Name of exchange on which registered
+
+Common stock, $0.00000625 par value per share
+
+&#160;
+
+MSFT
+
+&#160;
+
+NASDAQ
+
+2.125% Notes due 2021
+
+&#160;
+
+MSFT
+
+&#160;
+
+NASDAQ
+
+3.125% Notes due 2028
+
+&#160;
+
+MSFT
+
+&#160;
+
+NASDAQ
+
+2.625% Notes due 2033
+
+&#160;
+
+MSFT
+
+&#160;
+
+NASDAQ
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter). Emerging growth company&#160;
+
+&#9744;
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. 
+&#9744;
+
+&#160;
+
+Item&#160;7.01. Regulation FD Disclosure
+
+On February&#160;26, 2020, Microsoft Corporation issued a press release updating its revenue guidance for its More Personal Computing segment for the quarter ending March&#160;30, 2020. A copy of the press release is furnished as Exhibit 99.1 to this report.
+
+In accordance with General Instruction B.2 of Form 
+8-K,
+ the information in this Current Report on Form 
+8-K,
+ including Exhibit 99.1, shall not be deemed to be &#8220;filed&#8221; for purposes of Section&#160;18 of the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;), or otherwise subject to the liability of that section, and shall not be incorporated by reference into any registration statement or other document filed under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in such filing.
+
+Item&#160;9.01. Financial Statements and Exhibits
+
+(d) Exhibits:
+
+&#160;
+
+99.1
+
+&#160;
+
+&#160;
+
+Press release, dated February&#160;26, 2020, issued by Microsoft Corporation 
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+104
+
+&#160;
+
+&#160;
+
+Cover Page Interactive Data File (embedded within the Inline XBRL document)
+
+SIGNATURE
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.
+
+&#160;
+
+MICROSOFT CORPORATION
+
+&#160;
+
+(Registrant)
+
+&#160;
+
+&#160;
+
+&#160;
+
+Date: February&#160;26, 2020
+
+&#160;
+
+/s/ 
+Frank H. Brod
+
+&#160;
+
+Frank H. Brod
+
+&#160;
+
+Corporate Vice President, Finance and
+
+Administration;
+
+Chief Accounting Officer
+
+EX-99.1
+
+2
+
+d896577dex991.htm
+
+EX-99.1
+
+EX-99.1
+
+Exhibit 99.1 
+
+Microsoft Update on Q3 FY20 Guidance 
+
+REDMOND, Wash. &#151; February
+
+&nbsp;26, 2020 &#151; 
+As Microsoft closely monitors the impact of the 
+COVID-19
+ health emergency, our top priority remains the health and
+safety of our employees, customers, partners, and communities. Our global health response team is acting to help protect our employees in accordance with global health authorities&#146; guidance. Worldwide, Microsoft employees are working to support
+organizations addressing the challenges on the ground. Microsoft also continues to make donations to relief and containment efforts, including directly providing technology to help hospitals and medical workers. 
+
+On January&nbsp;29, as part of our second quarter of fiscal year 2020 earnings call, we issued quarterly revenue guidance for our More Personal
+Computing segment between $10.75 and $11.15&nbsp;billion, which included a wider than usual range to reflect uncertainty related to the public health situation in China. Although we see strong Windows demand in line with our expectations, the supply
+chain is returning to normal operations at a slower pace than anticipated at the time of our Q2 earnings call. As a result, for the third quarter of fiscal year 2020, we do not expect to meet our More Personal Computing segment guidance as Windows
+OEM and Surface are more negatively impacted than previously anticipated. All other components of our Q3 guidance remain unchanged. 
+
+As
+the conditions evolve, Microsoft will act to ensure the health and safety of our employees, customers, and partners during this difficult period. We will also continue to partner with local and global health authorities to provide additional
+assistance. We deeply appreciate the commitment of the people and organizations that have united to address this health emergency; our thoughts are with all of those affected across the world. 
+
+About Microsoft 
+
+Microsoft (Nasdaq &#147;MSFT&#148; @microsoft) enables digital transformation for the era of an intelligent cloud and an intelligent edge. Its
+mission is to empower every person and every organization on the planet to achieve more. 
+
+Forward-Looking Statements 
+
+Statements in this release are &#147;forward-looking statements&#148; based on current expectations and assumptions that are subject to risks and
+uncertainties. Actual results could differ materially because of factors described above as well as: 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+intense competition in all of our markets that may lead to lower revenue or operating margins;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+increasing focus on cloud-based services presenting execution and competitive risks;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+significant investments in products and services that may not achieve expected returns;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+acquisitions, joint ventures, and strategic alliances that may have an adverse effect on our
+business; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+impairment of goodwill or amortizable intangible assets causing a significant charge to earnings;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+cyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs,
+liability claims, or harm to our reputation or competitive position; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+disclosure and misuse of personal data that could cause liability and harm to our reputation;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+the possibility that we may not be able to protect information stored in our products and services
+from use by others; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+abuse of our advertising or social platforms that may harm our reputation or user engagement;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+the development of the internet of things presenting security, privacy, and execution risks;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+issues about the use of AI in our offerings that may result in competitive harm, legal liability, or
+reputational harm; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+excessive outages, data losses, and disruptions of our online services if we fail to maintain an
+adequate operations infrastructure; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+quality or supply problems; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+the possibility that we may fail to protect our source code; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+legal changes, our evolving business model, piracy, and other factors may decrease the value of our
+intellectual property; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+claims that Microsoft has infringed the intellectual property rights of others;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+claims against us that may result in adverse outcomes in legal disputes;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+government litigation and regulatory activity relating to competition rules that may limit how we
+design and market our products; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+potential liability under trade protection, anti-corruption, and other laws resulting from our global
+operations; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+laws and regulations relating to the handling of personal data that may impede the adoption of our
+services or result in increased costs, legal claims, fines, or reputational damage; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+additional tax liabilities; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+damage to our reputation or our brands that may harm our business and operating results;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+exposure to increased economic and operational uncertainties from operating a global business,
+including the effects of foreign currency exchange; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+uncertainties relating to our business with government customers; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+adverse economic or market conditions that may harm our business; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+catastrophic events or 
+geo-political
+ conditions that may
+disrupt our business; and 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+the dependence of our business on our ability to attract and retain talented employees.
+
+For more information about risks and uncertainties associated with Microsoft&#146;s business, please refer to the
+&#147;Management&#146;s Discussion and Analysis of Financial Condition and Results of Operations&#148; and &#147;Risk Factors&#148; sections of Microsoft&#146;s SEC filings, including, but not limited to, its annual report on Form 
+10-K
+ and quarterly reports on Form 
+10-Q,
+ copies of which may be obtained by contacting Microsoft&#146;s Investor Relations department at (800)
+
+285-7772
+ or at Microsoft&#146;s Investor Relations website at 
+
+http://www.microsoft.com/en-us/investor
+
+. 
+
+All information in this release is as of February&nbsp;26, 2020. The company undertakes no duty to update any forward-looking statement to conform
+the statement to actual results or changes in the company&#146;s expectations. 
+
+For more information, press only: 
+
+Microsoft Media Relations, WE Communications for Microsoft, (425) 
+638-7777,
+
+rrt@we-worldwide.com
+
+For more information, financial analysts and investors only:
+
+Michael Spencer, General Manager, Investor Relations, (425) 
+706-4400
+
+Note to editors: For more information, news and perspectives from Microsoft, please visit the Microsoft News Center at
+
+http://www.microsoft.com/news
+. 
+
+EX-101.SCH
+
+3
+
+msft-20200226.xsd
+
+XBRL TAXONOMY EXTENSION SCHEMA
+
+100000 - Document - Document and Entity Information
+
+link:calculationLink
+
+link:presentationLink
+
+link:definitionLink
+
+EX-101.DEF
+
+4
+
+msft-20200226_def.xml
+
+XBRL TAXONOMY EXTENSION DEFINITION LINKBASE
+
+EX-101.LAB
+
+5
+
+msft-20200226_lab.xml
+
+XBRL TAXONOMY EXTENSION LABEL LINKBASE
+
+Cover [Abstract]
+
+Cover [Abstract]
+
+Amendment Flag
+
+Amendment Flag
+
+Entity Central Index Key
+
+Entity Central Index Key
+
+Class of Stock [Axis]
+
+Class of Stock [Axis]
+
+Class of Stock [Domain]
+
+Class of Stock [Domain]
+
+Document Type
+
+Document Type
+
+Document Period End Date
+
+Document Period End Date
+
+Entity Registrant Name
+
+Entity Registrant Name
+
+Entity Incorporation, State or Country Code
+
+Entity Incorporation, State or Country Code
+
+Entity File Number
+
+Entity File Number
+
+Entity Tax Identification Number
+
+I.R.S. Employer Identification No.
+
+Entity Address, Address Line One
+
+Entity Address, Address Line One
+
+Entity Address, City or Town
+
+Entity Address, City or Town
+
+Entity Address State Or Province
+
+Entity Address, State or Province
+
+Entity Address, Postal Zip Code
+
+Entity Address, Postal Zip Code
+
+City Area Code
+
+City Area Code
+
+Local Phone Number
+
+Local Phone Number
+
+Written Communications
+
+Written Communications
+
+Soliciting Material
+
+Soliciting Material
+
+Pre-commencement Tender Offer
+
+Pre-commencement Tender Offer
+
+Pre-commencement Issuer Tender Offer
+
+Pre-commencement Issuer Tender Offer
+
+Title of 12(b) Security
+
+Title of 12(b) Security
+
+Trading Symbol
+
+Trading Symbol
+
+Security Exchange Name
+
+Security Exchange Name
+
+Entity Emerging Growth Company
+
+Entity Emerging Growth Company
+
+Document And Entity Information [Table]
+
+Document And Entity Information [Table]
+
+Document And Entity Information [Line Items]
+
+Document And Entity Information [Line Items]
+
+Common stock, $0.00000625 par value per share [Member]
+
+Common stock, $0.00000625 par value per share [Member]
+
+2.125% Notes due 2021 [Member]
+
+2.125% Notes due 2021 [Member]
+
+3.125% Notes due 2028 [Member]
+
+3.125% Notes due 2028 [Member]
+
+2.625% Notes due 2033 [Member]
+
+2.625% Notes due 2033 [Member]
+
+EX-101.PRE
+
+6
+
+msft-20200226_pre.xml
+
+XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE
+
+EXCEL
+
+7
+
+Financial_Report.xlsx
+
+IDEA: XBRL DOCUMENT
+
+begin 644 Financial_Report.xlsx
+M4$L#!!0    ( %>)6E ?(\\#P    !,"   +    7W)E;',O+G)E;'.MDD^+
+MPD ,Q;]*F?L:5\'#8CUYZ6U9_ )Q)OU#.Y,A$[%^>X>];+=44/ 87O+>CT?V
+M/S2@=AQ2V\54C'X(J32M:OP"2+8ECVG%D4)6:A:/FD=I(*+ML2'8K-
+RGGD7E2B.5^S3%":4A+
+,*P).B0\5?UX^8 TBTH_0(:+L A#&^NQT:E8(C
+M-R."?S]PN -02P,$%     @ 5XE:4"?HAPZ"    L0   !    !D;V-0
+&UL38Y-"\(P$$3_2NG=;BGH06) L$?!D_>0;FP@R8;-"OGYIH(?
+MMWF\81AU8\K(XK%T-8943OTJDH\ Q:X831F:3LTXXFBD(3^ G/,6+V2?$9/
+M-(X'P"J8%EQV^3O8:W7..7AKQ%/25V^9"CGIYFHQ*/B76_..7+8\#?NW_+""
+MWTG] E!+ P04    " !7B5I0!EB7?>X    K @  $0   &1O8U!R;W!S+V-O
+M
+&ULS9+!:L,P#(9?9?B>R$Y&!R;-I:.G#@8K;.QF;+4UBQ-C:R1]^SE>
+MFS*V!]C1TN]/GT"-]E(/ 9_#X#&0Q7@WN:Z/4OLU.Q%Y"1#U"9V*94KTJ7D8
+M@E.4GN$(7ND/=42H.%^!0U)&D8(96/B%R-K&:*D#*AK"!6_T@O>?H
+_"V@68J[^B
+Q'.N
+'O:O>1U"]M'4KW&]"M:26>/:W:=_%IO'O=;UE:\X@6OBFJU%P]2
+621A'^_1S80RY8-[9)-NIL\!"SI^\Y%1^?H.'GS
+M[BYBZ(:(E/)X8-DOV]:[MR_>X%
+#BVR]*+
+41B1%G\@MNN01.+5)#3(3/PB=AIAJ4!P"I DQEJ&&^+3&K!'@$WVWO@C(
+MWXV(]ZMOFCU7H5A)VH3X$$8:XIQSYG/1;/L'I4;1]E6\W*.76!4!EQC?-*HU
+M+,76>)7 \:V
+@S&L%&KQMUAVC2/'K^!?F
+ACA*FNVB
+PTG!Z(++9OVX?H;5,VPLCO='U!=*
+MY \FIS_I,C0'HYI9";V$5FJ?JH
+,@H%\;D>/N5Z> HWEL:\4*Z">P'_
+MT=HWPJOX@L Y?RY]SZ7ON?0]H=*W-R-]9\'3BUO>1FY;Q/NN,=K7-"XH8U=R
+MS
+TS0LS0[=R
+M2^JVE+ZU)CA*]+',
+RPP[9SR2';9WH!TU^_9==N0CI3!3ET.X&D*^ VVZ
+MG=PZ.)Z8D;D*TU*0;\/YZ
+?8T='[Y\%1L*/O/)8=QXCR
+MHB'NH8:8S\-#AWE[7YAGE
+APYY=
+KRMYE
+ML
+F4Q9Z;RWRT,"2Q;B%D2XDU=[=7G
+MFYRN>B)V^I=WP6#R_7#)1P_E.^=?]%U#KG[VW>/Z;I,[2$R<>
+ >LX=SFWJXPD6L_UC6'ODR
+MWSEPVSK> U[F$RQ#I'[!?8J*@!&K8KZZKT_Y)9P[M'OQ@2";_-;;I/;=X Q\
+MU*M:I60K$3]+!WP?D@9CC%OT-%^/%&*MIK&MQMHQ#'F 6/,,H68XWX=%FAHS
+MU8NL.8T*;T'50.4_V]0-:/8--!R1!5XQF;8VH^1."CS
+)6E"3N?  -@,  #41   8    >&PO=V]R:W-H965T
+&ULC9CK;IM $(5?!?$ @=W!ET2VI295U4JM%*5J^YO8:QL%6!?6
+M=OKV73"QK)TS$G_,[
+.EV.U=MR-9+0[YSOPT[M?AN?%;R;7+IJA,W1:VCAJS
+M7
+;+EGV+C]LMX'D
+-%H6\4ZJI(?.^K@88&NB^GFW*-RPF64U^>W913,#ZNR+!!!@TR5CX)
+M#+ABB@TFT&#"RF>! 5?,L
+@"-#/!!?.N.,YZ
+M'KH S;W@@IE7G&ABMP:ND6+!U"O.-+%+C&LD$\R]XE23#DVX1C#1&'S-H:;P
+M,@8:R01SKSG3%%[%0".9"#=LCC0)&&B,M*:Q]WR-:=6
+:Z49JM
+MZU9G?KVYO,A?-IP]#!\IDNN7DM5_4$L#!!0    ( %>)6E"M8-O(E0(  %,'
+M   4    >&PO
+:&W@
+M)4V$OFSLC,F^N:Z.=I@R[
+ULI$J9H4^U=76FD,5ZAVC2Q T\K^>FC(L&
+MY(+_R7$L
+$P(O\,J;9ZY1)1
+*2DEAL#8ZDRJ2KK
+L,T86E(%$@%AWHK
+M\DC&%O_#J(;LFB
+^Z$=1!:@C>S'IC5 &7"
+5Q>B'7C=H]=I]JT
+P*X1D35OV+\U 3:B.CWTWXY#G%1/!Z01
+)6E"ZH3F*UP$  #(&   -    >&PO
+M
+C"@J"RL.?!U[2=MH'
+GTP!07FA:9'M23PIY49M"8TQ-E1=88O2-W
+M- (^E2L@%RYS^LBE*)V8
+BF0TR0@_6L,)]$+*A<>);1Q
+M 62Q0OR62_I/@=7KO2NDW 2F- )%9CDB./WDG3EY!G\)D
+
+M[A/FP1
+S'A
+13MK_Z_O,M_HI@MW7-H
+MT:L&W5!2#D*BT(O&3M0U1'GAA
+_GUM#P0>)S
+M6/$
+HQ:#>S@7WOT3Q U!+ P04    " !7B5I0
+M%FTC?T,!   \ @  #P   'AL+W=O
++N)!NRPH_(WD#+UW?M*(7>>K)W=CP[.UZ
+T)-X%>*X-F[OD.[+^1$B@9]
+MH&V
+:9U>Q49ZQ!/"+[(#3UC](9(J/Q1[
+M+>0L9\$C!BQ1(WT7,MTU2-XBNUHCY3">0XAS_Y\87=-@!2M7]08L#3EZT'&Z
+M#2UV00JK#!1RI AE:_%HB=V(M1VDF!MWX='K>MB+.+&+6>'GR V_KB?)^.BV
+MA@8MU&\\(##.(50;+^*1=*:W=Y-[#KO7^H&Q=_OJ5-*/&N/'+7\ 4$L#!!0
+M   ( %>)6E#_P"8(O0   (4"   :    >&PO7W)E;',O=V]R:V)O;VLN>&UL
+M+G)E;'.MDD$*@S 0 +\B>4!7;>FAJ*=>O+;]0-#5B)J$[);J[YMZ44&A!R\)
+M8
+LX'LQYT4,CQT>7S%1]_276
+
+M@C"MA[_)1/TUP.K795]02P,$%     @ 5XE:4 N/V ,A 0  5P0  !,   !;
+M0V]N=&5N=%]4>7!E
+&ULM51-3\,P#/TK4Z]HS>#  6V[ %>8!'\@)&X;
+M-5^RO=']>]QN0V(J8FC;)8GS[/=>$BOS]VT&FG3!1UH4#7-^4(I, T%3F3)$
+M0:J$0;.$6*NL3:MK4'>SV;TR*3)$GG+/42SG3U#IM>?)XVZ_IUX4.F?OC&:7
+MHMI$>T0ZW1.6"'[(H
+L&$)V%?UE+
+M5>4,V&3604I*R@C:4@/ P9?4: 3[QNABO?>[TL@O.@BQZKSZD5!>SP=O/8P;
+M&)!+*K.T!8Q)#
+PGPG;83UVX=\@J6$Z[];_:'29RZ!=_,W(1TKM05\-_\GR"U!+ 0(4 Q0
+M   ( %>)6E ?(\\#P    !,"   +              "  0    !?
+)6E GZ(
+D   !D;V-0
+&UL4$L! A0#%     @ 5XE:4 98EWWN
+M*P(  !$              ( !F0$  &1O8U!R;W!S+V-O
+&UL4$L! A0#
+M%     @ 5XE:4)E
+&PO=V]R:W-H965T
+&UL4$L! A0#
+M%     @ 5XE:4*U@V\B5 @  4P
+&UL4$L! A0#%     @ 5XE:4+JA.8K7 0  ,@8   T
+M             ( !*@\  'AL+W-T>6QE
+&PO=V]R:V)O;VLN>&UL
+M4$L! A0#%     @ 5XE:4/_ )@B]    A0(  !H              ( !G!(
+M 'AL+U]R96QS+W=O
+
+XML
+
+8
+
+report.css
+
+IDEA: XBRL DOCUMENT
+
+/* Updated 2009-11-04 */
+/* v2.2.0.24 */
+
+/* DefRef Styles */
+..report table.authRefData{
+	background-color: #def;
+	border: 2px solid #2F4497;
+	font-size: 1em;
+	position: absolute;
+}
+
+..report table.authRefData a {
+	display: block;
+	font-weight: bold;
+}
+
+..report table.authRefData p {
+	margin-top: 0px;
+}
+
+..report table.authRefData .hide {
+	background-color: #2F4497;
+	padding: 1px 3px 0px 0px;
+	text-align: right;
+}
+
+..report table.authRefData .hide a:hover {
+	background-color: #2F4497;
+}
+
+..report table.authRefData .body {
+	height: 150px;
+	overflow: auto;
+	width: 400px;
+}
+
+..report table.authRefData table{
+	font-size: 1em;
+}
+
+/* Report Styles */
+..pl a, .pl a:visited {
+	color: black;
+	text-decoration: none;
+}
+
+/* table */
+..report {
+	background-color: white;
+	border: 2px solid #acf;
+	clear: both;
+	color: black;
+	font: normal 8pt Helvetica, Arial, san-serif;
+	margin-bottom: 2em;
+}
+
+..report hr {
+	border: 1px solid #acf;
+}
+
+/* Top labels */
+..report th {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+	text-align: center;
+}
+
+..report th.void	{
+	background-color: transparent;
+	color: #000000;
+	font: bold 10pt Helvetica, Arial, san-serif;
+	text-align: left;
+}
+
+..report .pl {
+	text-align: left;
+	vertical-align: top;
+	white-space: normal;
+	width: 200px;
+	white-space: normal; /* word-wrap: break-word; */
+}
+
+..report td.pl a.a {
+	cursor: pointer;
+	display: block;
+	width: 200px;
+	overflow: hidden;
+}
+
+..report td.pl div.a {
+	width: 200px;
+}
+
+..report td.pl a:hover {
+	background-color: #ffc;
+}
+
+/* Header rows... */
+..report tr.rh {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+}
+
+/* Calendars... */
+..report .rc {
+	background-color: #f0f0f0;
+}
+
+/* Even rows... */
+..report .re, .report .reu {
+	background-color: #def;
+}
+
+..report .reu td {
+	border-bottom: 1px solid black;
+}
+
+/* Odd rows... */
+..report .ro, .report .rou {
+	background-color: white;
+}
+
+..report .rou td {
+	border-bottom: 1px solid black;
+}
+
+..report .rou table td, .report .reu table td {
+	border-bottom: 0px solid black;
+}
+
+/* styles for footnote marker */
+..report .fn {
+	white-space: nowrap;
+}
+
+/* styles for numeric types */
+..report .num, .report .nump {
+	text-align: right;
+	white-space: nowrap;
+}
+
+..report .nump {
+	padding-left: 2em;
+}
+
+..report .nump {
+	padding: 0px 0.4em 0px 2em;
+}
+
+/* styles for text types */
+..report .text {
+	text-align: left;
+	white-space: normal;
+}
+
+..report .text .big {
+	margin-bottom: 1em;
+	width: 17em;
+}
+
+..report .text .more {
+	display: none;
+}
+
+..report .text .note {
+	font-style: italic;
+	font-weight: bold;
+}
+
+..report .text .small {
+	width: 10em;
+}
+
+..report sup {
+	font-style: italic;
+}
+
+..report .outerFootnotes {
+	font-size: 1em;
+}
+
+XML
+
+9
+
+R1.htm
+
+IDEA: XBRL DOCUMENT
+
+/* Do Not Remove This Comment */
+
+							function toggleNextSibling (e) {
+							if (e.nextSibling.style.display=='none') {
+							e.nextSibling.style.display='block';
+							} else { e.nextSibling.style.display='none'; }
+							}
+
+v3.19.3.a.u2
+
+Document and Entity Information
+
+Feb. 26, 2020
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Amendment Flag
+
+false
+
+Entity Central Index Key
+
+0000789019
+
+Document Type
+
+8-K
+
+Document Period End Date
+
+Feb. 26,  2020
+
+Entity Registrant Name
+
+Microsoft Corporation
+
+Entity Incorporation, State or Country Code
+
+WA
+
+Entity File Number
+
+001-37845
+
+I.R.S. Employer Identification No.
+
+91-1144442
+
+Entity Address, Address Line One
+
+One Microsoft Way
+
+Entity Address, City or Town
+
+Redmond
+
+Entity Address, State or Province
+
+WA
+
+Entity Address, Postal Zip Code
+
+98052-6399
+
+City Area Code
+
+425
+
+Local Phone Number
+
+882-8080
+
+Written Communications
+
+false
+
+Soliciting Material
+
+false
+
+Pre-commencement Tender Offer
+
+false
+
+Pre-commencement Issuer Tender Offer
+
+false
+
+Entity Emerging Growth Company
+
+false
+
+Common stock, $0.00000625 par value per share [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+Common stock, $0.00000625 par value per share
+
+Trading Symbol
+
+MSFT
+
+Security Exchange Name
+
+NASDAQ
+
+2.125% Notes due 2021 [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+2.125% Notes due 2021
+
+Trading Symbol
+
+MSFT
+
+Security Exchange Name
+
+NASDAQ
+
+3.125% Notes due 2028 [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+3.125% Notes due 2028
+
+Trading Symbol
+
+MSFT
+
+Security Exchange Name
+
+NASDAQ
+
+2.625% Notes due 2033 [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Title of 12(b) Security
+
+2.625% Notes due 2033
+
+Trading Symbol
+
+MSFT
+
+Security Exchange Name
+
+NASDAQ
+
+X
+
+- Definition
+
+Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_AmendmentFlag
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Area code of city
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_CityAreaCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The end date of the period reflected on the cover page if a periodic report. For all other reports and registration statements containing historical data, it is the date up through which that historical data is presented.  If there is no historical data in the report, use the filing date. The format of the date is CCYY-MM-DD.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_DocumentPeriodEndDate
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:dateItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_DocumentType
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:submissionTypeItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Address Line 1 such as Attn, Building Name, Street Name
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressAddressLine1
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the City or Town
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressCityOrTown
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Code for the postal or zip code
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressPostalZipCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the state or province.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressStateOrProvince
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:stateOrProvinceItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Regulation 12B
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityCentralIndexKey
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:centralIndexKeyItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Indicate if registrant meets the emerging growth company criteria.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Regulation 12B
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityEmergingGrowthCompany
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityFileNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:fileNumberItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Two-character EDGAR code representing the state or country of incorporation.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityIncorporationStateCountryCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:edgarStateCountryItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Regulation 12B
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityRegistrantName
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Regulation 12B
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityTaxIdentificationNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:employerIdItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Local phone number for entity.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_LocalPhoneNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 13e
+ -Subsection 4c
+
++ Details
+
+ Name:
+
+dei_PreCommencementIssuerTenderOffer
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 14d
+ -Subsection 2b
+
++ Details
+
+ Name:
+
+dei_PreCommencementTenderOffer
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Title of a 12(b) registered security.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b
+
++ Details
+
+ Name:
+
+dei_Security12bTitle
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:securityTitleItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the Exchange on which a security is registered.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection d1-1
+
++ Details
+
+ Name:
+
+dei_SecurityExchangeName
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:edgarExchangeCodeItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Section 14a
+ -Number 240
+ -Subsection 12
+
++ Details
+
+ Name:
+
+dei_SolicitingMaterial
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Trading symbol of an instrument as listed on an exchange.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_TradingSymbol
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:tradingSymbolItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Securities Act
+ -Number 230
+ -Section 425
+
++ Details
+
+ Name:
+
+dei_WrittenCommunications
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- References
+
+No definition available.
+
++ Details
+
+ Name:
+
+msft_DocumentAndEntityInformationLineItems
+
+ Namespace Prefix:
+
+msft_
+
+ Data Type:
+
+xbrli:stringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=us-gaap_CommonStockMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=msft_NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=msft_NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=msft_NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+XML
+
+10
+
+Show.js
+
+IDEA: XBRL DOCUMENT
+
+// Edgar(tm) Renderer was created by staff of the U.S. Securities and Exchange Commission.  Data and content created by government employees within the scope of their employment are not subject to domestic copyright protection. 17 U.S.C. 105.
+var Show={};Show.LastAR=null,Show.showAR=function(a,r,w){if(Show.LastAR)Show.hideAR();var e=a;while(e&&e.nodeName!='TABLE')e=e.nextSibling;if(!e||e.nodeName!='TABLE'){var ref=((window)?w.document:document).getElementById(r);if(ref){e=ref.cloneNode(!0);
+e.removeAttribute('id');a.parentNode.appendChild(e)}}
+if(e)e.style.display='block';Show.LastAR=e};Show.hideAR=function(){Show.LastAR.style.display='none'};Show.toggleNext=function(a){var e=a;while(e.nodeName!='DIV')e=e.nextSibling;if(!e.style){}else if(!e.style.display){}else{var d,p_;if(e.style.display=='none'){d='block';p='-'}else{d='none';p='+'}
+e.style.display=d;if(a.textContent){a.textContent=p+a.textContent.substring(1)}else{a.innerText=p+a.innerText.substring(1)}}}
+
+JSON
+
+12
+
+MetaLinks.json
+
+IDEA: XBRL DOCUMENT
+
+{
+ "instance": {
+  "d896577d8k.htm": {
+   "axisCustom": 0,
+   "axisStandard": 1,
+   "contextCount": 5,
+   "dts": {
+    "definitionLink": {
+     "local": [
+      "msft-20200226_def.xml"
+     ],
+     "remote": [
+      "http://xbrl.fasb.org/us-gaap/2019/elts/us-gaap-eedm-def-2019-01-31.xml",
+      "http://xbrl.fasb.org/srt/2019/elts/srt-eedm1-def-2019-01-31.xml"
+     ]
+    },
+    "inline": {
+     "local": [
+      "d896577d8k.htm"
+     ]
+    },
+    "labelLink": {
+     "local": [
+      "msft-20200226_lab.xml"
+     ],
+     "remote": [
+      "https://xbrl.sec.gov/dei/2019/dei-doc-2019-01-31.xml"
+     ]
+    },
+    "presentationLink": {
+     "local": [
+      "msft-20200226_pre.xml"
+     ]
+    },
+    "referenceLink": {
+     "remote": [
+      "https://xbrl.sec.gov/dei/2019/dei-ref-2019-01-31.xml"
+     ]
+    },
+    "schema": {
+     "local": [
+      "msft-20200226.xsd"
+     ],
+     "remote": [
+      "http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xl-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xlink-2003-12-31.xsd",
+      "https://xbrl.sec.gov/dei/2019/dei-2019-01-31.xsd",
+      "http://www.xbrl.org/2005/xbrldt-2005.xsd",
+      "http://www.xbrl.org/dtr/type/nonNumeric-2009-12-16.xsd",
+      "http://www.xbrl.org/dtr/type/numeric-2009-12-16.xsd",
+      "http://xbrl.fasb.org/us-gaap/2019/elts/us-gaap-2019-01-31.xsd",
+      "http://xbrl.fasb.org/us-gaap/2019/elts/us-roles-2019-01-31.xsd",
+      "http://xbrl.fasb.org/srt/2019/elts/srt-2019-01-31.xsd",
+      "http://www.xbrl.org/2006/ref-2006-02-27.xsd",
+      "http://xbrl.fasb.org/srt/2019/elts/srt-types-2019-01-31.xsd",
+      "http://xbrl.fasb.org/srt/2019/elts/srt-roles-2019-01-31.xsd",
+      "https://xbrl.sec.gov/country/2017/country-2017-01-31.xsd",
+      "http://xbrl.fasb.org/us-gaap/2019/elts/us-types-2019-01-31.xsd",
+      "http://www.xbrl.org/lrr/role/deprecated-2009-12-16.xsd"
+     ]
+    }
+   },
+   "elementCount": 31,
+   "entityCount": 1,
+   "hidden": {
+    "http://xbrl.sec.gov/dei/2019-01-31": 2,
+    "total": 2
+   },
+   "keyCustom": 0,
+   "keyStandard": 95,
+   "memberCustom": 3,
+   "memberStandard": 1,
+   "nsprefix": "msft",
+   "nsuri": "http://www.microsoft.com/20200226",
+   "report": {
+    "R1": {
+     "firstAnchor": {
+      "ancestors": [
+       "p",
+       "div",
+       "body",
+       "html"
+      ],
+      "baseRef": "d896577d8k.htm",
+      "contextRef": "duration_2020-02-26_to_2020-02-26",
+      "decimals": null,
+      "first": true,
+      "lang": "en-US",
+      "name": "dei:DocumentType",
+      "reportCount": 1,
+      "unique": true,
+      "unitRef": null,
+      "xsiNil": "false"
+     },
+     "groupType": "document",
+     "isDefault": "true",
+     "longName": "100000 - Document - Document and Entity Information",
+     "role": "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation",
+     "shortName": "Document and Entity Information",
+     "subGroupType": "",
+     "uniqueAnchor": {
+      "ancestors": [
+       "p",
+       "div",
+       "body",
+       "html"
+      ],
+      "baseRef": "d896577d8k.htm",
+      "contextRef": "duration_2020-02-26_to_2020-02-26",
+      "decimals": null,
+      "first": true,
+      "lang": "en-US",
+      "name": "dei:DocumentType",
+      "reportCount": 1,
+      "unique": true,
+      "unitRef": null,
+      "xsiNil": "false"
+     }
+    }
+   },
+   "segmentCount": 4,
+   "tag": {
+    "dei_AmendmentFlag": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.",
+        "label": "Amendment Flag",
+        "terseLabel": "Amendment Flag"
+       }
+      }
+     },
+     "localname": "AmendmentFlag",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_CityAreaCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Area code of city",
+        "label": "City Area Code",
+        "terseLabel": "City Area Code"
+       }
+      }
+     },
+     "localname": "CityAreaCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_CoverAbstract": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Cover page.",
+        "label": "Cover [Abstract]",
+        "terseLabel": "Cover [Abstract]"
+       }
+      }
+     },
+     "localname": "CoverAbstract",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "xbrltype": "stringItemType"
+    },
+    "dei_DocumentPeriodEndDate": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "The end date of the period reflected on the cover page if a periodic report. For all other reports and registration statements containing historical data, it is the date up through which that historical data is presented.  If there is no historical data in the report, use the filing date. The format of the date is CCYY-MM-DD.",
+        "label": "Document Period End Date",
+        "terseLabel": "Document Period End Date"
+       }
+      }
+     },
+     "localname": "DocumentPeriodEndDate",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "dateItemType"
+    },
+    "dei_DocumentType": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.",
+        "label": "Document Type",
+        "terseLabel": "Document Type"
+       }
+      }
+     },
+     "localname": "DocumentType",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "submissionTypeItemType"
+    },
+    "dei_EntityAddressAddressLine1": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Address Line 1 such as Attn, Building Name, Street Name",
+        "label": "Entity Address, Address Line One",
+        "terseLabel": "Entity Address, Address Line One"
+       }
+      }
+     },
+     "localname": "EntityAddressAddressLine1",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressCityOrTown": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Name of the City or Town",
+        "label": "Entity Address, City or Town",
+        "terseLabel": "Entity Address, City or Town"
+       }
+      }
+     },
+     "localname": "EntityAddressCityOrTown",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressPostalZipCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Code for the postal or zip code",
+        "label": "Entity Address, Postal Zip Code",
+        "terseLabel": "Entity Address, Postal Zip Code"
+       }
+      }
+     },
+     "localname": "EntityAddressPostalZipCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressStateOrProvince": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Name of the state or province.",
+        "label": "Entity Address State Or Province",
+        "terseLabel": "Entity Address, State or Province"
+       }
+      }
+     },
+     "localname": "EntityAddressStateOrProvince",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stateOrProvinceItemType"
+    },
+    "dei_EntityCentralIndexKey": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.",
+        "label": "Entity Central Index Key",
+        "terseLabel": "Entity Central Index Key"
+       }
+      }
+     },
+     "localname": "EntityCentralIndexKey",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "centralIndexKeyItemType"
+    },
+    "dei_EntityEmergingGrowthCompany": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Indicate if registrant meets the emerging growth company criteria.",
+        "label": "Entity Emerging Growth Company",
+        "terseLabel": "Entity Emerging Growth Company"
+       }
+      }
+     },
+     "localname": "EntityEmergingGrowthCompany",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_EntityFileNumber": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.",
+        "label": "Entity File Number",
+        "terseLabel": "Entity File Number"
+       }
+      }
+     },
+     "localname": "EntityFileNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "fileNumberItemType"
+    },
+    "dei_EntityIncorporationStateCountryCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Two-character EDGAR code representing the state or country of incorporation.",
+        "label": "Entity Incorporation, State or Country Code",
+        "terseLabel": "Entity Incorporation, State or Country Code"
+       }
+      }
+     },
+     "localname": "EntityIncorporationStateCountryCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "edgarStateCountryItemType"
+    },
+    "dei_EntityRegistrantName": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.",
+        "label": "Entity Registrant Name",
+        "terseLabel": "Entity Registrant Name"
+       }
+      }
+     },
+     "localname": "EntityRegistrantName",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityTaxIdentificationNumber": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.",
+        "label": "Entity Tax Identification Number",
+        "terseLabel": "I.R.S. Employer Identification No."
+       }
+      }
+     },
+     "localname": "EntityTaxIdentificationNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "employerIdItemType"
+    },
+    "dei_LocalPhoneNumber": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Local phone number for entity.",
+        "label": "Local Phone Number",
+        "terseLabel": "Local Phone Number"
+       }
+      }
+     },
+     "localname": "LocalPhoneNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_PreCommencementIssuerTenderOffer": {
+     "auth_ref": [
+      "r2"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.",
+        "label": "Pre-commencement Issuer Tender Offer",
+        "terseLabel": "Pre-commencement Issuer Tender Offer"
+       }
+      }
+     },
+     "localname": "PreCommencementIssuerTenderOffer",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_PreCommencementTenderOffer": {
+     "auth_ref": [
+      "r3"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.",
+        "label": "Pre-commencement Tender Offer",
+        "terseLabel": "Pre-commencement Tender Offer"
+       }
+      }
+     },
+     "localname": "PreCommencementTenderOffer",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_Security12bTitle": {
+     "auth_ref": [
+      "r0"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Title of a 12(b) registered security.",
+        "label": "Title of 12(b) Security",
+        "terseLabel": "Title of 12(b) Security"
+       }
+      }
+     },
+     "localname": "Security12bTitle",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "securityTitleItemType"
+    },
+    "dei_SecurityExchangeName": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Name of the Exchange on which a security is registered.",
+        "label": "Security Exchange Name",
+        "terseLabel": "Security Exchange Name"
+       }
+      }
+     },
+     "localname": "SecurityExchangeName",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "edgarExchangeCodeItemType"
+    },
+    "dei_SolicitingMaterial": {
+     "auth_ref": [
+      "r4"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.",
+        "label": "Soliciting Material",
+        "terseLabel": "Soliciting Material"
+       }
+      }
+     },
+     "localname": "SolicitingMaterial",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_TradingSymbol": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Trading symbol of an instrument as listed on an exchange.",
+        "label": "Trading Symbol",
+        "terseLabel": "Trading Symbol"
+       }
+      }
+     },
+     "localname": "TradingSymbol",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "tradingSymbolItemType"
+    },
+    "dei_WrittenCommunications": {
+     "auth_ref": [
+      "r6"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.",
+        "label": "Written Communications",
+        "terseLabel": "Written Communications"
+       }
+      }
+     },
+     "localname": "WrittenCommunications",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "msft_DocumentAndEntityInformationLineItems": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Document And Entity Information [Line Items]",
+        "terseLabel": "Document And Entity Information [Line Items]"
+       }
+      }
+     },
+     "localname": "DocumentAndEntityInformationLineItems",
+     "nsuri": "http://www.microsoft.com/20200226",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    },
+    "msft_DocumentAndEntityInformationTable": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Document And Entity Information [Table]",
+        "terseLabel": "Document And Entity Information [Table]"
+       }
+      }
+     },
+     "localname": "DocumentAndEntityInformationTable",
+     "nsuri": "http://www.microsoft.com/20200226",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    },
+    "msft_NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "3.125% Notes due 2028 [Member]",
+        "terseLabel": "3.125% Notes due 2028 [Member]"
+       }
+      }
+     },
+     "localname": "NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember",
+     "nsuri": "http://www.microsoft.com/20200226",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "msft_NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "2.125% Notes due 2021 [Member]",
+        "terseLabel": "2.125% Notes due 2021 [Member]"
+       }
+      }
+     },
+     "localname": "NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember",
+     "nsuri": "http://www.microsoft.com/20200226",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "msft_NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "2.625% Notes due 2033 [Member]",
+        "terseLabel": "2.625% Notes due 2033 [Member]"
+       }
+      }
+     },
+     "localname": "NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember",
+     "nsuri": "http://www.microsoft.com/20200226",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "us-gaap_ClassOfStockDomain": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Class of Stock [Domain]",
+        "terseLabel": "Class of Stock [Domain]"
+       }
+      }
+     },
+     "localname": "ClassOfStockDomain",
+     "nsuri": "http://fasb.org/us-gaap/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "us-gaap_CommonStockMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Common stock, $0.00000625 par value per share [Member]",
+        "terseLabel": "Common stock, $0.00000625 par value per share [Member]"
+       }
+      }
+     },
+     "localname": "CommonStockMember",
+     "nsuri": "http://fasb.org/us-gaap/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "us-gaap_StatementClassOfStockAxis": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Class of Stock [Axis]",
+        "terseLabel": "Class of Stock [Axis]"
+       }
+      }
+     },
+     "localname": "StatementClassOfStockAxis",
+     "nsuri": "http://fasb.org/us-gaap/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    }
+   },
+   "unitCount": 0
+  }
+ },
+ "std_ref": {
+  "r0": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "b"
+  },
+  "r1": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "d1-1"
+  },
+  "r2": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "13e",
+   "Subsection": "4c"
+  },
+  "r3": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "14d",
+   "Subsection": "2b"
+  },
+  "r4": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "14a",
+   "Subsection": "12"
+  },
+  "r5": {
+   "Name": "Regulation 12B",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "b-2"
+  },
+  "r6": {
+   "Name": "Securities Act",
+   "Number": "230",
+   "Publisher": "SEC",
+   "Section": "425"
+  }
+ },
+ "version": "2.1"
+}
+
+ZIP
+
+13
+
+0001193125-20-050232-xbrl.zip
+
+IDEA: XBRL DOCUMENT
+
+begin 644 0001193125-20-050232-xbrl.zip
+M4$L#!!0    ( %>)6E"=-D=OJ \  '9T   .    9#@Y-C4W-V0X:RYH=&WM
+M76MSXCC6_KY5^Q]4S#N[256X&$@"Y++%D*2;[4G( OW.U'[I$K8(VC:61Y(#
+M[*_?
+_7/8T$ *QIRH.XU>IGM9^)9L==J2;4
+J3D;(I^RX9$$E3WA>T(^K# :#C.D*JSE:
+M9K%>%HC20,4DM\?UAB[WODY5&Q1,):M
+K9
+!
+MEDM9*F>A=$S(E2CFK?,5_$
+JHK
+M9)]JL!YLZ32=RZ
+6E=DH)8\#.^:JASD@12YT9&XV(S[)A
+M8
+B],AE
+M5RF'*]^E(W0
+0[\TW
+1%80'])C%,@,E3,NIA)P E6T-M2\ 8A=
+M7V:GQQ.-?FK$YEF)0(:/QNTJD;B-]M80][@:,\J+'[F#7W0YD\2PP!:"0JW^
+M:5IALY61ZX7M^Z!1X
+\C6M.RB:\.DMHQR5QMW$_V2GI;">M
+M+Q'(I%L:.D'GJ[E4J4:WI87]M3KD*J:HB7Y?>.;[>];O,+D'24?B8D_(6?3L
+M0']#W^4VUR$?Q.%0'(8/$;.5I
+_,&V
+M7K8MF,38I@*^Y4\]_;W8UXX".-C8VOAEA#@CX'L*(A61;'M
+EN-1,]QAZ:R67.85V.T("!^F.T%KT\;N
+OKTAK7:U?=MZ%PY:M[7/S7J[?MLBU8
+T5
+NQ
+M_I+>[*A,K^4/"GK!SN
+_S
+B2)O.%
+MU.1H_,PH3+E,:
+H64B33%SCE]VOT
+_'9QJD)B18D:'_#K6&F_.TXS)B,]=5/K7->5
+6110+M7SO)#FQIT*1R'#_YPQ>Y&PBC]?8%RI
+MG:@X^7F&M#!#.EULK2Q-5(9?$2]R3./3)Y;N2$:_XD$7K+
+$W;G@_E%,\(++E?W[(FOF.5@302>EJ.:
+IO6?AWW&50AIL$FQ\,
+M6>G">:EX>I"C'K7IL![MA]A&
+D"+M_6
+TR2?P:2*X?;X33ZFB'CNAQ!>#@%4,=_+NM>6_!XH,25>C
+1JBR(/('$_#"OS"L.Z5 CP#K:\?WR6CU&T#
+MO-/
+%MNX(HE?+I4JXTMZU%+K/(U"N?ZZQWJ#*?F
+'G*3G2.T](6>J_UF/V50.1+J \@X$.S$ UWQ)!TF"L&A'=-X1V !BFE/Y$N
+M=\%3"5>$8]JCPQRB!5&\'[B:>DP$RAT1!6I0W9&I&540'> RC %$V*2,][U(
+M .U(0KW1N*P+4[
+=TF#
+MRTFO38ZZS?M,D0
+7S8O%B'GLCGY^;HW;VM#F%P;0:CA2&EAPJ\0.I G0"
+
+M4!?E]UU:_F28I!^-
+UN'M/]*5P AINV$^-]
+*1O9YC1+2K'>,MEE6)L"U
+^PDYH_W6TGM;1@(W4V'4+/ID/,H\@,UH157]K^
+MVGVOH8TO-88)2':/V)@ O=ZF7LS@TGV]EX3P7B.6%)V%M$;]CG"_\\%B!I'1
+M[A@1 6# ^$#5$Q3:[51WKP
+],;(]EK
+M:>X >_N!O=?2UP$CWQ$C=W[MNK  )TL_MOOM#R=WUMX!*_>.E3OK[("7[Q]3
+M;G&%0#YS-@N4A
+M XY[.3.J>@\
+[AZ9&/>604 (-UN
+Y*PQS&T==_S!]%L+N]WW,>.;ISC6NRLLY03L
+M8Z'9\;DLQ1X8%7.9K
+KH'1,7^X(.Q]P
+MZ!H-U .]08EDSUQ!/3!5ZMF8&$-M&]]%1&*\(M.ATE%A%J2S[ 2Q
+Z\?>RJUQ,2ZP_VQ#KIZX7O1G^]T3\UV&@
+M0HC_W $=J;]'
+:7)0&]!C=11 R-+Z0X(0L?.,=Y@,5
+M@(-0\!6F\-3=912\,_ =:IR):_SRF7D01SX%W,';9XUS8L$]:)C G*F$!RZ(
+M0!B$'AC>U63HT+O^ '[ T@DX.Q;?4VGW0O8*N9"]#*F"N_MQ)O,T-P#[W4!Z
+M7/6059PQ>KS#-2F7,Q:ZM)D8PLL@,OM 1L_ C0R%8;!I47[U+QDS:YD
+[@=%"4H@G>'[FN@:?
+M.PQB (!]DZ$.#W_[J93/YRZZW&6.^6Q=&,4"IOI" 1S"&"-,#75JE=:
+5YQU&(
+ME!RH&
+CW)K(X"+MKG//T^9C?J.MA*2A6ID
+GSML6"Y;F9[NF[S)25QQ0APS!RR+F*+8
+M"#!W<>QTF:4K=T,3K"^P\2CF+8%/KY#XMT-U\.Y-+='*%0_._;K.71/ )7D$
+MNX-0&Y84%(*\9T9NJ*;$7$QQA!MT#@:4&)>;R!E)
+>)JZSJKL@N.69PK]@TA5G[INVH:Y*G5]!S;[
+ME7S,D%^D
+_V$>7M1YG70CBX\/A1K
+E]#@  I6   !$   !D.#DV-3
+U=:W/;-A;]KAG]!XSZF'9&\BMOV_&L8\F)=QT[M9UDL]\@$I+0D 0#
+M@%+47[_G B!%R7*
+9-I5$$*][[A,7MX>O;EZ?'QV^&ASWC]JMPYNS
+MF_/!T>#?O6?/MG8/M_U7_+X=&K##%Y?]#^S%RY/+\\NKYYWWK\YN!AUZP-HM
+MM#L1F17ZZ+!_]HY=WWPX'SSOS&1L)_M/MQ[)K,-X(L?9\TXB1M:]=?BF;)9R
+M/999SZI\?R>W!RQ\'RIK5>I_&JG,]HS\0^SO+KZ/>"J3^?[QU=GQ>8
+T7(\P0"'IY
+'VV]HF>MFL[MW
+M_W0>K)_.'1-X+2.MC!I9]C:/N15,9>RW!^STP]X.>UG(F&>1J$]L_2Y]S;SN
+MV*8P+^S_ZM0.7QQ=#?JO+R_Z7?:>F\D6^_F'W4>[!^Q4#'7!]?QP^P4U"O_Y
+M.1N:_&#O
+6[LWYO]UG8%S81/+$3)E*AQR*+YEVF"LVP,2S7
+M4FEIYTR+E,O,CQ::\RQNMPP?"3S&R/2*2/-$S84P7185!KLH-#[F7-O,?
+?5]DV4R:7%R*[+5,0RPB;1\D"@K0VQ\)=9
+M995/+C/V3YX10P06> :@&(>:$E=&8/$Q^X1&$(GTZT@:FOA
+O+(;=V/N[M;NX_\C(
+L*.$
+]92IA_NB).+Y(;-=1P[TRD?J+M';4C6E:-BS%\8X0]C8UV6UB5N0'R,).
+MM5N7@]>.K->%'M%ZB.E3ZB@38ZQY2B+72UFB#RTV!YRD*@P>U-9--,%.81V:
+M)!U$&88TU0X\6(SN)2K1?T*8B+?^##6URGO'6+H35V OZ4DKIBJ9+HG"&>!-
+M8IAV662FT&)%#;"OT0+4KM0$+"ZTEY2 6BQ'(QD! @SXD@H;\5Z$,>L"DD8/
+M[WLD)XI00=W>*>K=.TX
+2+
+.-$":][9Z2KOH^
+OKTQOZ]/2 _2,MV_P*T/)A(@AI8])]S$(*FQ$)-2=/2\$#Z4:;STG"6@&1
+M/B;:P^ J8D?SE0
+!_Z$.G=(X
+MR!.>"
+0K:
+M4G#C1;4G_RC,.PGS-M5+ 11#M(]ISZ-":T?#FB;T-(;1D.8UKJ;>33'\/6@9
+M+
+9VINQQ9)V"=]H,"DX52>QD&Y  H$&T@;GG,"4B7ABG$Z%HG 4?
+M"Q-I.21&'ZJITTLS0>+/[-\!@-HVTDZO^'NW]KT3G O7"WFFQR_.!V5?+RZO
+M^H.K'C;\_/C-]6"__+"&.*OTZS#_\O/.3H>=#,[/WQSW^V
+=W9W=G[J^%E
+@-M> ?>_ R(*[W^53).#3LER\_
+M^FFQE)O^RL,'/W78N^"T8BLJ!]8[R.MA1;AX=E!M\JT^=U?Z7#-Z?93EMD2P
+MI:=AQ]DRO=C=G/+%S;]C222BR'\BZT-865J,0;.0VL%H'X4-^$[YG(&/G,KR
+M]EQI)I-Q["T^L)*?H3F@^$6%2+
+0EMA)[*"!H;!ID1F4.@^"RBPJ$Y1!$\NB$OG4QND-D@
+K "0O1M]+SCI
+'#5U?L^NP_V+\'G;)+M_;]
+M'YZY/\L0*W?^9'!Q,[CZAJ!TPR]_;W[AT:="&AE"2;\K6!\,Y@-0+X+/;^!M
+M63&6$9D@DGSN&M,XGYDB1S%
+X/5;[8Z
+MTIQ+709TQDK%+LH$.Y?#V[9PR8?8
+=P _=N!'DM#I]ETGN .(Z4)@;&\/+R)N>5UE/O0V0+ ]-IZY#:R
+MN('H!B#J8O/*&!D Y[ X$Y7#-P1TR5+PYTPN,4%FBY,%8^&%N0-80N=:![+=
+M&FF5,L+U
+(UAJ28JKY^STQ&&IO-0]]WEB]0"P:4YW*7L
+MM"FG=#5WN%K%AYMX
+>2+)VX:B-(7@K$Y:
+^W@U=\CB@E%=@#>K&M
+I7#PS^BBC))KY/PC4(;!#X-0CTAJ%/!C?^!HY+Q2:7ISP'92GPEL#Q
+MD;KR>WRN>9E+2'B-A0_Y.WMURI.BC *T6SY_5?A41> 96MO.&Q7=X'
+9N&7H+U(= &_>] >7&0,G'='G1PGE?YZ27
+MR2=PDN"O^]N$7AK#.8)C+AHT-FC
+:L'7!RKJ0=9=:T2!QAZ1KTU!(X$J(XM@[5SQ6N3\A
+M#?Y5%3-5NF9@K.9@!>NB3+\:D6_7]:_4S@%BGH+X#?8;[&\@%Z"Z_,PL_US)
+M;2F:^&D#L(WD\CEAM3Z#E'X9:@C6=6DF56C+&0;5?
+^@F46]@'5N5$IW959
+6@13\HRC6N VVZ%_*T5\)+YT&CS!K^;2=#.118+JED7$@0K+>[O:;,R"$SE
+MJZS55"K.Q]E
+G#"1I)"H/7JHEVLR[H;3^ZXR56XPV-WERGS9:^H*"H! IN:LK(H
+M[A=$W.Y.[U^E9./9
+7ISL[OP+ ]TUJ[^FCWI,G3_;*
+M>=$U
+@2;6YOO;V[/9;*NJ>;
+.E3
+M^!K0U.#.6G#^.-7-P]>^7'K"EZNXT?UGGY'EIUM-H"1?O8#
+(A=/ 7J-/X6L22+S#>9>\'5)J5*D%' ?94AK%ZH
+;CWZ-?[>?_Q@Z?$
+M9D\J_J]8YHO21VO[CYGHS
+.^FKQ/=A[W'C[
+(M>@MH:6P3I4B5I&+[W^^0DAS9
+
+X)!O5V,V8%G# S
+M]J!F!N6)3\)>'![$+5QN)G9ML9RG6ADUL3X?3IU>OW_
+@KUF.9B"I;!?GK HM\F!=C']Z^KRSM=K
+:[\
+MW4/X6!#/<>C:.B]68[-!."U.G!;Q\4Y:/&DP;\!$R>O7DFEUR=
+U)Z
+J'L)!M^^29O/=PH3X1ITPC
+$IA8N7;*# *#61&M
+MCO(?AUMHV#=
+'/ES9[!VX6V.$%L0]
+M?+N]Z#C,5Z
+XIW3N$Q(0CL?^+9K?
+M[V2^8MGP?)3A+.ZY/[RS-Q[:CTQFI')'6OY.Z::33?^E@>RK////*1-I*5;E
+M5H-KBR[@9J'NCES/\G9
+
+5,(04\C'H.[X8S7%H6?VBZ94?
+M;R1X T>5/-7W9I*IG''Y3O3!S@S[!O;%?6)OT^C5SMZO3G7Z/?F-P*X8AJ+J
+MF&9
+>DPO21,X-I.OV2$+4!SLL1(
+'3Y\7,4$/"(N,*,]K]5H>@#1D$68SGI>(GPH0HR]C[__^,.'GWP?
+M7%X/;H$/YE(N1#
+!6
+9=CJ 6 Q&4J O:0?LL:#?;37#2[;2Z)^_!\ 9
+S8N:W@GYM/
+MHW".8N@K=TD%[UEJQTHFUSH_/P_,W:>IRGPDG^9NHCD-TIMJJL!=84Q]8J'Q
+M;PD*8.\,_
+-I:"-G&KU[R A'L@4?[X?[!+'5 81CH-L3F $ L>HE$%$]9;V
+M(S2%"9'5,!:(?T7$+(:8'@TXDW:.U]CQ8Q1/$*\(-B_J&NE
+!A,D'^DY>J
+MX2U4L(G:0M[6J+'%6"D1;"I-W#6QL]E6053"%:,L7@?&Q"4+$Z5:VL\^C:ZH
+MQ'(]H%/&8Q,B\O1C,=4
+$#2*+B;#P!0?HD8=#"L=P\KR+4CI$QU_&[2"!$T12W64T!6^-4+D;
+M#22*Q9N@W-!V&.GF"9A",3''0*46,P@7:@5;YP$B4M@17X_XS5;VA'F7#3^,
+MI,H1-)8+ H6XFXXD"[_T5[@4F1)*O@:'3:N762@M#[Y(^GM$_=#^2KA9'#-J
+M#-]D3X,*L'>%CSJ/MTPB,5ZR(5.!_XXB]?4:/Z*ABODZ0"7H$H5&_PBOQDLU
+MM$ZO:FIYT&]EZ14,U114U?*53L2/8OEJ:Z]?2Z-]R_(-5+989G2.N;XJI*]9
+MR"/,O'RVA#U
+7:I'8U5T6\+.
+MEO@>S;!0ZT3E+8Q+HRR6=09R0$/&%XR;[,AD&A
+)
+[H
+XXA*8NQ2-(!P"%'V@U('463!.FB$+^;3LLO]R$-[@$/A$@0?SWL
+M CTNM@,*$[7WUJWV9(QEN2)6L9P#
+.%
+U1D8?\7-?M\S"G'O+0JL[*WB4[
+M.:G,E+.X6D$R,\[*%UL95T>LYZG,:J%>:?3J]+RV!Q*AH+*%GFB"I*G^=T-&
+M)5K)*V(.:
+["SLVWJIL'M0R6OYLC4K52LMYRR7O'=;
+M4INDR]>,V>'R:D:TW?DFF-INH0.JNB;[1+;1;#;_S[7-=_"*V!XH2;.#-5S+
+M\>0[IO=6U5[KB]-Z^.+5-6'KC[-Z^./X K)UQ/MOTA''Y0$%!>DGFHUO-=P=
+M3W5/
+J[Y;R:0TI%Y?R+>.SVC)^H1%@'5#?$+;9
+M6;!LZQB]7NA.6.KGM:5>V.7(:)\TZTY[LU]B2;?J3GJGZ6*9M^O.?*MW8WEW
+M:L@[WQ"R3.N8ENUVF"S;.F9D>[I5EG(=4[*BYI?E6\
+&'$*PX_"
+MJ!T;D7I;-"@"BEI)BY 
+!"BMX@D9-AQT>]"NYW%7PS_@/\G
+MY4[AY%VGU_EO?J]@CDJ#L1.Q4^AW^R?=_E'_"-Z='O=.WYW PQU
+6\$U#YS Y8X'@ZRQMW 3N!TX]SSXK-)"
+M^,Q")A[9N).B>CSX=JI^C)R0 7S_'8 \6$$8;SMK*
+!T44]GKT7$W
+M2VF]9"RW4IZ.XX3>^_?ON_'>?'3(=;$2O-?]Z^YVX,Z8[[3E09:_%#
+;?R$\0
+YZ>L%2FV?C\)(.&ZT7M53!PI%MC&F
+2&A*FOG74[+01I@:(2)C/R*"@K6590Z-Y69IV2R'*JR#B
+MT>I"%A..=R._DI>_LY6I. N2&Q)I.14L";(1;0D@D7B3"I"6@+@&R"+6,JZQ
+M];R
+O$7:FZXD3CN):
+:O@TA.,)6K+CPG#.\G
+M@PC=;^=+'IJHW0"D =6;4T.#X'U=8 A,-
+2@NE,9CVGH0F,MG'
+>BI8$D0A6 T@M7*3$B!K@"I")N(:6M>JV;A_NH7C
+M9S;EZN1)$'UR?&-=ZW,;7386$,'B&/M%HPZ/=LWX4@%4":(58QU]:Q:,QLW3
+MR?DF
+ =6HV,UHHG&*O14,X&F=L5;P+
+.()VEKKG'/BW\$1/5_)//:]0L&@*HWV]O@TTL6LTK
+M=$C@B:1-W:]&QT9-T\EUZ"QOQG(RQ2
+M5LX46
+MH%%+E%'"'8'V5B@$I;5!BO\V^P"J$MP'5/.;VFAH1H,]N) ;X$)^O!=#?#(Z
+M85Z:?@CBU]#12?\EC$SXFY UR5Z543-?58A6\M0$R@1OQH)
+%[/[N9#[HD'
+M#"/'^YO/JY\5TB,
+'YQ.Z\A61820/U^&WGJL8@D&H-#C$YUAJ6>?O-2K=(TA5S_%#R*6'"!
+MOK\(TE,W1O<>EB0W)-QR*E@29"/A$D B':
+
+*:*UF4V).
+&Z6L[KMU+?%.)]
+M$$QYA4EQQ/>:J2?2Q/UD8CZ5*$-H2,P&I'!7I(VX=Z$2B5R6:;NY.I 4@KB2
+MM=SK)I&7_9Y,:C# 31@NF+"W@0;G,,Q03%!OB:UX0F,48-=ECZ1
+OTW
+MHY\AJV4_U:FEZ;R**W=.(=RA
+7]]KJ\F*S=-=);SRF9A*!_TF\"F:R1G2W DJ/E)? -'H=
++3RVM9(4@J05J*Z$IAC30TEPHK
+7ZVZ3P89W>Y3U#X\3G'H3,RFQB;(C6@^XHDT31C7Q=402
+"WGJ+(0UZW9/L3\*EG(B&0]K[9 WU>/6J'[[8Z9WAI0DMSDBRT*J6!)D/5K
+M+?2 1/9(T"%4\&_AQZ/.D?ISTO\%YHZ 1\=;,)@S >',$0R^)!T0O?2B'F+K
+M+Y6C96
+V"221!=+M@E
+Z_O2
+MWF/\CFEM4+YS)$E,V
+N'9S(!0  TSP  !4   !M
+V&M[B%@$8\)&[>]F?2QC CQ
+MD%28Q9AR!FUO"=+[\OG]NT^_^#ZZN.K=(A]-E)K*5A#,Y_-:G! F.9TI[5+6
+M(IX&R/=M_>[P&_IKU5P+G9W4PMK']:,"L#%#,5;00HV@
+K?H$LL%0B&AB2%=5,^70HRGBCT:_0;RHPN.&- *2S1%6&81013-+"!_8YZ
+M+*JA#J7HWIA)= \2Q"/$M=PK)>Q[RVQ&6 )"[]\A_:>[B\FLM.T9T;GFQ4C0
+M&A=C'6V]&5@C;]UFL6,T;V8FX?GY>9 =W:PO25%MW4 8_'-S/8@FD&)?=[5&
+M$VTUI:.)U9/U>G"GP>J@K2])2V:>KGF4=7T)66AO#?.?;ZOYIL@/&WXSK"UD
+M['TV3:YZ57 *]Y @\_OMOK?19DHBP25/5)8Z&?YZ0^>!P@O.>+H,C%%PP:-9
+M"DS9WPZ++YDB:MEC"1=I)L5#6:^V)@*2MI?*1/G6FPGHP[UV]%#%D5I.=?Y+
+MDDXI>"A8$S05.GF8RFI?ZX(- U@H8#'$UHT1\+,D?UYQS9.71QM=8,_2#)J$
+MJ#;FCT$,1+
+
+M@5%P,*Q=,J;DX9#.(1X9!#\.IJRGS0C7
+%K86WEKO'ST7,0@VEXC]-!4$"YT)?V?AV92!\>GIB:FYA@D
+M( 3$UZO.V1MV%K,>925D-7\"0'V20$]!*E\%XIJWHX&LF+-EZ*[)LH0;QR&\
+M?B5)L!QECO3T8(SQ=#5Z %72EFP/(WGQPT"# ".V2[&4=\E \>A[9T%*)4$)
+M)PZQ+Z$F1WZD
+=!LO3E+-,UPVD
+M(Q"5N.X:'QWK@4SE!R.W.$_>U+7WEBN0PSGO
+T4>H0\B,E/(&5Q
+ME D8D,5PKHN6JZVN6I[G:[7TQN&_EDR;*:=O,%-T%:@J[=+
+83
+ME1
+VOWMSRPL5/)&KU>M'G.97IK
+Y18JG\X1M7VP5#W
+*T--1B6P>9%@NQ2,^
+SLC="Q7;.DET7
+M83&Z-E5:*1GB12_6G4 2LGIV_ARF>YTX"WBO(DO[W$G:G3C6#&3^8_H@K$:Z
+MT(&SE O5Y(1/ZBX3[NK=.S'D\U+/J@Z:NTYW78ME&[K,-IM)W(F^X(_$O#7U
+M', [/ERGO"/(HFZXC+K/I
+<>4]B>
+X
+M#A@["'2/$DO5M:6I :
+#@AB BR'M,C209Y%,BQ,U]:9^@),7H*>
+MSF5/-\S[Y^(N2
+.K:FM-08/.5W6"9CGCI2^V6D8, MQ18
+M>JZM*MD\O%Q$$\S&4.79;+&M@RR+A5BD;JX>7:8@QCI!OPH^5Q-]"9EB5O'=
+MICTN' 1\4(_E_#\L('T*=OI,Q_S=?*6[.F(VYIM37?(?4$L! A0#%     @
+M5XE:4)TV1V^H#P  =G0   X              ( !     &0X.38U-S=D.&LN
+M:'1M4$L! A0#%     @ 5XE:4/UWC>E]#@  I6   !$              ( !
+MU \  &0X.38U-S=D97@Y.3$N:'1M4$L! A0#%     @ 5XE:4$8$M;8V!
+M5A(  !$              ( !@!X  &US9G0M,C R,# R,C8N>'-D4$L! A0#
+M%     @ 5XE:4.;"DA45!@  5CD  !4              ( !Y2(  &US9G0M
+M,C R,# R,C9?9&5F+GAM;%!+ 0(4 Q0    ( %>)6E!R!G:8?P@  $Y?   5
+M              "  2TI  !M
+&UL4$L%!@     &  8 @P$  -HW      $!
+
+end
+
+XML
+
+14
+
+FilingSummary.xml
+
+IDEA: XBRL DOCUMENT
+
+3.19.3.a.u2
+
+html
+
+5
+
+95
+
+1
+
+false
+
+4
+
+0
+
+false
+
+0
+
+false
+
+false
+
+R1.htm
+
+100000 - Document - Document and Entity Information
+
+Sheet
+
+http://www.microsoft.com//20200226/taxonomy/role/DocumentDocumentAndEntityInformation
+
+Document and Entity Information
+
+Cover
+
+1
+
+false
+
+false
+
+All Reports
+
+Book
+
+All Reports
+
+d896577d8k.htm
+
+d896577dex991.htm
+
+msft-20200226.xsd
+
+msft-20200226_def.xml
+
+msft-20200226_lab.xml
+
+msft-20200226_pre.xml
+
+http://xbrl.sec.gov/dei/2019-01-31
+
+http://fasb.org/us-gaap/2019-01-31
+
+true
+
+false
+
+XML
+
+15
+
+d896577d8k_htm.xml
+
+IDEA: XBRL DOCUMENT
+
+0000789019
+
+2020-02-26
+
+2020-02-26
+
+0000789019
+
+us-gaap:CommonStockMember
+
+2020-02-26
+
+2020-02-26
+
+0000789019
+
+msft:NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember
+
+2020-02-26
+
+2020-02-26
+
+0000789019
+
+msft:NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember
+
+2020-02-26
+
+2020-02-26
+
+0000789019
+
+msft:NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember
+
+2020-02-26
+
+2020-02-26
+
+false
+
+0000789019
+
+8-K
+
+2020-02-26
+
+Microsoft Corporation
+
+WA
+
+001-37845
+
+91-1144442
+
+One Microsoft Way
+
+Redmond
+
+WA
+
+98052-6399
+
+425
+
+882-8080
+
+false
+
+false
+
+false
+
+false
+
+Common stock, $0.00000625 par value per share
+
+MSFT
+
+NASDAQ
+
+2.125% Notes due 2021
+
+MSFT
+
+NASDAQ
+
+3.125% Notes due 2028
+
+MSFT
+
+NASDAQ
+
+2.625% Notes due 2033
+
+MSFT
+
+NASDAQ
+
+false

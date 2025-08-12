@@ -1,0 +1,50 @@
+SEC Risk Analysis Log - 2025-04-16 00:44:22.295043
+
+[2025-04-16 00:44:22] Counting files...
+[2025-04-16 00:44:22] Found 281 filings to process
+[2025-04-16 00:44:40] Progress: 10/281 (3.6%) | Elapsed: 18.7s | ETA: 505.4s
+[2025-04-16 00:44:55] Progress: 20/281 (7.1%) | Elapsed: 33.0s | ETA: 430.0s
+[2025-04-16 00:45:09] Progress: 30/281 (10.7%) | Elapsed: 46.7s | ETA: 391.0s
+[2025-04-16 00:45:19] Progress: 40/281 (14.2%) | Elapsed: 56.8s | ETA: 342.1s
+[2025-04-16 00:45:23] Progress: 50/281 (17.8%) | Elapsed: 61.0s | ETA: 281.9s
+[2025-04-16 00:45:23] Progress: 60/281 (21.4%) | Elapsed: 61.6s | ETA: 227.0s
+[2025-04-16 00:45:24] Progress: 70/281 (24.9%) | Elapsed: 62.3s | ETA: 187.8s
+[2025-04-16 00:45:25] Progress: 80/281 (28.5%) | Elapsed: 63.1s | ETA: 158.5s
+[2025-04-16 00:45:25] Progress: 90/281 (32.0%) | Elapsed: 63.5s | ETA: 134.8s
+[2025-04-16 00:45:26] Progress: 100/281 (35.6%) | Elapsed: 64.1s | ETA: 116.0s
+[2025-04-16 00:45:27] Progress: 110/281 (39.1%) | Elapsed: 64.9s | ETA: 100.9s
+[2025-04-16 00:45:28] Progress: 120/281 (42.7%) | Elapsed: 65.8s | ETA: 88.3s
+[2025-04-16 00:45:29] Progress: 130/281 (46.3%) | Elapsed: 66.7s | ETA: 77.5s
+[2025-04-16 00:45:30] Progress: 140/281 (49.8%) | Elapsed: 68.4s | ETA: 68.9s
+[2025-04-16 00:45:46] Progress: 150/281 (53.4%) | Elapsed: 84.2s | ETA: 73.5s
+[2025-04-16 00:45:59] Progress: 160/281 (56.9%) | Elapsed: 97.3s | ETA: 73.6s
+[2025-04-16 00:46:00] Progress: 170/281 (60.5%) | Elapsed: 98.0s | ETA: 64.0s
+[2025-04-16 00:46:00] Progress: 180/281 (64.1%) | Elapsed: 98.7s | ETA: 55.4s
+[2025-04-16 00:46:02] Progress: 190/281 (67.6%) | Elapsed: 100.0s | ETA: 47.9s
+[2025-04-16 00:46:41] Progress: 200/281 (71.2%) | Elapsed: 138.8s | ETA: 56.2s
+[2025-04-16 00:47:15] Progress: 210/281 (74.7%) | Elapsed: 173.6s | ETA: 58.7s
+[2025-04-16 00:47:38] Progress: 220/281 (78.3%) | Elapsed: 195.8s | ETA: 54.3s
+[2025-04-16 00:47:38] Progress: 230/281 (81.9%) | Elapsed: 196.3s | ETA: 43.5s
+[2025-04-16 00:47:39] Progress: 240/281 (85.4%) | Elapsed: 196.9s | ETA: 33.6s
+[2025-04-16 00:47:41] Progress: 250/281 (89.0%) | Elapsed: 199.7s | ETA: 24.8s
+[2025-04-16 00:47:45] Progress: 260/281 (92.5%) | Elapsed: 203.0s | ETA: 16.4s
+[2025-04-16 00:47:46] Progress: 270/281 (96.1%) | Elapsed: 204.5s | ETA: 8.3s
+[2025-04-16 00:47:52] Progress: 280/281 (99.6%) | Elapsed: 210.2s | ETA: 0.8s
+[2025-04-16 00:47:52] Progress: 281/281 (100.0%) | Elapsed: 210.3s | ETA: 0.0s
+[2025-04-16 00:47:52] Saved 281 records to C:/codes/Data_Analytics/risk_scores2.csv
+[2025-04-16 00:47:52] 
+Risk Score Distribution:
+[2025-04-16 00:47:52] risk_category
+Low          118
+High          59
+Very High     57
+Moderate      41
+Very Low       6
+Name: count, dtype: int64
+[2025-04-16 00:47:52] 
+Top 5 Riskiest Filings:
+[2025-04-16 00:47:52] AAPL 10-Q (2024-02-02): 85/100
+[2025-04-16 00:47:52] AAPL 10-Q (2024-05-03): 85/100
+[2025-04-16 00:47:52] AAPL 10-Q (2024-08-02): 85/100
+[2025-04-16 00:47:52] AAPL 10-Q (2025-01-31): 85/100
+[2025-04-16 00:47:52] AAPL 10-K (2023-11-03): 84/100

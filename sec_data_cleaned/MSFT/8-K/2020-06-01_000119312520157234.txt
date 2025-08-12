@@ -1,0 +1,5713 @@
+0001193125-20-157234.txt : 20200601
+
+0001193125-20-157234.hdr.sgml : 20200601
+
+20200601160626
+ACCESSION NUMBER:		0001193125-20-157234
+CONFORMED SUBMISSION TYPE:	8-K
+PUBLIC DOCUMENT COUNT:		15
+CONFORMED PERIOD OF REPORT:	20200529
+ITEM INFORMATION:		Other Events
+ITEM INFORMATION:		Financial Statements and Exhibits
+FILED AS OF DATE:		20200601
+DATE AS OF CHANGE:		20200601
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			MICROSOFT CORP
+		CENTRAL INDEX KEY:			0000789019
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-PREPACKAGED SOFTWARE [7372]
+		IRS NUMBER:				911144442
+		STATE OF INCORPORATION:			WA
+		FISCAL YEAR END:			0630
+
+	FILING VALUES:
+		FORM TYPE:		8-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-37845
+		FILM NUMBER:		20933456
+
+	BUSINESS ADDRESS:	
+		STREET 1:		ONE MICROSOFT WAY
+		CITY:			REDMOND
+		STATE:			WA
+		ZIP:			98052-6399
+		BUSINESS PHONE:		425-882-8080
+
+	MAIL ADDRESS:	
+		STREET 1:		ONE MICROSOFT WAY
+		CITY:			REDMOND
+		STATE:			WA
+		ZIP:			98052-6399
+
+8-K
+
+1
+
+d829164d8k.htm
+
+8-K
+
+8-K
+
+MICROSOFT CORP
+
+false
+
+0000789019
+
+0000789019
+
+2020-05-29
+
+2020-05-29
+
+0000789019
+
+us-gaap:CommonStockMember
+
+2020-05-29
+
+2020-05-29
+
+0000789019
+
+msft:NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember
+
+2020-05-29
+
+2020-05-29
+
+0000789019
+
+msft:NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember
+
+2020-05-29
+
+2020-05-29
+
+0000789019
+
+msft:NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember
+
+2020-05-29
+
+2020-05-29
+
+&#160;
+
+UNITED STATES
+
+SECURITIES AND EXCHANGE COMMISSION
+
+WASHINGTON, D.C. 20549
+
+&#160;
+
+FORM 
+8-K
+
+&#160;
+
+CURRENT REPORT
+
+Pursuant to Section 13 OR 15(d)
+
+of The Securities Exchange Act of 1934
+
+Date of Report (Date of earliest event reported) June 1, 2020 (
+May 29, 2020
+)
+
+&#160;
+
+Microsoft Corporation
+
+(Exact name of registrant as specified in its charter)
+
+&#160;
+
+Washington
+
+&#160;
+
+001-37845
+
+&#160;
+
+91-1144442
+
+(State or other jurisdiction
+
+of incorporation)
+
+&#160;
+
+(Commission
+
+File Number)
+
+&#160;
+
+(IRS Employer
+
+Identification No.)
+
+One Microsoft Way
+, 
+Redmond
+, 
+Washington
+
+&#160;
+
+98052-6399
+
+(Address of Principal Executive Offices)
+
+&#160;
+
+(Zip Code)
+
+Registrant&#8217;s telephone number, including area code:
+
+(
+425
+) 
+882-8080
+
+www.microsoft.com/investor
+
+Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (
+see
+ General Instruction A.2. below):
+
+&#9744;
+
+&#32;
+
+Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)
+
+&#9744;
+
+&#32;
+
+Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)
+
+&#9744;
+
+&#32;
+
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))
+
+&#9744;
+
+&#32;
+
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))
+
+Securities registered pursuant to Section 12(b) of the Act:
+
+Title of each class
+
+&#160;
+
+Trading&#160;Symbol(s)
+
+&#160;
+
+&#160;
+
+Name&#160;of&#160;each&#160;exchange&#160;on&#160;which&#160;registered
+
+&#160;
+
+Common stock, $0.00000625 par value per share
+
+&#160;
+
+&#160;
+
+MSFT
+
+&#160;
+
+&#160;
+
+&#160;
+
+NASDAQ
+
+&#160;
+
+2.125% Notes due 2021
+
+&#160;
+
+&#160;
+
+MSFT
+
+&#160;
+
+&#160;
+
+&#160;
+
+NASDAQ
+
+&#160;
+
+3.125% Notes due 2028
+
+&#160;
+
+&#160;
+
+MSFT
+
+&#160;
+
+&#160;
+
+&#160;
+
+NASDAQ
+
+&#160;
+
+2.625% Notes due 2033
+
+&#160;
+
+&#160;
+
+MSFT
+
+&#160;
+
+&#160;
+
+&#160;
+
+NASDAQ
+
+&#160;
+
+Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter).
+
+Emerging growth company&#160;
+
+&#9744;
+
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.&#160;
+&#9744;
+
+&#160;
+
+Item&#160;8.01 Other Events. 
+
+On May&#160;29, 2020, Microsoft Corporation (the &#8220;Company&#8221;) issued a press release announcing the expiration of its previously announced exchange offers for certain of its outstanding debt securities that were validly tendered (and not validly withdrawn) by holders at or prior to such expiration at 11:59 p.m., New York City time, on May&#160;28, 2020 (the &#8220;Exchange Offers&#8221;). The press release is attached hereto as Exhibit 99.1 and is incorporated herein by reference. 
+
+On June&#160;1, 2020, in connection with the settlement of the Exchange Offers, the Company issued $6,249,997,000 aggregate principal amount of its 2.525% Notes due 2050 (the &#8220;2050 Notes&#8221;) and $3,750,000,000 aggregate principal amount of its 2.675% Notes due 2060 (the &#8220;2060 Notes&#8221;) (collectively, the &#8220;New Notes&#8221;). The New Notes were exchanged in the Exchange Offers pursuant to the terms and conditions set forth in the Company&#8217;s prospectus, dated May&#160;19, 2020 (the &#8220;Prospectus&#8221;), filed with the Securities and Exchange Commission on May&#160;19, 2020. 
+
+The New Notes were issued pursuant to an indenture, dated as of May&#160;18, 2009 (the &#8220;Base Indenture&#8221;), between the Company and The Bank of New York Mellon Trust Company, N.A., as trustee, as amended and supplemented by the Thirteenth Supplemental Indenture thereto, dated as of June&#160;1, 2020 (the &#8220;Thirteenth Supplemental Indenture&#8221;), between the Company and U.S. Bank National Association, as trustee. 
+
+The Base Indenture is set forth as Exhibit 4.1 to the Company&#8217;s Registration Statement on Form 
+S-4
+ (File No.
+&#160;333-237925),
+ as amended by Amendment No.&#160;1 thereto. 
+
+Interest on the New Notes will be payable semi-annually in arrears on June&#160;1 and December&#160;1 of each year, commencing on December&#160;1, 2020, to holders of record on the preceding May&#160;15 or the November&#160;15, as the case may be. The 2050 Notes will mature on June&#160;1, 2050 and the 2060 Notes will mature on June&#160;1, 2060. 
+
+The Company will have the option to redeem the New Notes in certain circumstances described in the Prospectus. 
+
+The New Notes will be the Company&#8217;s senior unsecured obligations and will rank equally with the Company&#8217;s other unsecured and unsubordinated debt from time to time outstanding. 
+
+The foregoing descriptions of the Thirteenth Supplemental Indenture (including the forms of the New Notes) are qualified in their entirety by the terms of such agreement. Please refer to such agreement, which is incorporated herein by reference and attached hereto as Exhibit 4.1. 
+
+Item&#160;9.01 Financial Statements and Exhibits. 
+
+(d) 
+Exhibits
+. 
+
+&#160;
+
+4.1 
+
+&#160;
+
+&#160;
+
+Thirteenth Supplemental Indenture, dated June&#160;1, 2020, between Microsoft Corporation and U.S. Bank National Association, as trustee, to the Indenture, dated as of May&#160;18, 2009, between Microsoft Corporation and The Bank of New York Mellon Trust Company, N.A., as trustee. 
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+4.2 
+
+&#160;
+
+&#160;
+
+Form of Global Note representing the 2.525% Notes due 2050 (included in Exhibit 4.1). 
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+4.3 
+
+&#160;
+
+&#160;
+
+Form of Global Note representing the 2.675% Notes due 2060 (included in Exhibit 4.1). 
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+99.1 
+
+&#160;
+
+&#160;
+
+Press Release, dated May&#160;29, 2020, issued by Microsoft Corporation. 
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+&#160;
+
+104 
+
+&#160;
+
+&#160;
+
+Cover Page Interactive Data File (embedded within the Inline XBRL document) 
+
+SIGNATURES 
+
+Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. 
+
+&#160;
+
+MICROSOFT CORPORATION 
+
+&#160;
+
+(Registrant) 
+
+&#160;
+
+&#160;
+
+&#160;
+
+Date: June&#160;1, 2020 
+
+&#160;
+
+/s/ Frank H. Brod 
+
+&#160;
+
+Frank H. Brod 
+
+&#160;
+
+Corporate Vice President, Finance and 
+
+Administration; 
+
+Chief Accounting Officer 
+
+EX-4.1
+
+2
+
+d829164dex41.htm
+
+EX-4.1
+
+EX-4.1
+
+Exhibit 4.1 
+
+THIRTEENTH SUPPLEMENTAL INDENTURE 
+
+Dated as
+of June&nbsp;1, 2020 
+
+Between 
+
+MICROSOFT CORPORATION, 
+
+as Issuer 
+
+and 
+
+U.S. BANK NATIONAL ASSOCIATION,
+
+as Trustee 
+
+to 
+
+INDENTURE 
+
+Dated as of May&nbsp;18, 2009
+
+Between 
+
+MICROSOFT CORPORATION, as
+Issuer 
+
+and 
+
+THE BANK OF NEW YORK
+MELLON TRUST COMPANY, N.A., as trustee 
+
+&nbsp;
+
+&nbsp;
+
+2.525% Notes due 2050
+
+2.675% Notes due 2060 
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+TABLE OF CONTENTS 
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+Page
+
+&nbsp;
+
+ARTICLE 1. DEFINITIONS
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+2
+
+&nbsp;
+
+Section&nbsp;1.1.
+
+&nbsp;&nbsp;
+
+Definition of Terms
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+2
+
+&nbsp;
+
+ARTICLE 2. TERMS AND CONDITIONS OF NOTES
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+2
+
+&nbsp;
+
+Section&nbsp;2.1.
+
+&nbsp;&nbsp;
+
+Designation and Principal Amount
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+2
+
+&nbsp;
+
+Section&nbsp;2.2.
+
+&nbsp;&nbsp;
+
+Maturity
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+2
+
+&nbsp;
+
+Section&nbsp;2.3.
+
+&nbsp;&nbsp;
+
+Further Issues
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+3
+
+&nbsp;
+
+Section&nbsp;2.4.
+
+&nbsp;&nbsp;
+
+Payment
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+3
+
+&nbsp;
+
+Section&nbsp;2.5.
+
+&nbsp;&nbsp;
+
+Global Securities
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+3
+
+&nbsp;
+
+Section&nbsp;2.6.
+
+&nbsp;&nbsp;
+
+Interest
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+3
+
+&nbsp;
+
+Section&nbsp;2.7.
+
+&nbsp;&nbsp;
+
+Authorized Denominations
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;2.8.
+
+&nbsp;&nbsp;
+
+Redemption and Sinking Fund
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;2.9.
+
+&nbsp;&nbsp;
+
+Ranking
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;2.10.
+
+&nbsp;&nbsp;
+
+Appointments
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;2.11.
+
+&nbsp;&nbsp;
+
+Defeasance
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+ARTICLE 3. FORM OF NOTES
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;3.1.
+
+&nbsp;&nbsp;
+
+Form of Notes
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+ARTICLE 4. ORIGINAL ISSUE OF NOTES
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;4.1.
+
+&nbsp;&nbsp;
+
+Original Issue of Notes
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+ARTICLE 5. MISCELLANEOUS
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;5.1.
+
+&nbsp;&nbsp;
+
+Ratification of Indenture
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;5.2.
+
+&nbsp;&nbsp;
+
+Trustee Not Responsible for Recitals
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+4
+
+&nbsp;
+
+Section&nbsp;5.3.
+
+&nbsp;&nbsp;
+
+Governing Law
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+5
+
+&nbsp;
+
+Section&nbsp;5.4.
+
+&nbsp;&nbsp;
+
+Separability
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+5
+
+&nbsp;
+
+Section&nbsp;5.5.
+
+&nbsp;&nbsp;
+
+Counterparts
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+5
+
+&nbsp;
+
+EXHIBIT A &#150; Form of 2050 Notes
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+A-1
+
+&nbsp;
+
+EXHIBIT B &#150; Form of 2060 Notes
+
+&nbsp;&nbsp;
+
+&nbsp;
+
+B-1
+
+&nbsp;
+
+&nbsp;
+
+i 
+
+THIRTEENTH SUPPLEMENTAL INDENTURE, dated as of June&nbsp;1, 2020 (this &#147;
+Supplemental
+Indenture
+&#148;), between MICROSOFT CORPORATION, a corporation duly organized and existing under the laws of the State of Washington (the &#147;
+Company
+&#148;), and U.S. BANK NATIONAL ASSOCIATION, a national banking association duly
+organized and existing under the laws of the United States, as Trustee (the &#147;
+Trustee
+&#148;). 
+
+RECITALS OF THE COMPANY 
+
+WHEREAS, the Company executed and delivered to The Bank of New York Mellon Trust Company, N.A., a national banking association, as trustee, the
+Indenture, dated as of May&nbsp;18, 2009 (the &#147;
+Indenture
+&#148;), to provide for the issuance of the Company&#146;s debt securities (the &#147;
+Securities
+&#148;), to be issued in one or more series, a First Supplemental Indenture,
+dated as of May&nbsp;18, 2009, a Second Supplemental Indenture, dated as of September&nbsp;27, 2010, a Third Supplemental Indenture, dated as of February&nbsp;9, 2011, a Fourth Supplemental Indenture, dated as of November&nbsp;7, 2012, a Fifth
+Supplemental Indenture, dated as of May&nbsp;2, 2013, a Sixth Supplemental Indenture, dated as of May&nbsp;2, 2013, a Seventh Supplemental Indenture, dated as of December&nbsp;6, 2013, an Eighth Supplemental Indenture, dated as of December&nbsp;6,
+2013, a Ninth Supplemental Indenture, dated as of February&nbsp;12, 2015, a Tenth Supplemental Indenture, dated as of November&nbsp;3, 2015, an Eleventh Supplemental Indenture, dated as of August&nbsp;8, 2016 and a Twelfth Supplemental Indenture,
+dated as of February&nbsp;6, 2017; 
+
+WHEREAS, pursuant to the terms of the Indenture, the Company desires to provide for the establishment of two new
+series of its Securities under the Indenture to be known as its &#147;2.525% Notes due 2050&#148; (the &#147;
+2050 Notes
+&#148;) and &#147;2.675% Notes due 2060&#148; (the &#147;
+2060 Notes
+&#148; and, together with the 2050 Notes, the
+&#147;
+Notes
+&#148;), the form and substance and the terms, provisions and conditions thereof to be set forth as provided in the Indenture and this Supplemental Indenture; 
+
+WHEREAS, the Board of Directors of the Company by duly adopted resolutions has authorized the proper officers of the Company to, among other things,
+determine the terms of the Securities to be issued under the Indenture and execute any and all appropriate documents necessary or appropriate to effect each such issuance; 
+
+WHEREAS, this Supplemental Indenture is being entered into pursuant to the provisions of Section&nbsp;901 of the Indenture; 
+
+WHEREAS, the Company has requested that the Trustee execute and deliver this Supplemental Indenture; and 
+
+WHEREAS, all things necessary to make this Supplemental Indenture a valid agreement of the Company, in accordance with its terms, and to make the Notes,
+when executed by the Company and authenticated and delivered by the Trustee, the valid obligations of the Company, have been performed, and the execution and delivery of this Supplemental Indenture has been duly authorized in all respects. 
+
+NOW, THEREFORE, THIS SUPPLEMENTAL INDENTURE WITNESSETH: 
+
+For and in consideration of the premises and the purchase of the Notes by the Holders thereof, and for the purpose of setting forth, as provided in the
+Indenture, the forms and terms of the Notes, the Company covenants and agrees, with the Trustee, as follows: 
+
+ARTICLE 1. 
+
+DEFINITIONS 
+
+Section&nbsp;1.1.&nbsp;&nbsp;&nbsp;&nbsp;
+Definition of Terms
+. Unless the context otherwise requires: 
+
+(a)&nbsp;&nbsp;&nbsp;&nbsp;each term defined in the Indenture has the same meaning when used in this Supplemental Indenture; 
+
+(b)&nbsp;&nbsp;&nbsp;&nbsp;the singular includes the plural, and 
+vice versa
+; 
+
+(c)&nbsp;&nbsp;&nbsp;&nbsp;headings are for convenience of reference only and do not affect interpretation. 
+
+ARTICLE 2. 
+
+TERMS AND CONDITIONS OF NOTES
+
+Section&nbsp;2.1.&nbsp;&nbsp;&nbsp;&nbsp;
+Designation and Principal Amount
+. 
+
+(a)&nbsp;&nbsp;&nbsp;&nbsp;There is hereby authorized and established a series of Securities under the Indenture, designated as the &#147;2.525% Notes
+due 2050,&#148; which is initially limited in aggregate principal amount to $6,249,997,000 (except upon registration of transfer of, or in exchange for, or in lieu of, other 2050 Notes pursuant to Section&nbsp;304, 305, 306, 906 or 1107 of the
+Indenture and except for any Securities which, pursuant to Section&nbsp;303 of the Indenture, are deemed never to have been authenticated and delivered). 
+
+(b)&nbsp;&nbsp;&nbsp;&nbsp;There is hereby authorized and established a series of Securities under the Indenture, designated as the &#147;2.675% Notes
+due 2060,&#148; which is initially limited in aggregate principal amount to $3,750,000,000 (except upon registration of transfer of, or in exchange for, or in lieu of, other 2060 Notes pursuant to Section&nbsp;304, 305, 306, 906 or 1107 of the
+Indenture and except for any Securities which, pursuant to Section&nbsp;303 of the Indenture, are deemed never to have been authenticated and delivered). 
+
+Section&nbsp;2.2.&nbsp;&nbsp;&nbsp;&nbsp;
+Maturity
+. 
+
+(a)&nbsp;&nbsp;&nbsp;&nbsp;The Stated Maturity of principal of the 2050 Notes shall be June&nbsp;1, 2050. 
+
+(b)&nbsp;&nbsp;&nbsp;&nbsp;The Stated Maturity of principal of the 2060 Notes shall be June&nbsp;1, 2060. 
+
+&nbsp;
+
+2 
+
+Section&nbsp;2.3.&nbsp;&nbsp;&nbsp;&nbsp;
+Further Issues
+. The Company may at any time and from
+time to time, without the consent of the Holders of any series of the Notes, issue additional notes of any series; 
+provided
+ that such additional notes are fungible for U.S. federal income tax purposes with the relevant series of Notes. Any
+such additional notes shall have the same ranking, interest rate, maturity date and other terms as the relevant series of Notes. Any such additional notes of a series, together with the Notes of the relevant series herein provided for, shall
+constitute a single series of Securities under the Indenture. 
+
+Section&nbsp;2.4.&nbsp;&nbsp;&nbsp;&nbsp;
+Payment
+. Principal of (and the
+applicable redemption price, if any) and interest on the Notes shall be payable in U.S. dollars in immediately available funds at the office or agency of the Company maintained for such purpose in New York, New York, which shall initially be at an
+office of the Trustee located at 100 Wall Street, New York, New York 10005, Attention: Corporate Trust Administration &#150; Microsoft Corporation; 
+provided
+, 
+however
+, that, at the option of the Company, the Company may pay interest by
+check mailed to the Holder entitled thereto at such Holder&#146;s address as it appears on the Security Register at the close of business on the Regular Record Date for such Holder or by wire transfer to an account appropriately designated by the
+Holder to the Company and the Trustee; and 
+provided
+, 
+further
+, that the Company will pay principal of and interest on, the Notes in global form registered in the name of or held by The Depository Trust Company (&#147;
+DTC
+&#148;)
+or such other Depositary as any Officer of the Company may from time to time designate, or its respective nominee, by wire in immediately available funds to such Depositary or its nominee, as the case may be, as the registered holder of such Notes
+in global form. 
+
+Section&nbsp;2.5.&nbsp;&nbsp;&nbsp;&nbsp;
+Global Securities
+. Upon the original issuance, the Notes will be represented by
+Global Securities registered in the name of Cede&nbsp;&amp; Co., the nominee of DTC. The Company will deposit the Global Securities with DTC or its custodian and register the Global Securities in the name of Cede&nbsp;&amp; Co. 
+
+Section&nbsp;2.6.&nbsp;&nbsp;&nbsp;&nbsp;
+Interest
+. 
+
+(a)&nbsp;&nbsp;&nbsp;&nbsp;The 2050 Notes will bear interest (computed on the basis of a 
+360-day
+ year consisting
+of twelve 
+30-day
+ months) from June&nbsp;1, 2020 at the rate of 2.525% per annum, payable semi-annually in arrears. Interest payable on each Interest Payment Date will include interest accrued from June&nbsp;1,
+2020, or from the most recent Interest Payment Date to which interest has been paid or duly provided for. The Interest Payment Dates on which such interest shall be payable are June&nbsp;1 and December&nbsp;1, commencing on December&nbsp;1, 2020;
+and the Regular Record Date for the interest payable on any Interest Payment Date is the close of business on the May&nbsp;15 or the November&nbsp;15, as the case may be, next preceding the relevant Interest Payment Date. 
+
+(b)&nbsp;&nbsp;&nbsp;&nbsp;The 2060 Notes will bear interest (computed on the basis of a 
+360-day
+ year consisting
+of twelve 
+30-day
+ months) from June&nbsp;1, 2020 at the rate of 2.675% per annum, payable semi-annually in arrears. Interest payable on each Interest Payment Date will include interest accrued from June&nbsp;1,
+2020, or from the most recent Interest Payment Date to which interest has been paid or duly provided for. The Interest Payment Dates on which such interest shall be payable are June&nbsp;1 and December&nbsp;1, commencing on December&nbsp;1, 2020;
+and the Regular Record Date for the interest payable on any Interest Payment Date is the close of business on the May&nbsp;15 or the November&nbsp;15, as the case may be, next preceding the relevant Interest Payment Date. 
+
+&nbsp;
+
+3 
+
+Section&nbsp;2.7.&nbsp;&nbsp;&nbsp;&nbsp;
+Authorized Denominations
+. The Notes shall be issuable
+in denominations of $2,000 and integral multiples of $1,000 in excess thereof. 
+
+Section&nbsp;2.8.&nbsp;&nbsp;&nbsp;&nbsp;
+Redemption
+
+ and
+Sinking Fund
+. The Notes shall not be redeemable at the option of the Company or at the option of the Holders except as set forth in the Notes. The Notes shall not be entitled to the benefit of any sinking fund. 
+
+Section&nbsp;2.9.&nbsp;&nbsp;&nbsp;&nbsp;
+Ranking
+. The Notes shall be senior unsecured debt securities of the Company, ranking equally with the
+Company&#146;s other unsecured and unsubordinated debt. 
+
+Section&nbsp;2.10.&nbsp;&nbsp;&nbsp;&nbsp;
+Appointment
+
+s
+. The Trustee will be
+the Trustee, the initial Security Registrar and the initial Paying Agent for the Notes under the Indenture, as supplemented by this Supplemental Indenture. 
+
+Section&nbsp;2.11.&nbsp;&nbsp;&nbsp;&nbsp;
+Defeasance
+. The Company may elect, at its option at any time, pursuant to Section&nbsp;1301 of the
+Indenture, to have Section&nbsp;1302 or Section&nbsp;1303 of the Indenture, or both, apply to the 2050 Notes or the 2060 Notes, or all, or any principal amount thereof. 
+
+ARTICLE 3. 
+
+FORM OF NOTES 
+
+Section&nbsp;3.1.&nbsp;&nbsp;&nbsp;&nbsp;
+Form of Notes
+. The Notes and the Trustee&#146;s Certificate of Authentication to be endorsed thereon are
+to be substantially in the forms set forth in Exhibits A and B hereto. 
+
+ARTICLE 4. 
+
+ORIGINAL ISSUE OF NOTES 
+
+Section&nbsp;4.1.&nbsp;&nbsp;&nbsp;&nbsp;
+Original Issue of Notes
+. The Notes may, upon execution of this Supplemental Indenture, be executed by
+the Company and delivered to the Trustee for authentication, and the Trustee shall, upon Company Order, authenticate and deliver such Notes as in such Company Order provided. 
+
+ARTICLE 5. 
+
+MISCELLANEOUS 
+
+Section&nbsp;5.1.&nbsp;&nbsp;&nbsp;&nbsp;
+Ratification of Indenture
+. The Indenture, as supplemented by this Supplemental Indenture, is in all
+respects ratified, confirmed and binding upon the parties hereto, and this Supplemental Indenture shall be deemed part of the Indenture in the manner and to the extent herein and therein provided; 
+provided
+, 
+however
+, that the provisions
+of this Supplemental Indenture shall apply solely with respect to the Notes. 
+
+Section&nbsp;5.2.&nbsp;&nbsp;&nbsp;&nbsp;
+Trustee Not Responsible
+for Recitals
+. The recitals herein contained are made by the Company and not by the Trustee, and the Trustee assumes no responsibility for the correctness thereof. The Trustee makes no representation as to the validity or sufficiency of this
+Supplemental Indenture. 
+
+&nbsp;
+
+4 
+
+Section&nbsp;5.3.&nbsp;&nbsp;&nbsp;&nbsp;
+Governing Law
+. This Supplemental Indenture and each
+Note shall be governed by, and construed in accordance with, the laws of the State of New York. 
+
+Section&nbsp;5.4.&nbsp;&nbsp;&nbsp;&nbsp;
+Separability
+. In case any one or more of the provisions contained in the Indenture, this Supplemental
+Indenture or the Notes shall for any reason be held to be invalid, illegal or unenforceable in any respect, such invalidity, illegality or unenforceability shall not affect any other provisions of the Indenture, this Supplemental Indenture or the
+Notes, but the Indenture, this Supplemental Indenture and the Notes shall be construed as if such invalid or illegal or unenforceable provision had never been contained herein or therein. 
+
+Section&nbsp;5.5.&nbsp;&nbsp;&nbsp;&nbsp;
+Counterparts
+. This Supplemental Indenture may be executed in any number of counterparts each of which
+shall be an original; but such counterparts shall together constitute but one and the same instrument. 
+
+[
+Signature page follows
+] 
+
+&nbsp;
+
+5 
+
+IN WITNESS WHEREOF, the parties hereto have caused this Supplemental Indenture to be duly executed,
+all as of the day and year first above written. 
+
+&nbsp;
+
+MICROSOFT CORPORATION
+
+By:
+
+&nbsp;
+
+/s/ George H. Zinn
+
+&nbsp;
+
+Name: George H. Zinn
+
+&nbsp;
+
+Title:&nbsp;&nbsp;&nbsp;&nbsp;Corporate Vice President, Treasurer
+
+U.S. BANK NATIONAL ASSOCIATION,
+
+&nbsp;&nbsp;&nbsp;&nbsp;as Trustee
+
+By:
+
+&nbsp;
+
+/s/ Thomas Zrust
+
+&nbsp;
+
+Name: Thomas Zrust
+
+&nbsp;
+
+Title:&nbsp;&nbsp;&nbsp;&nbsp;Vice President
+
+[Signature Page to Thirteenth Supplemental Indenture] 
+
+EXHIBIT A 
+
+FORM OF 2.525% NOTE DUE 2050 
+
+UNLESS THIS
+CERTIFICATE IS PRESENTED BY AN AUTHORIZED REPRESENTATIVE OF THE DEPOSITORY TRUST COMPANY, A NEW YORK CORPORATION (&#147;
+DTC
+&#148;), NEW YORK, NEW YORK, TO THE COMPANY OR ITS AGENT FOR REGISTRATION OF TRANSFER, EXCHANGE OR PAYMENT, AND ANY
+CERTIFICATE ISSUED IS REGISTERED IN THE NAME OF CEDE&nbsp;&amp; CO. OR IN SUCH OTHER NAME AS IS REQUESTED BY AN AUTHORIZED REPRESENTATIVE OF DTC (AND ANY PAYMENT IS MADE TO CEDE&nbsp;&amp; CO. OR TO SUCH OTHER ENTITY AS IS REQUESTED BY AN AUTHORIZED
+REPRESENTATIVE OF DTC), ANY TRANSFER, PLEDGE OR OTHER USE HEREOF FOR VALUE OR OTHERWISE BY OR TO ANY PERSON IS WRONGFUL INASMUCH AS THE REGISTERED OWNER HEREOF, CEDE&nbsp;&amp; CO., HAS AN INTEREST HEREIN. 
+
+TRANSFERS OF THIS GLOBAL SECURITY SHALL BE LIMITED TO TRANSFERS IN WHOLE, BUT NOT IN PART, TO NOMINEES OF DTC OR TO A SUCCESSOR THEREOF OR SUCH
+SUCCESSOR&#146;S NOMINEE AND TRANSFERS OF PORTIONS OF THIS GLOBAL SECURITY SHALL BE LIMITED TO TRANSFERS MADE IN ACCORDANCE WITH THE RESTRICTIONS SET FORTH IN THE INDENTURE REFERRED TO ON THE REVERSE HEREOF. 
+
+THIS NOTE IS A GLOBAL SECURITY WITHIN THE MEANING OF THE INDENTURE REFERRED TO HEREIN AND IS REGISTERED IN THE NAME OF A DEPOSITARY OR A NOMINEE
+THEREOF. THIS NOTE MAY NOT BE EXCHANGED IN WHOLE OR IN PART FOR A NOTE REGISTERED, AND NO TRANSFER OF THIS NOTE IN WHOLE OR IN PART MAY BE REGISTERED, IN THE NAME OF ANY PERSON OTHER THAN SUCH DEPOSITARY OR A NOMINEE THEREOF, EXCEPT IN THE LIMITED
+CIRCUMSTANCES DESCRIBED IN THE INDENTURE. 
+
+MICROSOFT CORPORATION 
+
+2.525% Notes due 2050 
+
+CUSIP No.: 594918 CC6 
+
+ISIN: US594918CC64 
+
+&nbsp;
+
+No.
+
+A-[
+
+&#9679;
+]
+
+&nbsp;&nbsp;
+
+$[
+&#9679;
+]
+
+MICROSOFT CORPORATION, a corporation duly incorporated under the laws of the State of Washington (herein called the
+&#147;
+Company
+,&#148; which term includes any successor Person under the Indenture hereinafter referred to), for value received, hereby promises to pay to CEDE&nbsp;&amp; CO., or registered assigns, the principal sum of $[
+&#9679;
+] ([
+&#9679;
+] DOLLARS) on June&nbsp;1, 2050, and to pay interest thereon from June&nbsp;1, 2020 or from the most recent Interest Payment Date to which
+interest has been paid or duly provided for, semi-annually on June&nbsp;1 and December&nbsp;1 of each year, commencing on December&nbsp;1, 2020, at the rate of 2.525% per annum, until the principal 
+
+&nbsp;
+
+A-1 
+
+hereof is paid or made available for payment; 
+provided
+ that any principal and premium, and any such installment of interest, which is overdue shall bear interest at the rate of 2.525% per
+annum (to the extent permitted by applicable law), from the dates such amounts are due until they are paid or made available for payment, and such interest shall be payable on demand. The interest so payable, and punctually paid or duly provided
+for, on any Interest Payment Date will, as provided in such Indenture, be paid to the Person in whose name this Note (or one or more Predecessor Securities) is registered at the close of business on the Regular Record Date for such interest, which
+shall be the May&nbsp;15 or the November&nbsp;15 (whether or not a Business Day), as the case may be, next preceding such Interest Payment Date. Any such interest not so punctually paid or duly provided for will forthwith cease to be payable to the
+Holder on such Regular Record Date and may either be paid to the Person in whose name this Note (or one or more Predecessor Securities) is registered at the close of business on a &#147;
+Special Record Date
+&#148; for the payment of such
+Defaulted Interest to be fixed by the Trustee, notice whereof shall be given to Holders of Notes of this series not less than 10 days prior to such Special Record Date, or be paid at any time in any other lawful manner not inconsistent with the
+requirements of any securities exchange on which the Notes of this series may be listed, and upon such notice as may be required by such exchange, all as more fully provided in the Indenture. 
+
+Reference is hereby made to the further provisions of this Note set forth on the reverse hereof, which further provisions shall for all purposes have
+the same effect as if set forth at this place. 
+
+Unless the certificate of authentication hereon has been executed by the Trustee referred to on the
+reverse hereof by manual signature, this Note shall not be entitled to any benefit under the Indenture or be valid or obligatory for any purpose. 
+
+&nbsp;
+
+A-2 
+
+IN WITNESS WHEREOF, the Company has caused this Note to be duly executed. 
+
+Dated: June&nbsp;1, 2020 
+
+&nbsp;
+
+MICROSOFT CORPORATION
+
+By:
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+Name: George H. Zinn
+
+&nbsp;
+
+Title: Corporate Vice President, Treasurer
+
+&nbsp;
+
+A-3 
+
+This Note is one of the Securities of the series designated therein referred to in the
+within-mentioned Indenture. 
+
+Dated: June&nbsp;1, 2020 
+
+&nbsp;
+
+U.S. BANK NATIONAL ASSOCIATION,
+
+&nbsp;&nbsp;&nbsp;&nbsp;as Trustee
+
+By:
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+Authorized Signatory
+
+&nbsp;
+
+A-4 
+
+[REVERSE OF NOTE] 
+
+This Note is one of a duly authorized issue of securities of the Company (herein called the &#147;
+Notes
+&#148;), issued under an Indenture, dated
+as of May&nbsp;18, 2009, between the Company and The Bank of New York Mellon Trust Company, N.A., as trustee, and a thirteenth supplemental indenture relating to such series dated as of June&nbsp;1, 2020 (herein, collectively called the
+&#147;
+Indenture
+,&#148; which term shall have the meaning assigned to it in such instrument), between the Company and U.S. Bank National Association, as Trustee (herein called the &#147;
+Trustee
+,&#148; which term includes any successor
+trustee under the Indenture), and reference is hereby made to the Indenture for a statement of the respective rights, limitations of rights, duties and immunities thereunder of the Company, the Trustee and the Holders of the Securities and of the
+terms upon which the Notes are, and are to be, authenticated and delivered. This Note is one of the series designated on the face hereof, such series initially limited in aggregate principal amount to $6,249,997,000; 
+provided
+ that the Company
+may at any time and from time to time, without the consent of any Holder, issue additional Notes of this series. 
+
+The Notes of this series are not
+redeemable at the option of the Holders. 
+
+At any time prior to December&nbsp;1, 2049, the Notes shall be redeemable in whole or in part, at any time
+or from time to time, at the Company&#146;s option, on at least 10 days&#146; but not more than 60 days&#146; prior notice mailed to the registered address of each Holder of Notes to be redeemed, at a redemption price (the &#147;
+Make-Whole
+Redemption Price
+&#148;), calculated by the Company, equal to the greater of (1)&nbsp;100% of the principal amount of the Notes to be redeemed and (2)&nbsp;the sum of the present values of each remaining scheduled payment of principal and
+interest on the Notes to be redeemed (assuming for such purposes that the Notes mature on December&nbsp;1, 2049) (exclusive of interest accrued to the Redemption Date) discounted to the Redemption Date on a semiannual basis (assuming a 
+360-day
+ year consisting of twelve 
+30-day
+ months) at the Treasury Rate plus 20 basis points. 
+
+At any time on or after December&nbsp;1, 2049, the Notes shall be redeemable in whole or in part, at any time, at the Company&#146;s option, on at least
+10 days&#146; but not more than 60 days&#146; prior notice mailed to the registered address of each Holder of Notes to be redeemed, at a redemption price (the &#147;
+Final Redemption Price
+&#148; and, together with the Make-Whole Redemption
+Price, the &#147;
+Redemption Price
+&#148;) equal to 100% of the principal amount of the Notes to be redeemed. 
+
+The Redemption Price for any
+Notes redeemed pursuant to the two preceding paragraphs shall include accrued and unpaid interest on the principal amount of such Notes to the Redemption Date. 
+
+For purposes of calculating the Make-Whole Redemption Price, the following terms shall have the following specified meanings: 
+
+&#147;
+Comparable Treasury Issue
+&#148; means the United States Treasury security or securities selected by an Independent Investment Banker as
+having an actual or interpolated maturity comparable to the remaining term of the Notes that would be utilized, at the time of selection and in accordance with customary financial practice, in pricing new issues of corporate debt securities of a
+comparable maturity to the remaining term of the Notes (assuming for such purposes that the Notes mature on December&nbsp;1, 2049). 
+
+&nbsp;
+
+A-5 
+
+&#147;
+Comparable Treasury Price
+&#148; means, with respect to any Redemption Date (A)&nbsp;the
+arithmetic average of the Reference Treasury Dealer Quotations for such Redemption Date, after excluding the highest and lowest such Reference Treasury Dealer Quotations or (B)&nbsp;if the Company obtains fewer than four such Reference Treasury
+Dealer Quotations, the arithmetic average of all such quotations for such Redemption Date. 
+
+&#147;
+Independent Investment Banker
+&#148; means
+one of the Reference Treasury Dealers appointed by the Company. 
+
+&#147;
+Reference Treasury Dealer
+&#148; means BofA Securities, Inc. and
+Deutsche Bank Securities Inc. or their respective affiliates, which are primary U.S. government securities dealers in the United States of America and their respective successors plus two other primary U.S. government securities dealers in the
+United States of America designated by the Company; 
+provided
+, 
+however
+, that if any of the foregoing shall cease to be a primary U.S. government securities dealer in the United States of America (a &#147;
+Primary Treasury
+Dealer
+&#148;), the Company shall substitute therefor another Primary Treasury Dealer. 
+
+&#147;
+Reference Treasury Dealer Quotation
+&#148;
+means, with respect to each Reference Treasury Dealer and any Redemption Date, the arithmetic average, as determined by the Company, of the bid and asked prices for the applicable Comparable Treasury Issue (expressed in each case as a percentage of
+its principal amount) quoted in writing to the Company by such Reference Treasury Dealer at 3:30 p.m. (New York City time) on the third Business Day preceding such Redemption Date. 
+
+&#147;
+Treasury Rate
+&#148; means, with respect to any Redemption Date, the rate per annum equal to the semiannual equivalent yield to maturity or
+interpolated maturity (on a day count basis) of the applicable Comparable Treasury Issue, assuming a price for such Comparable Treasury Issue (expressed as a percentage of its principal amount) equal to the applicable Comparable Treasury Price for
+such Redemption Date. 
+
+The provisions of Article XI of the Indenture shall apply to any redemption of the Notes. 
+
+The Notes of this series are not entitled to the benefit of any sinking fund. 
+
+The Indenture contains provisions for defeasance at any time of the entire indebtedness of the Notes of this series or certain restrictive covenants and
+Events of Default with respect to such Notes, in each case upon compliance with certain conditions set forth in the Indenture. 
+
+If an Event of
+Default with respect to Notes of this series shall occur and be continuing, the principal of such Notes may be declared, or shall immediately become, due and payable in the manner and with the effect provided in the Indenture. 
+
+The Indenture permits, with certain exceptions as therein provided, the amendment thereof and the modification of the rights and obligations of the
+Company and the rights of the Holders of the Notes of each series to be affected under the Indenture at any time by the 
+
+&nbsp;
+
+A-6 
+
+Company and the Trustee with the consent of the Holders of a majority in aggregate principal amount of the Notes at the time Outstanding of each series to be affected. The Indenture also contains
+provisions permitting the Holders of specified percentages in aggregate principal amount of the Notes of each series at the time Outstanding, on behalf of the Holders of all Notes of such series, to waive compliance by the Company with certain
+provisions of the Indenture and certain past defaults under the Indenture and their consequences. Any such consent or waiver by the Holders of Notes of this series shall be conclusive and binding upon such Holders and upon all future Holders of this
+Note and of any Note issued upon the registration of transfer hereof or in exchange herefor or in lieu hereof, whether or not notation of such consent or waiver is made upon this Note. 
+
+As provided in and subject to the provisions of the Indenture, the Holders of the Notes of this series shall not have the right to institute any
+proceeding with respect to the Indenture or for the appointment of a receiver or trustee or for any other remedy thereunder, unless such Holder shall have previously given the Trustee written notice of a continuing Event of Default with respect to
+the Notes of this series, the Holders of not less than 25% in aggregate principal amount of the Notes of this series at the time Outstanding shall have made written request to the Trustee to institute proceedings in respect of such Event of Default
+as Trustee and offered the Trustee reasonable indemnity, and the Trustee shall not have received from the Holders of a majority in aggregate principal amount of such Notes at the time Outstanding a direction inconsistent with such request, and shall
+have failed to institute any such proceeding, for 60 days after receipt of such notice, request and offer of indemnity. The foregoing shall not apply to any suit instituted by the Holder of this Note for the enforcement of any payment of principal
+hereof or any premium or interest hereon on or after the respective due dates expressed herein. 
+
+No reference herein to the Indenture and no
+provision of this Note or of the Indenture shall alter or impair the obligation of the Company, which is absolute and unconditional, to pay the principal of and any premium and interest on this Note at the times, place and rate, and in the coin or
+currency, herein prescribed. 
+
+As provided in the Indenture and subject to certain limitations therein set forth, the transfer of this Note is
+registrable in the Security Register, upon surrender of this Note for registration of transfer at the office or agency of the Company in any place where the principal of and any premium and interest on this Note are payable, duly endorsed by, or
+accompanied by a written instrument of transfer in form satisfactory to the Company and the Security Registrar duly executed by, the Holder hereof or his attorney duly authorized in writing, and thereupon one or more new Notes of this series and of
+like tenor, of authorized denominations and for the same aggregate principal amount, will be issued to the designated transferee or transferees. 
+
+The Notes of this series are issuable only in registered form without coupons in denominations of $2,000 and integral multiples of $1,000 in excess
+thereof. As provided in the Indenture and subject to certain limitations therein set forth, Notes of this series are exchangeable for a like principal amount of Notes of this series and of like tenor of a different authorized denomination, as
+requested by the Holder surrendering the same. 
+
+&nbsp;
+
+A-7 
+
+No service charge shall be made for any such registration of transfer or exchange, but the Company may
+require payment of a sum sufficient to cover any tax or other governmental charge payable in connection therewith. 
+
+Prior to due presentment of this
+Note for registration of transfer, the Company, the Trustee and any agent of the Company or the Trustee may treat the Person in whose name this Note is registered as the owner hereof for all purposes, whether or not this Note be overdue, and neither
+the Company, the Trustee nor any such agent shall be affected by notice to the contrary. 
+
+This Note is a Global Security and is subject to the
+provisions of the Indenture relating to Global Securities, including the limitations in Section&nbsp;305 thereof on transfers and exchanges of Global Securities. 
+
+This Note and the Indenture shall be governed by, and construed in accordance with, the laws of the State of New York. 
+
+All terms used in this Note which are defined in the Indenture shall have the meanings assigned to them in the Indenture. 
+
+&nbsp;
+
+A-8 
+
+EXHIBIT B 
+
+FORM OF 2.675% NOTE DUE 2060 
+
+UNLESS THIS
+CERTIFICATE IS PRESENTED BY AN AUTHORIZED REPRESENTATIVE OF THE DEPOSITORY TRUST COMPANY, A NEW YORK CORPORATION (&#147;
+DTC
+&#148;), NEW YORK, NEW YORK, TO THE COMPANY OR ITS AGENT FOR REGISTRATION OF TRANSFER, EXCHANGE OR PAYMENT, AND ANY
+CERTIFICATE ISSUED IS REGISTERED IN THE NAME OF CEDE&nbsp;&amp; CO. OR IN SUCH OTHER NAME AS IS REQUESTED BY AN AUTHORIZED REPRESENTATIVE OF DTC (AND ANY PAYMENT IS MADE TO CEDE&nbsp;&amp; CO. OR TO SUCH OTHER ENTITY AS IS REQUESTED BY AN AUTHORIZED
+REPRESENTATIVE OF DTC), ANY TRANSFER, PLEDGE OR OTHER USE HEREOF FOR VALUE OR OTHERWISE BY OR TO ANY PERSON IS WRONGFUL INASMUCH AS THE REGISTERED OWNER HEREOF, CEDE&nbsp;&amp; CO., HAS AN INTEREST HEREIN. 
+
+TRANSFERS OF THIS GLOBAL SECURITY SHALL BE LIMITED TO TRANSFERS IN WHOLE, BUT NOT IN PART, TO NOMINEES OF DTC OR TO A SUCCESSOR THEREOF OR SUCH
+SUCCESSOR&#146;S NOMINEE AND TRANSFERS OF PORTIONS OF THIS GLOBAL SECURITY SHALL BE LIMITED TO TRANSFERS MADE IN ACCORDANCE WITH THE RESTRICTIONS SET FORTH IN THE INDENTURE REFERRED TO ON THE REVERSE HEREOF. 
+
+THIS NOTE IS A GLOBAL SECURITY WITHIN THE MEANING OF THE INDENTURE REFERRED TO HEREIN AND IS REGISTERED IN THE NAME OF A DEPOSITARY OR A NOMINEE
+THEREOF. THIS NOTE MAY NOT BE EXCHANGED IN WHOLE OR IN PART FOR A NOTE REGISTERED, AND NO TRANSFER OF THIS NOTE IN WHOLE OR IN PART MAY BE REGISTERED, IN THE NAME OF ANY PERSON OTHER THAN SUCH DEPOSITARY OR A NOMINEE THEREOF, EXCEPT IN THE LIMITED
+CIRCUMSTANCES DESCRIBED IN THE INDENTURE. 
+
+MICROSOFT CORPORATION 
+
+2.675% Notes due 2060 
+
+CUSIP No.: 594918 CD4 
+
+ISIN: US594918CD48 
+
+&nbsp;
+
+No. 
+A-[
+
+&#9679;
+]
+
+&nbsp;&nbsp;
+
+$[
+&#9679;
+]
+
+MICROSOFT CORPORATION, a corporation duly incorporated under the laws of the State of Washington (herein called the
+&#147;
+Company
+,&#148; which term includes any successor Person under the Indenture hereinafter referred to), for value received, hereby promises to pay to CEDE&nbsp;&amp; CO., or registered assigns, the principal sum of $[
+&#9679;
+] ([
+&#9679;
+] DOLLARS) on June&nbsp;1, 2060, and to pay interest thereon from June&nbsp;1, 2020 or from the most recent Interest Payment Date to which
+interest has been paid or duly provided for, semi-annually on June&nbsp;1 and December&nbsp;1 of each year, commencing on December&nbsp;1, 2020, at the rate of 2.675% per annum, until the principal hereof is paid or made available for payment;
+
+provided
+ that any principal and premium, and any 
+
+&nbsp;
+
+B-1 
+
+such installment of interest, which is overdue shall bear interest at the rate of 2.675% per annum (to the extent permitted by applicable law), from the dates such amounts are due until they are
+paid or made available for payment, and such interest shall be payable on demand. The interest so payable, and punctually paid or duly provided for, on any Interest Payment Date will, as provided in such Indenture, be paid to the Person in whose
+name this Note (or one or more Predecessor Securities) is registered at the close of business on the Regular Record Date for such interest, which shall be the May&nbsp;15 or the November&nbsp;15 (whether or not a Business Day), as the case may be,
+next preceding such Interest Payment Date. Any such interest not so punctually paid or duly provided for will forthwith cease to be payable to the Holder on such Regular Record Date and may either be paid to the Person in whose name this Note (or
+one or more Predecessor Securities) is registered at the close of business on a &#147;
+Special Record Date
+&#148; for the payment of such Defaulted Interest to be fixed by the Trustee, notice whereof shall be given to Holders of Notes of this
+series not less than 10 days prior to such Special Record Date, or be paid at any time in any other lawful manner not inconsistent with the requirements of any securities exchange on which the Notes of this series may be listed, and upon such notice
+as may be required by such exchange, all as more fully provided in the Indenture. 
+
+Reference is hereby made to the further provisions of this Note
+set forth on the reverse hereof, which further provisions shall for all purposes have the same effect as if set forth at this place. 
+
+Unless the
+certificate of authentication hereon has been executed by the Trustee referred to on the reverse hereof by manual signature, this Note shall not be entitled to any benefit under the Indenture or be valid or obligatory for any purpose. 
+
+&nbsp;
+
+B-2 
+
+IN WITNESS WHEREOF, the Company has caused this Note to be duly executed. 
+
+Dated: June&nbsp;1, 2020 
+
+&nbsp;
+
+MICROSOFT CORPORATION
+
+By:
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+Name: George H. Zinn
+
+&nbsp;
+
+Title: Corporate Vice President, Treasurer
+
+&nbsp;
+
+B-3 
+
+This Note is one of the Securities of the series designated therein referred to in the
+within-mentioned Indenture. 
+
+Dated: June&nbsp;1, 2020 
+
+&nbsp;
+
+U.S. BANK NATIONAL ASSOCIATION,
+
+&nbsp;&nbsp;&nbsp;&nbsp;as Trustee
+
+By:
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+Authorized Signatory
+
+&nbsp;
+
+B-4 
+
+[REVERSE OF NOTE] 
+
+This Note is one of a duly authorized issue of securities of the Company (herein called the &#147;
+Notes
+&#148;), issued under an Indenture, dated
+as of May&nbsp;18, 2009, between the Company and The Bank of New York Mellon Trust Company, N.A., as trustee, and a thirteenth supplemental indenture relating to such series dated as of June&nbsp;1, 2020 (herein, collectively called the
+&#147;
+Indenture
+,&#148; which term shall have the meaning assigned to it in such instrument), between the Company and U.S. Bank National Association, as Trustee (herein called the &#147;
+Trustee
+,&#148; which term includes any successor
+trustee under the Indenture), and reference is hereby made to the Indenture for a statement of the respective rights, limitations of rights, duties and immunities thereunder of the Company, the Trustee and the Holders of the Securities and of the
+terms upon which the Notes are, and are to be, authenticated and delivered. This Note is one of the series designated on the face hereof, such series initially limited in aggregate principal amount to $3,750,000,000; 
+provided
+ that the Company
+may at any time and from time to time, without the consent of any Holder, issue additional Notes of this series. 
+
+The Notes of this series are not
+redeemable at the option of the Holders. 
+
+At any time prior to December&nbsp;1, 2059, the Notes shall be redeemable in whole or in part, at any time
+or from time to time, at the Company&#146;s option, on at least 10 days&#146; but not more than 60 days&#146; prior notice mailed to the registered address of each Holder of Notes to be redeemed, at a redemption price (the &#147;
+Make-Whole
+Redemption Price
+&#148;), calculated by the Company, equal to the greater of (1)&nbsp;100% of the principal amount of the Notes to be redeemed and (2)&nbsp;the sum of the present values of each remaining scheduled payment of principal and
+interest on the Notes to be redeemed (assuming for such purposes that the Notes mature on December&nbsp;1, 2059) (exclusive of interest accrued to the Redemption Date) discounted to the Redemption Date on a semiannual basis (assuming a 
+360-day
+ year consisting of twelve 
+30-day
+ months) at the Treasury Rate plus 25 basis points. 
+
+At any time on or after December&nbsp;1, 2059, the Notes shall be redeemable in whole or in part, at any time, at the Company&#146;s option, on at least
+10 days&#146; but not more than 60 days&#146; prior notice mailed to the registered address of each Holder of Notes to be redeemed, at a redemption price (the &#147;
+Final Redemption Price
+&#148; and, together with the Make-Whole Redemption
+Price, the &#147;
+Redemption Price
+&#148;) equal to 100% of the principal amount of the Notes to be redeemed. 
+
+The Redemption Price for any
+Notes redeemed pursuant to the two preceding paragraphs shall include accrued and unpaid interest on the principal amount of such Notes to the Redemption Date. 
+
+For purposes of calculating the Make-Whole Redemption Price, the following terms shall have the following specified meanings: 
+
+&#147;
+Comparable Treasury Issue
+&#148; means the United States Treasury security or securities selected by an Independent Investment Banker as
+having an actual or interpolated maturity comparable to the remaining term of the Notes that would be utilized, at the time of selection and in accordance with customary financial practice, in pricing new issues of corporate debt securities of a
+comparable maturity to the remaining term of the Notes (assuming for such purposes that the Notes mature on December&nbsp;1, 2059). 
+
+&nbsp;
+
+B-5 
+
+&#147;
+Comparable Treasury Price
+&#148; means, with respect to any Redemption Date (A)&nbsp;the
+arithmetic average of the Reference Treasury Dealer Quotations for such Redemption Date, after excluding the highest and lowest such Reference Treasury Dealer Quotations or (B)&nbsp;if the Company obtains fewer than four such Reference Treasury
+Dealer Quotations, the arithmetic average of all such quotations for such Redemption Date. 
+
+&#147;
+Independent Investment Banker
+&#148; means
+one of the Reference Treasury Dealers appointed by the Company. 
+
+&#147;
+Reference Treasury Dealer
+&#148; means BofA Securities, Inc. and
+Deutsche Bank Securities Inc. or their respective affiliates, which are primary U.S. government securities dealers in the United States of America and their respective successors plus two other primary U.S. government securities dealers in the
+United States of America designated by the Company; 
+provided
+, 
+however
+, that if any of the foregoing shall cease to be a primary U.S. government securities dealer in the United States of America (a &#147;
+Primary Treasury
+Dealer
+&#148;), the Company shall substitute therefor another Primary Treasury Dealer. 
+
+&#147;
+Reference Treasury Dealer Quotation
+&#148;
+means, with respect to each Reference Treasury Dealer and any Redemption Date, the arithmetic average, as determined by the Company, of the bid and asked prices for the applicable Comparable Treasury Issue (expressed in each case as a percentage of
+its principal amount) quoted in writing to the Company by such Reference Treasury Dealer at 3:30 p.m. (New York City time) on the third Business Day preceding such Redemption Date. 
+
+&#147;
+Treasury Rate
+&#148; means, with respect to any Redemption Date, the rate per annum equal to the semiannual equivalent yield to maturity or
+interpolated maturity (on a day count basis) of the applicable Comparable Treasury Issue, assuming a price for such Comparable Treasury Issue (expressed as a percentage of its principal amount) equal to the applicable Comparable Treasury Price for
+such Redemption Date. 
+
+The provisions of Article XI of the Indenture shall apply to any redemption of the Notes. 
+
+The Notes of this series are not entitled to the benefit of any sinking fund. 
+
+The Indenture contains provisions for defeasance at any time of the entire indebtedness of the Notes of this series or certain restrictive covenants and
+Events of Default with respect to such Notes, in each case upon compliance with certain conditions set forth in the Indenture. 
+
+If an Event of
+Default with respect to Notes of this series shall occur and be continuing, the principal of such Notes may be declared, or shall immediately become, due and payable in the manner and with the effect provided in the Indenture. 
+
+The Indenture permits, with certain exceptions as therein provided, the amendment thereof and the modification of the rights and obligations of the
+Company and the rights of the Holders of the Notes of each series to be affected under the Indenture at any time by the 
+
+&nbsp;
+
+B-6 
+
+Company and the Trustee with the consent of the Holders of a majority in aggregate principal amount of the Notes at the time Outstanding of each series to be affected. The Indenture also contains
+provisions permitting the Holders of specified percentages in aggregate principal amount of the Notes of each series at the time Outstanding, on behalf of the Holders of all Notes of such series, to waive compliance by the Company with certain
+provisions of the Indenture and certain past defaults under the Indenture and their consequences. Any such consent or waiver by the Holders of Notes of this series shall be conclusive and binding upon such Holders and upon all future Holders of this
+Note and of any Note issued upon the registration of transfer hereof or in exchange herefor or in lieu hereof, whether or not notation of such consent or waiver is made upon this Note. 
+
+As provided in and subject to the provisions of the Indenture, the Holders of the Notes of this series shall not have the right to institute any
+proceeding with respect to the Indenture or for the appointment of a receiver or trustee or for any other remedy thereunder, unless such Holder shall have previously given the Trustee written notice of a continuing Event of Default with respect to
+the Notes of this series, the Holders of not less than 25% in aggregate principal amount of the Notes of this series at the time Outstanding shall have made written request to the Trustee to institute proceedings in respect of such Event of Default
+as Trustee and offered the Trustee reasonable indemnity, and the Trustee shall not have received from the Holders of a majority in aggregate principal amount of such Notes at the time Outstanding a direction inconsistent with such request, and shall
+have failed to institute any such proceeding, for 60 days after receipt of such notice, request and offer of indemnity. The foregoing shall not apply to any suit instituted by the Holder of this Note for the enforcement of any payment of principal
+hereof or any premium or interest hereon on or after the respective due dates expressed herein. 
+
+No reference herein to the Indenture and no
+provision of this Note or of the Indenture shall alter or impair the obligation of the Company, which is absolute and unconditional, to pay the principal of and any premium and interest on this Note at the times, place and rate, and in the coin or
+currency, herein prescribed. 
+
+As provided in the Indenture and subject to certain limitations therein set forth, the transfer of this Note is
+registrable in the Security Register, upon surrender of this Note for registration of transfer at the office or agency of the Company in any place where the principal of and any premium and interest on this Note are payable, duly endorsed by, or
+accompanied by a written instrument of transfer in form satisfactory to the Company and the Security Registrar duly executed by, the Holder hereof or his attorney duly authorized in writing, and thereupon one or more new Notes of this series and of
+like tenor, of authorized denominations and for the same aggregate principal amount, will be issued to the designated transferee or transferees. 
+
+The Notes of this series are issuable only in registered form without coupons in denominations of $2,000 and integral multiples of $1,000 in excess
+thereof. As provided in the Indenture and subject to certain limitations therein set forth, Notes of this series are exchangeable for a like principal amount of Notes of this series and of like tenor of a different authorized denomination, as
+requested by the Holder surrendering the same. 
+
+&nbsp;
+
+B-7 
+
+No service charge shall be made for any such registration of transfer or exchange, but the Company may
+require payment of a sum sufficient to cover any tax or other governmental charge payable in connection therewith. 
+
+Prior to due presentment of this
+Note for registration of transfer, the Company, the Trustee and any agent of the Company or the Trustee may treat the Person in whose name this Note is registered as the owner hereof for all purposes, whether or not this Note be overdue, and neither
+the Company, the Trustee nor any such agent shall be affected by notice to the contrary. 
+
+This Note is a Global Security and is subject to the
+provisions of the Indenture relating to Global Securities, including the limitations in Section&nbsp;305 thereof on transfers and exchanges of Global Securities. 
+
+This Note and the Indenture shall be governed by, and construed in accordance with, the laws of the State of New York. 
+
+All terms used in this Note which are defined in the Indenture shall have the meanings assigned to them in the Indenture. 
+
+&nbsp;
+
+B-8 
+
+EX-99.1
+
+3
+
+d829164dex991.htm
+
+EX-99.1
+
+EX-99.1
+
+Exhibit 99.1 
+
+Microsoft announces expiration of its exchange offers 
+
+May&nbsp;29, 2020
+
+REDMOND, Wash. &#151; May
+
+&nbsp;29, 2020 &#151; 
+Microsoft Corp. (NASDAQ: MSFT)
+
+(&#147;Microsoft&#148;)
+
+today
+
+announced the expiration of its offers to (i)&nbsp;exchange (the &#147;Pool 1 Offer&#148;) the ten series of notes described in the table below (collectively, the &#147;Pool 1 Notes&#148;) for a new series of Microsoft&#146;s 2.525%
+Notes due June&nbsp;1, 2050 (the &#147;New 2050 Notes&#148;) and a cash payment, as applicable, and (ii)&nbsp;exchange (the &#147;Pool 2 Offer&#148; and, together with the Pool 1 Offer, the &#147;Exchange Offers&#148;) the four series of notes
+described in the table below (collectively, the &#147;Pool 2 Notes&#148; and, together with the Pool 1 Notes, the &#147;Existing Notes&#148;) for a new series of Microsoft&#146;s 2.675% Notes due June&nbsp;1, 2060 (the &#147;New 2060 Notes&#148;
+and, together with the New 2050 Notes, the &#147;New Notes&#148;) and a cash payment, as applicable. 
+
+A Registration Statement on Form 
+S-4
+ (File 
+No.&nbsp;333-237925),
+ as amended by Amendment No.&nbsp;1 thereto (the &#147;Registration Statement&#148;), relating to the issuance of the New Notes has been filed
+with the Securities and Exchange Commission (the &#147;SEC&#148;) and has become effective. The New Notes, upon issuance, will be registered under the Securities Act of 1933, as amended, pursuant to the Registration Statement. 
+
+The table below identifies the aggregate principal amount of each series of Pool 1 Notes validly
+tendered (and not validly withdrawn) in the Pool 1 Offer and the principal amount of each series of Pool 1 Notes, based on the order of acceptance priority for such series, that Microsoft expects to accept on the Settlement Date (as defined below):
+
+&nbsp;
+
+Pool 1 Table
+
+&nbsp;
+
+Title of
+
+Security
+
+&nbsp;&nbsp;
+
+CUSIP
+Number
+
+&nbsp;&nbsp;
+
+Consideration
+Exchanged&nbsp;for
+
+&nbsp;&nbsp;
+
+Acceptance
+Priority
+
+Level
+
+&nbsp;&nbsp;
+
+Principal
+Amount
+
+Tendered
+(1)
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+Principal
+Amount
+
+Microsoft&nbsp;Expects
+
+to Accept
+
+&nbsp;
+
+4.875% Notes due 2043
+
+&nbsp;&nbsp;
+
+594918AX2
+
+&nbsp;&nbsp;
+
+New&nbsp;2050&nbsp;Notes
+
+&nbsp;&nbsp;
+
+1
+
+&nbsp;&nbsp;
+
+$
+
+325,428,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+325,428,000
+
+&nbsp;
+
+5.300% Notes due 2041
+
+&nbsp;&nbsp;
+
+594918AM6
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+2
+
+&nbsp;&nbsp;
+
+$
+
+229,661,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+229,661,000
+
+&nbsp;
+
+4.450% Notes due 2045
+
+&nbsp;&nbsp;
+
+594918BL7
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+3
+
+&nbsp;&nbsp;
+
+$
+
+1,711,663,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+1,711,663,000
+
+&nbsp;
+
+4.250% Notes due 2047
+
+&nbsp;&nbsp;
+
+594918CA0
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+4
+
+&nbsp;&nbsp;
+
+$
+
+1,415,370,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+1,415,370,000
+
+&nbsp;
+
+5.200% Notes due 2039
+
+&nbsp;&nbsp;
+
+594918AD6
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+5
+
+&nbsp;&nbsp;
+
+$
+
+191,455,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+191,455,000
+
+&nbsp;
+
+4.500% Notes due 2040
+
+&nbsp;&nbsp;
+
+594918AJ3
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+6
+
+&nbsp;&nbsp;
+
+$
+
+428,829,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+428,829,000
+
+&nbsp;
+
+3.750% Notes due 2043
+
+&nbsp;&nbsp;
+
+594918AU8
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+7
+
+&nbsp;&nbsp;
+
+$
+
+255,985,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+255,985,000
+
+&nbsp;
+
+3.750% Notes due 2045
+
+&nbsp;&nbsp;
+
+594918BD5
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+8
+
+&nbsp;&nbsp;
+
+$
+
+1,109,437,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+1,109,433,000
+
+&nbsp;
+
+4.100% Notes due 2037
+
+&nbsp;&nbsp;
+
+594918BZ6
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+9
+
+&nbsp;&nbsp;
+
+$
+
+1,569,224,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+583,533,000
+
+&nbsp;
+
+4.200% Notes due 2035
+
+&nbsp;&nbsp;
+
+594918BK9
+
+&nbsp;&nbsp;
+
+New 2050 Notes
+
+&nbsp;&nbsp;
+
+10
+
+&nbsp;&nbsp;
+
+$
+
+325,218,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+0
+
+&nbsp;
+
+&nbsp;
+
+(1)
+
+The aggregate principal amounts of each series that have been validly tendered for exchange and not validly withdrawn, as
+of 11:59 p.m., New York City time, on May&nbsp;28, 2020 (the &#147;Expiration Time&#148;), based on information provided by the exchange agent to Microsoft. 
+
+The table below identifies the aggregate principal amount of each series of Pool 2 Notes validly
+tendered (and not validly withdrawn) in the Pool 2 Offer and the principal amount of each series of Pool 2 Notes, based on the order of acceptance priority for such series, that Microsoft expects to accept on the Settlement Date: 
+
+&nbsp;
+
+Pool 2 Table
+
+&nbsp;
+
+Title of
+
+Security
+
+&nbsp;&nbsp;
+
+CUSIP
+Number
+
+&nbsp;&nbsp;
+
+Consideration
+Exchanged&nbsp;for
+
+&nbsp;&nbsp;
+
+Acceptance
+Priority
+
+Level
+
+&nbsp;&nbsp;
+
+Principal
+Amount
+
+Tendered
+(1)
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+Principal
+Amount
+
+Microsoft&nbsp;Expects
+
+to Accept
+
+&nbsp;
+
+4.750% Notes due 2055
+
+&nbsp;&nbsp;
+
+594918BM5
+
+&nbsp;&nbsp;
+
+New&nbsp;2060&nbsp;Notes
+
+&nbsp;&nbsp;
+
+1
+
+&nbsp;&nbsp;
+
+$
+
+673,265,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+673,265,000
+
+&nbsp;
+
+4.000% Notes due 2055
+
+&nbsp;&nbsp;
+
+594918BE3
+
+&nbsp;&nbsp;
+
+New 2060 Notes
+
+&nbsp;&nbsp;
+
+2
+
+&nbsp;&nbsp;
+
+$
+
+1,456,150,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+1,456,150,000
+
+&nbsp;
+
+4.500% Notes due 2057
+
+&nbsp;&nbsp;
+
+594918CB8
+
+&nbsp;&nbsp;
+
+New 2060 Notes
+
+&nbsp;&nbsp;
+
+3
+
+&nbsp;&nbsp;
+
+$
+
+1,116,223,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+1,116,223,000
+
+&nbsp;
+
+3.950% Notes due 2056
+
+&nbsp;&nbsp;
+
+594918BU7
+
+&nbsp;&nbsp;
+
+New 2060 Notes
+
+&nbsp;&nbsp;
+
+4
+
+&nbsp;&nbsp;
+
+$
+
+1,693,876,000
+
+&nbsp;
+
+&nbsp;&nbsp;
+
+$
+
+295,490,000
+
+&nbsp;
+
+&nbsp;
+
+(1)
+
+The aggregate principal amounts of each series that have been validly tendered for exchange and not validly withdrawn, as
+of the Expiration Time, based on information provided by the exchange agent to Microsoft. 
+
+In the Exchange Offers, according to
+the information provided by D.F. King&nbsp;&amp; Co., Inc., the information agent and exchange agent for the Exchange Offers, $7,562,270,000 aggregate principal amount of Pool 1 Notes and $4,939,514,000 aggregate principal amount of Pool 2 Notes
+were validly tendered and not validly withdrawn at or prior to the Expiration Time, as more fully set forth above. 
+
+The Exchange Offers expired at
+11:59 p.m., New York City time, on May&nbsp;28, 2020. Following the Expiration Time, tenders of the Existing Notes may not be validly withdrawn. As of the Expiration Time, all conditions to the Exchange Offers were satisfied. Microsoft currently
+anticipates that the settlement date of the Exchange Offers will be June&nbsp;1, 2020 (the &#147;Settlement Date&#148;). 
+
+Based on the amount of
+Existing Notes tendered in the Exchange Offers and in accordance with the terms of the Exchange Offers, Microsoft expects to accept, on the Settlement Date, (a)&nbsp;the following Pool 1 Notes validly tendered (and not validly withdrawn): (i) all of
+the Pool 1 Notes listed in the Pool 1 Table above at Acceptance Priority Levels 1 through 7, (ii) $1,109,433,000 aggregate principal amount of its 3.750% Notes due 2045 (which is less than the amount tendered (and not validly withdrawn) due to
+minimum denomination requirements of the Exchange Offers) and (iii) $583,533,000 aggregate principal amount of its 4.100% Notes due 2037 with a proration factor for such notes equal to approximately 37.19% of such notes validly tendered (and not
+validly withdrawn) and (b)&nbsp;the following Pool 2 Notes validly tendered (and not validly withdrawn): (i) all of the Pool 2 Notes listed in the Pool 2 Table at Acceptance Priority Levels 1 through 3 and (ii) $295,490,000 aggregate principal
+amount of its 3.950% Notes due 2056 with a proration factor for such notes equal to approximately 17.44% of such notes validly tendered (and not validly withdrawn) as set forth above. Microsoft does not expect to accept any of the Pool 1 Notes
+listed in the Pool 1 Table at Acceptance Priority Level&nbsp;10. 
+
+On the Settlement Date, Microsoft expects to deliver an aggregate principal amount of $6,249,997,000
+of New 2050 Notes and an aggregate principal amount of $3,750,000,000 of New 2060 Notes and cash payments, as applicable, pursuant to Microsoft&#146;s prospectus dated May&nbsp;19, 2020 (the &#147;Prospectus&#148;), filed with the SEC on
+May&nbsp;19, 2020, relating to the New Notes. 
+
+About Microsoft 
+
+Microsoft (Nasdaq &#147;MSFT&#148; @microsoft) enables digital transformation for the era of an intelligent cloud and an intelligent edge. Its mission is
+to empower every person and every organization on the planet to achieve more. 
+
+Forward-Looking Statements 
+
+Statements in this news release are &#147;forward-looking statements&#148; based on current expectations and assumptions that are subject to risks and
+uncertainties. Actual results could differ materially because of factors described above as well as: 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+intense competition in all of our markets that may lead to lower revenue or operating margins; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+increasing focus on cloud-based services presenting execution and competitive risks; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+significant investments in products and services that may not achieve expected returns; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+acquisitions, joint ventures, and strategic alliances that may have an adverse effect on our business;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+impairment of goodwill or amortizable intangible assets causing a significant charge to earnings; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+cyberattacks and security vulnerabilities that could lead to reduced revenue, increased costs, liability claims, or harm to
+our reputation or competitive position; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+disclosure and misuse of personal data that could cause liability and harm to our reputation; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+the possibility that we may not be able to protect information stored in our products and services from use by others;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+abuse of our advertising or social platforms that may harm our reputation or user engagement; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+the development of the internet of things presenting security, privacy, and execution risks; 
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+issues about the use of artificial intelligence in our offerings that may result in competitive harm, legal liability, or
+reputational harm; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+excessive outages, data losses, and disruptions of our online services if we fail to maintain an adequate operations
+infrastructure; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+quality or supply problems; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+the possibility that we may fail to protect our source code; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+legal changes, our evolving business model, piracy, and other factors may decrease the value of our intellectual property;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+claims that Microsoft has infringed the intellectual property rights of others; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+claims against us that may result in adverse outcomes in legal disputes; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+government litigation and regulatory activity relating to competition rules that may limit how we design and market our
+products; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+potential liability under trade protection, anti-corruption, and other laws resulting from our global operations;
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+laws and regulations relating to the handling of personal data that may impede the adoption of our services or result in
+increased costs, legal claims, fines, or reputational damage; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+additional tax liabilities; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+damage to our reputation or our brands that may harm our business and operating results; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+exposure to increased economic and operational uncertainties from operating a global business, including the effects of
+foreign currency exchange; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+uncertainties relating to our business with government customers; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+adverse economic or market conditions that may harm our business; 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+catastrophic events or&nbsp;geopolitical&nbsp;conditions, such as the 
+COVID-19
+
+pandemic, that may disrupt our business; and 
+
+&nbsp;
+
+&nbsp;
+
+&#149;
+
+&nbsp;
+
+the dependence of our business on our ability to attract and retain talented employees. 
+
+For more information about risks and uncertainties associated with Microsoft&#146;s business, please refer to the &#147;Management&#146;s Discussion and
+Analysis of Financial Condition and Results of Operations&#148; and &#147;Risk Factors&#148; sections of Microsoft&#146;s SEC filings, including, but not limited to, its annual report on Form 
+10-K
+ and
+quarterly reports on Form 
+10-Q
+ that are incorporated by reference in the Prospectus forming a part of the Registration Statement, copies of which may be obtained by contacting Microsoft&#146;s Investor
+Relations department at (800) 
+285-7772
+ or at Microsoft&#146;s Investor Relations website 
+at&nbsp;http://www.microsoft.com/en-us/investor.
+
+EX-101.SCH
+
+4
+
+msft-20200529.xsd
+
+XBRL TAXONOMY EXTENSION SCHEMA
+
+100000 - Document - Document and Entity Information
+
+link:calculationLink
+
+link:presentationLink
+
+link:definitionLink
+
+EX-101.DEF
+
+5
+
+msft-20200529_def.xml
+
+XBRL TAXONOMY EXTENSION DEFINITION LINKBASE
+
+EX-101.LAB
+
+6
+
+msft-20200529_lab.xml
+
+XBRL TAXONOMY EXTENSION LABEL LINKBASE
+
+Cover [Abstract]
+
+Cover [Abstract]
+
+Entity Registrant Name
+
+Entity Registrant Name
+
+Amendment Flag
+
+Amendment Flag
+
+Entity Central Index Key
+
+Entity Central Index Key
+
+Document Type
+
+Document Type
+
+Document Period End Date
+
+Document Period End Date
+
+Entity Incorporation State Country Code
+
+Entity Incorporation State Country Code
+
+Entity File Number
+
+Entity File Number
+
+Entity Tax Identification Number
+
+Entity Tax Identification Number
+
+Entity Address, Address Line One
+
+Entity Address, Address Line One
+
+Entity Address, City or Town
+
+Entity Address, City or Town
+
+Entity Address, State or Province
+
+Entity Address, State or Province
+
+Entity Address, Postal Zip Code
+
+Entity Address, Postal Zip Code
+
+City Area Code
+
+City Area Code
+
+Local Phone Number
+
+Local Phone Number
+
+Written Communications
+
+Written Communications
+
+Soliciting Material
+
+Soliciting Material
+
+Pre Commencement Tender Offer
+
+Pre Commencement Tender Offer
+
+Pre Commencement Issuer Tender Offer
+
+Pre Commencement Issuer Tender Offer
+
+Security 12b Title
+
+Security 12b Title
+
+Trading Symbol
+
+Trading Symbol
+
+Security Exchange Name
+
+Security Exchange Name
+
+Entity Emerging Growth Company
+
+Entity Emerging Growth Company
+
+Document And Entity Information [Table]
+
+Document And Entity Information [Table]
+
+Document And Entity Information [Line Items]
+
+Document And Entity Information [Line Items]
+
+Class of Stock [Axis]
+
+Class of Stock [Axis]
+
+Class of Stock [Domain]
+
+Class of Stock [Domain]
+
+Common Stock [Member]
+
+Common Stock [Member]
+
+Notes Two Point One Two Five Percent Due December Six Twenty Twenty One [Member]
+
+Notes Two Point One Two Five Percent Due December Six Twenty Twenty One [Member]
+
+Notes Three Point One Two Five Percent Due December Six Twenty Twenty Eight [Member]
+
+Notes Three Point One Two Five Percent Due December Six Twenty Twenty Eight [Member]
+
+Notes Two Point Six Two Five Percent Due May Two Twenty Thirty Three [Member]
+
+Notes Two Point Six Two Five Percent Due May Two Twenty Thirty Three [Member]
+
+EX-101.PRE
+
+7
+
+msft-20200529_pre.xml
+
+XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE
+
+XML
+
+8
+
+FilingSummary.xml
+
+IDEA: XBRL DOCUMENT
+
+3.20.1
+
+html
+
+5
+
+95
+
+1
+
+false
+
+4
+
+0
+
+false
+
+0
+
+false
+
+false
+
+R1.htm
+
+100000 - Document - Document and Entity Information
+
+Sheet
+
+http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation
+
+Document and Entity Information
+
+Cover
+
+1
+
+false
+
+false
+
+All Reports
+
+Book
+
+All Reports
+
+d829164d8k.htm
+
+d829164dex41.htm
+
+d829164dex991.htm
+
+msft-20200529.xsd
+
+msft-20200529_def.xml
+
+msft-20200529_lab.xml
+
+msft-20200529_pre.xml
+
+http://fasb.org/us-gaap/2019-01-31
+
+http://xbrl.sec.gov/dei/2019-01-31
+
+true
+
+false
+
+XML
+
+9
+
+report.css
+
+IDEA: XBRL DOCUMENT
+
+/* Updated 2009-11-04 */
+/* v2.2.0.24 */
+
+/* DefRef Styles */
+..report table.authRefData{
+	background-color: #def;
+	border: 2px solid #2F4497;
+	font-size: 1em;
+	position: absolute;
+}
+
+..report table.authRefData a {
+	display: block;
+	font-weight: bold;
+}
+
+..report table.authRefData p {
+	margin-top: 0px;
+}
+
+..report table.authRefData .hide {
+	background-color: #2F4497;
+	padding: 1px 3px 0px 0px;
+	text-align: right;
+}
+
+..report table.authRefData .hide a:hover {
+	background-color: #2F4497;
+}
+
+..report table.authRefData .body {
+	height: 150px;
+	overflow: auto;
+	width: 400px;
+}
+
+..report table.authRefData table{
+	font-size: 1em;
+}
+
+/* Report Styles */
+..pl a, .pl a:visited {
+	color: black;
+	text-decoration: none;
+}
+
+/* table */
+..report {
+	background-color: white;
+	border: 2px solid #acf;
+	clear: both;
+	color: black;
+	font: normal 8pt Helvetica, Arial, san-serif;
+	margin-bottom: 2em;
+}
+
+..report hr {
+	border: 1px solid #acf;
+}
+
+/* Top labels */
+..report th {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+	text-align: center;
+}
+
+..report th.void	{
+	background-color: transparent;
+	color: #000000;
+	font: bold 10pt Helvetica, Arial, san-serif;
+	text-align: left;
+}
+
+..report .pl {
+	text-align: left;
+	vertical-align: top;
+	white-space: normal;
+	width: 200px;
+	white-space: normal; /* word-wrap: break-word; */
+}
+
+..report td.pl a.a {
+	cursor: pointer;
+	display: block;
+	width: 200px;
+	overflow: hidden;
+}
+
+..report td.pl div.a {
+	width: 200px;
+}
+
+..report td.pl a:hover {
+	background-color: #ffc;
+}
+
+/* Header rows... */
+..report tr.rh {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+}
+
+/* Calendars... */
+..report .rc {
+	background-color: #f0f0f0;
+}
+
+/* Even rows... */
+..report .re, .report .reu {
+	background-color: #def;
+}
+
+..report .reu td {
+	border-bottom: 1px solid black;
+}
+
+/* Odd rows... */
+..report .ro, .report .rou {
+	background-color: white;
+}
+
+..report .rou td {
+	border-bottom: 1px solid black;
+}
+
+..report .rou table td, .report .reu table td {
+	border-bottom: 0px solid black;
+}
+
+/* styles for footnote marker */
+..report .fn {
+	white-space: nowrap;
+}
+
+/* styles for numeric types */
+..report .num, .report .nump {
+	text-align: right;
+	white-space: nowrap;
+}
+
+..report .nump {
+	padding-left: 2em;
+}
+
+..report .nump {
+	padding: 0px 0.4em 0px 2em;
+}
+
+/* styles for text types */
+..report .text {
+	text-align: left;
+	white-space: normal;
+}
+
+..report .text .big {
+	margin-bottom: 1em;
+	width: 17em;
+}
+
+..report .text .more {
+	display: none;
+}
+
+..report .text .note {
+	font-style: italic;
+	font-weight: bold;
+}
+
+..report .text .small {
+	width: 10em;
+}
+
+..report sup {
+	font-style: italic;
+}
+
+..report .outerFootnotes {
+	font-size: 1em;
+}
+
+EXCEL
+
+10
+
+Financial_Report.xlsx
+
+IDEA: XBRL DOCUMENT
+
+begin 644 Financial_Report.xlsx
+M4$L#!!0    ( ,R P5 ?(\\#P    !,"   +    7W)E;',O+G)E;'.MDD^+
+MPD ,Q;]*F?L:5\'#8CUYZ6U9_ )Q)OU#.Y,A$[%^>X>];+=44/ 87O+>CT?V
+M/S2@=AQ2V\54C'X(J32M:OP"2+8ECVG%D4)6:A:/FD=I(*+ML2'8K-
+RGGD7E2B.5^S3%":4A+
+,*P).B0\5?UX^8 TBTH_0(:+L A#&^NQT:E8(C
+M-R."?S]PN -02P,$%     @ S(#!4"?HAPZ"    L0   !    !D;V-0
+&UL38Y-"\(P$$3_2NG=;BGH06) L$?!D_>0;FP@R8;-"OGYIH(?
+MMWF\81AU8\K(XK%T-8943OTJDH\ Q:X831F:3LTXXFBD(3^ G/,6+V2?$9/
+M-(X'P"J8%EQV^3O8:W7..7AKQ%/25V^9"CGIYFHQ*/B76_..7+8\#?NW_+""
+MWTG] E!+ P04    " #,@,%06>[UF>T    K @  $0   &1O8U!R;W!S+V-O
+M
+&ULS9+!:L,P#(9?9?B>R$XA!Y/FLK+3!H,5-G8SMMJ:Q8ZQ-9*^_1RO
+M31G; ^QHZ?>G3Z!.!ZG'B,]Q#!C)8KJ;W>"3U&'+3D1! B1]0J=2G1,^-P]C
+M=(KR,QXA*/VAC@@-YRTX)&44*5B 55B)K.^,ECJBHC%>\$:O^/ 9AP(S&G!
+MAYX2B%H ZY>)X3P/'=P "XPPNO1=0+,22_5/;.D NR3G9-?4-$WUM"FYO(.
+MMZ?'E[)N97TBY37F7\E*.@?
+M)*W4O#WQ?6'
+MWTW8C
+[#\VO@KV'?RZB_X+4$L#!!0    ( ,R P5"97)PC$ 8  )PG   3
+M    >&PO=&AE;64O=&AE;64Q+GAM;.U:6W/:.!1^[Z_0>&?V;0O&-H&VM!-S
+M:7;;M)F$[4X?A1%8C6QY9)&$?[]'-A#+E@WMDDVZFSP$+.G[SD5'Y^@X>?/N
+M+F+HAHB4\GA@V2_;UKNW+][@5S(D$4$P&:>O\, *I4Q>M5II ,,X?
++&A T%116F]?(+3E'S/X
+M%
+/F7/Z3H=,H%N,!M8('_.;Z?D3EJ(X53"
+MQ,!J9S]6:\?1TDB @LE]E 6Z2?:CTQ4(,@T[.IU8SG9\]L3MGXS*VG0T;1K@
+MX_%X.+;+THMP' 3@4;N>PIWT;+^D00FTHVG09-CVVJZ1IJJ-4T_3]WW?ZYMH
+MG J-6T_3:W?=TXZ)QJW0> V^\4^'PZZ)QJO0=.MI)B?]KFNDZ19H0D;CZWH2
+M%;7E0-,@ %AP=M;,T@.67BGZ=90:V1V[W4%
+[R:0S
+M>IU].LYKE']IJP&G[;N;SY/\
+3UTU"SG"\+ GQ^R-;88
+C'(CN]WV6'WV3T=N(]>IP+,B
+MUY1&)$6?R"VZY!$XM4D-,A,_")V&F&I0' *D"3&6H8;XM,:L$> 3?;>^",C?
+MC8CWJV^:/5>A6$G:A/@01AKBG'/F
+E1M'V5;S
+OX%^9PU"AR1&QT"9QNS1B&$:;OP'J\DCIJM
+MPA$K0CYB&38:
+CFED)O816:I^JAS0^J!XR"@7QN1X^Y7IX"C>6QKQ0KH)[ ?_1
+MVC?"J_B"P#E_+GW/I>^Y]#VATK
+\>WZV22$KYI9+2,6D$N!LT$DN/R+RO JQ GH9%LE
+M"
+0AMNZ5/U2I77Y:^Y*+@\6^3IKZ%T/BS/^3Q?Y[3-"S-#MW)+
+MZK:4OK4F.$KTL
+@'37[]EUVY".E,%.70[@:0KX#;;J=
+MW#HXGIB1N0K34I!OP_GIQ7@:XCG9!+E]F%=MY]C1T?OGP5&PH^\\EAW'B/*B
+M(>ZAAIC/PT.'>7M?F&>5QE T%&ULK"0L1K=@N-?Q+!3@9& MH >#KU$"\E)5
+M8#%;Q@,KD*)\3(Q%Z'#GEUQ?X]&2X]NF9;5NKREW&6TB4CG":9@39ZO*WF6Q
+MP54=SU5;\K"^:CVT%4[/_EFMR)\,$4X6"Q)(8Y07IDJB\QE3ON
+>;
+MG*YZ(G;ZEW?!8/+]
+U#VT%SU&\Z.9X!ZSAW.;>KC"1:S_6-8>^3+?
+M.7#;.MX#7N83+$.D?L%]BHJ $:MBOKJO3_DEG#NT>_&!()O\UMND]MW@#'S4
+MJUJE9"L1/TL'?!^2!F.,6_0T7X\48JVFL:W&VC$,>8!8\PRA9CC?AT6:&C/5
+MBZPYC0IO0=5 Y3_;U UH]@TT')$%7C&9MC:CY$X*/-S^[PVPPL2.X>V+OP%0
+M2P,$%     @ S(#!4(N/NOLV P  -1$  !@   !X;"]W;W)K
+LJQ=[VUEVCMW
+ML'7X9^N:ROBPV>RR]M!8L^F+JC*3>3[-*E/4Z6K1[WMN5@MW]&51V^
+*Q=V?:_R?K8>E
+TRI?9*>NS:!X
+MO"CDC4)
+JF7.)R!
+1!9 PN0\AQ9S6A\'#21,
+MTO?0XI[6QU$#"9.UR#%..>T0QXTT3.""@5;0#G'F0".9T 4F5TC:(8X=:9C
+Q"]#
+4&)5N360#4
+\C"M$I*HN:..491SD>'AC&3 #,2&M5HA5T4YDP!SN+0
+MD(8)36'0%(6(A(8T3&@*DZ8H:9JYK2GFZ7@T:0J3ID:0!C2:N2 H3)H:01K2
+M
+>+L/"C],LROJ-GEU/KP[]V^X6^>\#?WRNW"J[:W97#=*N_7=
+MZBRL-Y
+FD)(DY(I
+MC13EQQ2U:;* 5&G5'ERX!&M@,]NTR7^_,Z2=A&%]&"]@^^Z[[[X['V.E-"DX
+M^UW 3!1
+Z0R>CC'
+4P67#-](BM>(3#!QXZ>C!UC6IFO
+MZ8EXHTOBN9Y;/WN'FC9"D:=[QH&L-&3J9]WW;+Z# U-:4@1YH!E8T5>SW2;8
+M+$,RV^RV]=,I!H]+ LN4'NJG>YHJ"_ 
+Y=J_T6)!-&IYC,J;93K83^=''1)/6[NI&0N9"5OH%&'%(VB
+
+M?P11B8L86RE>&(_:6NG=82N4QI;ZP?+&4HQ\=^!UA_V1U5$EV2G>VD:_:\\J
+MQ+V(,- V$;RMAK[O=7W7M]KH43*M@6.@+,,14Y5/U:T"D;*(:
+=&)B
+@.24TE>
+M:%H R9&Q2JBTG$-)8\,T.&7/PA)L'2S#5D*+8Y10?H#&&?@P#>;3[]:NT*!(
+M^"JP[QA*:JZ(62W9"YA1$QF=Y\AW#E$I!PG8$2UP^_3V,CYM8GE7/6_PA51A
+M8L3!J=1K(9%(@/^@L6"'1+
+6QE
+TG;:!W$RGQW9_
+MO4G3V]$'\>"#OC0SWTR^^7*9-.MQDO#2 2 9E=1]3CM$^XZQONI \?Z-L:!]
+MI#%.
+5&;0F-,39476&+TC=S0"
+M/I4K(!
+09_"9'%/D_6*VP=GY+TGNX3
+MYL$7*8VKP6UE$KI"12:A"7*
+&LTGS6L,Q;#TU8@Y4LX
+MPJ_-%??8D)CSL0['0(**U?2K7LQX7-$)_$>VR'V@O;^)EEAQ,?AA\*O1L_]M
+M, C/#AHQSO[8;/4].[=63N^E:+6"N);?%DQN+%AD?*U#.N/$J^
+:__8^MZ#!
+G)P_E,X=Q)?1-A2R
+M)>KF61:J%HP*-ZX#RYW&>:.(2[_/0N=!U:$%(*.S:9[/,J/0RN5BU-KX[+IP
+M!!6ALPQ&8(=P"I=^+(5BPA$^55G(7 K5DWM"3>!7BN#9N[Y#NR_D1(H&?:!M
+MG)V8!BT:/$.=JM"ZTXOS>':6E-Y6WFF=7L5&>L03PB^R T]8_2&2*C\4>RWD
+M+&?!(P8L42-]%S+=-4C>(KM:(^4PGD.(
+M!QN@TM
+M=D$*JPP4
+3>PZ[U_J!L7?[ZE32CQKCQRU_ %!+ P04
+M" #,@,%0_\ F"+T   "% @  &@   'AL+U]R96QS+W=O
+E%!H0
+(_>E-538%W
+M4[Q[U+Q1,0L$; ?%
+'K.![,>=%#(\='E\Q4??TEUG/7H(P
+MK8>_R43]-
+-NOZ=>%#IG[XQFEZ+:
+M1'M$.MT3E@A^R*'&9;J1A&+RW D+R=ZB$)0*=8+"
+J\^I%07L\';SV,&QB0
+M2RJSM 6,20W ;KP]2_#0#28A3#,*BNQ&CB>65H*2ZA,O>43H6\>"/4E
+&UL4$L! A0#%     @ S(#!4(N/NOLV P  -1$  !@
+M         ( !]@@  'AL+W=O
+&UL4$L! A0#%     @ S(#!4!9M
+M(W]# 0  / (   \              ( !5Q$  'AL+W=O
+7!E
+&UL
+64$L%!@     *  H @ (   X5      $!
+
+end
+
+XML
+
+11
+
+Show.js
+
+IDEA: XBRL DOCUMENT
+
+// Edgar(tm) Renderer was created by staff of the U.S. Securities and Exchange Commission.  Data and content created by government employees within the scope of their employment are not subject to domestic copyright protection. 17 U.S.C. 105.
+var Show={};Show.LastAR=null,Show.showAR=function(a,r,w){if(Show.LastAR)Show.hideAR();var e=a;while(e&&e.nodeName!='TABLE')e=e.nextSibling;if(!e||e.nodeName!='TABLE'){var ref=((window)?w.document:document).getElementById(r);if(ref){e=ref.cloneNode(!0);
+e.removeAttribute('id');a.parentNode.appendChild(e)}}
+if(e)e.style.display='block';Show.LastAR=e};Show.hideAR=function(){Show.LastAR.style.display='none'};Show.toggleNext=function(a){var e=a;while(e.nodeName!='DIV')e=e.nextSibling;if(!e.style){}else if(!e.style.display){}else{var d,p_;if(e.style.display=='none'){d='block';p='-'}else{d='none';p='+'}
+e.style.display=d;if(a.textContent){a.textContent=p+a.textContent.substring(1)}else{a.innerText=p+a.innerText.substring(1)}}}
+
+ZIP
+
+12
+
+0001193125-20-157234-xbrl.zip
+
+IDEA: XBRL DOCUMENT
+
+begin 644 0001193125-20-157234-xbrl.zip
+M4$L#!!0    ( ,R P5#0^Y?2TA,  %2;   .    9#@R.3$V-&0X:RYH=&WM
+M7>ESXKBV__ZJWO^@8I9*JL)BE@1(.K?2=-+#G4[(@\R;>>_+E+!%T&UC>6PY
+MP/WK[SF2;0PV"5M(NH>NZH#1=G3T.YLV7_QC,K+)$_-\+IP/.:-0RA'FF,+B
+MSN.'7" '^7J._./RO__K8B@A(V1V_*;%^(?
+!1/14@H
+MEDM&(U\R\A4C%V8/_+R
+C
+N:0C6B>.[ZDCADW
+M$DAO*4F-(J1&&;DOJF7C[!GZPQQQ@
+3D64:)R2K08M?!3
+2*O3O;\HSE&4HG#6^-6(.1;\ES
+);43+U0/$A
+MB%;6G:^@E2\OBO/]"7L_UV/U[(O TX]*,31#=JO16X'=43&F!B]^Y!;^,.#,
+M(XH$EJGE6NU?YP=LL3!2G5F_"R,JK/@1-)8G/U')+F>T125G:3-:K25YHY2X
+MV;B=XAQW-N/6GZ$:S/
+
+Q!4:,K
+3OD
+M'OZ% ?E>P+5IS[\#5!47O,IB,G8J0HQU.1=I#:!@WN?_9DVCY,KS,;?DL%DO
+MU+AS/J+>(W>:)4(#*7+SQ;"Q/+7YH]-$OFK,N%$JQL[Y(4-I;98*-:BW+SR@
+M(-\74HH1_E9R)\07-K?(#R7U+VS:*)5^"EO.2^$VD:CP,2Q
+-J\\3NUS]
+ZNYY
+M@F_U%(D)HL,^Y"Y_NVL_7'\BO8>KA^O>FU#0NV[]UFT_M*][Y.KN$[G^H_7+
+MU=WG:PA
+]7]IWGQ\Z=R?D4Z%5(.52K=K0I&R$
+MN--9(S8#E8#P70"@L01]9:-0JL7X\U1UJGB":*.
+R#=Z_M.]V''
+MPI9%0EK8[@//#Z@CB12DQTP
+1@R)"?PN.3,)]
+$A1R\*X[TRX]?:NJ\KE41/2G_(\8EL6N@60?&A1:=3((\YN4MP
+M=4BYH8E9%-_C@_S.T%"NKH0&
+3O)[1;+XT\WQY&ZW(D);P
+M #!J>"^*6">Z9F]@>H^N)Q0D#'&)J/9B@@GUB>\R$]UUBW"'
+7,VC?9L1DM@T#8*H%Q5)./;O4LJ)G39OZFG*8ZS._UA2V35V?07S@4AA8
+M%B6$=3>SW-NE2$NS*-7KG.Z#IS^LB#C=2*7ZTSEZN=(*DY/?%[)6%K+.)QO/
+MIB8*PY^0%B_*X])'EN][C'[%=42(_IKT27!K$:6YA:J?F">Y2>T04,"2\W!
+M@(FY_
+N))VP65?KOU!\"
+M*R0JCK0_EC%2&>R
+K5VX*.
+-W
+M:=M7HP?,.4^JIN-O"]
+6Y3'?#S^^
+M0$QBK&W>.A#;SX*XW^ETT
+,#.0_(F1S@", _._3^L+>"$(F&4V[W6QGC)AJ'NB^:&??ZB7C;-S
+MGTAF,W
+9W%HJFZA^KX"XC:2Q6DZ%C,?+
+ME>\7 8"Z1P9M&%+5Z^5\O51/S=^^A3N6WE;.G2?F2_&R
+V&!,^4(DW8*!(/?\K&7 ;0
+:J4"[H
+MWATOBM#+D]6JP+9N\=P8+GK&T9?4X"8
+,@E4PX\ U$:>]0]7YS43_;Z@8^83^[8F'3%B#IS$N6@'V0_8_]_][@$V&&
+M&CAA .-O[6[UA;#[%" G ?AHRAIGU>IY6C
+>VEL[4J(';I[L+
+M_4OVE[B)Y
+]
+*"?@/[?,'8._6BKHG ?\?]/XO_
+@UQ\3W+1
+M]OV >0?IR)2."LM7C\S5I"/,^[QTO$9DEO#B=*C$/ BVW*R=9DK4P] ).M#
+>.7-RYDU8K"\I'%WUI=FW[J8L'
+M/+&L=^Z90V+BV8'5Y@QC M/3A@ S5"$?
+
+M[.;!;N[L*IA*ANVL'VSG^U!+^[.=6^/H8#__SD#=N_W
+^"Y 8 .5O/OC-"WBCK7!^HW:"[WM(&E[5BX!X>1_I28
+MZI@!9/E*QD.FCG(OG '@/J$.@7'"6A[)HR?&
+5P\%T#!B+ !=_2U*7K/
+M
+;JPA47+US!4^5Z/U"YGR]GU)5U7U)
+X-FI5+5%M8Y]2&&M@->'N=S:=PI%]E@YD^>A
+EFCM0+SM[@(J>+NXTY,_+OL?DS5#39:!!D;Y2X351#0
+M_*C\EY4FJ>+G)!'6]!E !,(:>TRG?D[?
+G'I7@.B-MAP/13U0LD@'65#KO&>.+_P\C5?VZ@$M;NYXQ#P S0!
+MT>5O)R3S[C%RA%*%9SG+I?-6I)CAR3@_!C/G!R"4%.03#^!ZH!TH: 3J."#"
+MN(LR5 XN]^+3
+))42)!E9P0D>1K/;KA+\'
+M6#NI7
+$2
+M9@6&0;?BUTB\,J*TG@-(X;V&NN]&!"F.I[T
+V(X%(NU!;#]MK\
+M>*@?5'J,:63JCY63LUH)6UFYI=.SA99.%ULZ76SI"/
+F#W5/0XS([;F
+M\FJ Q#]KG$
+4PUB@J,'(A+4DA%P=WP;;
+MB]?\R0!&Q5(8BS%N-#(P?A_GCZ@_P7.S4"X>_X1;BM3$=,^NZID3I:B9O0 Y
+M@]$A_I+L!(
+5N4I.AN!*4,XT >H:Y.I,_Y
+MJ>GMU+G+7KX:'04_TO=*B
+$$'+;!J2 TSA59T!\-N)Y
+PA2$*,R2;)\YZ#4&CG)(@>#9#1':Q*G"'NHS]I>&;6P,%^O2=P/.
+MJL+B\!1@* A1,BIAY?L./#%2?J=2-_B9
+]F\
+M',WN@M%W9:"+$I:.>7^,]\009%Q\V3"D
+#A17SCL%MTVU
+M6"#WVJE6/G'LW,?I)T0=H%C%F5;#\8QC#NH_XOT6D;4*9*-KB(EZ!^(AQMXX
+MQFY@C'T3SS#%EC?R/M7(;:)2U+/V _'0[-IQ^)%U3%:]!R8B,[3>"9#%]-J"
+MRG 2-C%L;WEXLG&Z_=E)=3OWW-')]0\_+EYV/9_:2%QPO;LE^)
+&LPY*[AG\O*-
+]
+C5#VHA]=4#RT!1))[0"Y1BY=4[>4@GZBD1*W/'N'RGV6%6Q_"1:RV
+M@Q.ZY(^/W2_$"M_Q>9R6_]F^YO0+N4W0.1[>W#3,[6(?WV&U81?O$NBU/]]=
+M/?S6O>[M8^WM?F%OC\?^"K@7+FNLMOO[)&N#KQ784V+2 #?EJIW@^KVUV$R?
+M$1\H9FKQ&W
+XW5B&VOLOM7X$L^F&YP*F:)!5K]XKX=]6!3N;YMM[J=7N?F@;0Z
+MW?M.]^JAW;E[P5\[#-*>!^EH]MZ9#%NZOB]MG*[DVFZ>[7T
+T0=,@VJ^-X:[K+N1*_O".Z=SET6_2&[4IIY?"N2C)ZR]:(7]#O![
+M',BU.W$8I&]@D*(Y$4;^EYNXUX\A]W%SEMZZH[=>K>-:;TK)E37B3KQ3]WPO
+M;;:&G W .X\/O^G7UGG/!88[#/DNBGUA32%I*$?VY7\ 4$L#!!0    ( ,R
+MP5!W U8,Z2L  %%_ 0 0    9#@R.3$V-&1E>#0Q+FAT;>T]:W/;.)+?5:7_
+M@,K,7#E5BN-W$L?C*MF28]W:DD^2)YO=V@^4!-F\4*26I.+X?OWU P!!BGK$
+M#_FQG)J:L202:#0:C7[WP6GW_.SPX+1>K1V62P?=1O>L?EC_^[N=]
+;K::-;?X,_B'()GCN6?BS#PX-:XR_1Z7X[
+MJ__YYL8=Q-?[']=W7?^-
+',;UU
+N_BX/Q_L8X_BS4
+MYUX0Q\&(OQH&?OPN
+-;XT_WP3NE?7,,'!
+MT6']Y[7;
+\?5H^3=P];;2[]7JS>RHZEQ
+>.XW>JT3KKBN-6^:+6KW4:K65GINIU(-*)H
+M(L/5KMSQ!RM=YN5Z9UT
+/RU/$
+:XOWUU+% /V]]8W%HV(4_:"
+UI9G5B,SDT^BU!\0= I$8!C[6"Q/T[\%81/&M)]/[)4=3X^%7
+M8^=*ONN%TOG^KB>'02CW'>_&N8U0DCXX;8M.XQ\ Z/8;/23)Z/N_?:)_WHBO
+MC5KW],\WFQL;?YA]/89[H]Y^?@*\S6FJ1V=U9#/'+8"UV>T\,*WA+O 
+/W $0[(\ #M\R&#G,!\UL7+*L_">6?>X!1@+*1+J!+[:R&ZDQL9@3
+M$:U? ,*8NI
+D,ICH!V.D+6^[3?VH
+V[$>;K:_MZL7"
+MS4IOE+5D"_6G]
++[6GV,PS(NMGQ_ZVU@4(;>
+J(Z"B1^_
+M7-)_S;2W]2IH[]R))Z$;WQ8T]AQI;/M5T-C))(RO9
+HB>3];8+2IM#:3NO
+M@M(NG-N1?+H+LR"Q>22V^RI([(L7]$ R@[7AO>D6_.QY$MO>JR"V!MI;950P
+MM&=)8Q]>!8U5)_%U$,(C U&3?C!R61-],KZV4]#
+!RX?HQJ:'&%/D]"
+M>RU>@Z%T(L?ORY=+9H7W](&\I]OKXJ35/G]R;^GCDT3A+;TCX]M^)=[2DR 
+ (Q>J^7CHO6-^2K&]G7;3:C2\-3,II=#J7]8()%DQP%A/<>25,L 6DYOJ.
+MQS[5@AT6[%"SP]UU
+P33U/PJ,A?.Z[L>.]X&OX-=/?ZPBF
+M^Q+\D*&/WK(SY^:I"&VW(+0YA/8Z8NDZ
+73V.@+JCC'%
+M089 ;$_G,+L_G17ZZSW)H/[WT\91HRNJXK]^V]S=^"RTG1>+03RM=>/@I-7L
+MFL(!UVXLWT5CIR_W_> F=( G5-]M'KS'APX+.GHN='0T34=[SYV.CNY#1_#P
+M>RKY@.^)@_&,$A93Z!
+6BE@A^91/]IS^6TT
+2K
+MB(%5TVJZ3-Y:?.U&>%AV/GP^N#SL3,9C3V+XBN.52Y9)Y?(0G_GX^6U%]%1E
+MJEG5HD0_",=!R(:9P
+,&T ,E4F-]*U7
+M2MRECML=R//K:;U=KW8JA"RU;8!3V9_$"L$#Z;F@TL*G.!!=>.H(=H8\&O)&
+M? O"[^)<>A[L#J%0CV$*
+LOL7_Y! (C'8? #KD^R
+M_^ ;;A1-,"A'$XB"%U_9^QS!:GNQB$SR2&86.ZLD/4V/1P9X75\$/@P?BA%P
+M.!@K=(GRQ(D; G[L\YM81"OETMS5XOLP>8#!N/D#I+ %NF$L1ST9JIBJ#SC*
+MY@:.TKUVP^4&.9&]
+C'I[=@V0\!BO%_ 275R!4>6!R$"W=PC5@&@W$AO.'N4-)6G5\2H
+M_?!Y#MM]%,8WGH3($6(\Q7C88RQXHKF#A0";00YDY(; '7+XBXQBI^>YT34N
+MGH:Y"80O;\HEY@3XE1M'5H*:=7.9Z11+^0Z2IX_8PC>8"^46XV-.E&%6MF)F
+MF!7MDQXIIZ;>C)'VID;"@9#S74G*';YQ8=?QI616Q=#-*%E0&*5#%/\1J&C2
+M ]0A9\9/9B
+X,G(*H*M^'(11YGX2O5N6U)Q!,,8C!.07>!/&PS4LV$G2
+MA/ U6/\8MB48#MV^G!XM#N#4CP*XC0/:OACEN C/IT2LNW"!39T%BV)3%UX>
+M^;)D1E*$P/F(.WB>
+ $"&=
+M_C60"/Q'7^!/L5$SJ0:@ HR@=$-B'=$=,H
+#-,>T;1$9;,;(^2[G[J
+AE1KZ&
+M0VUCG$X)G&.8#MWF4P*X>KQK"
+"R#HA.]U%2W/,9L["!IT(C,DA+6@T@!E -S&@-Q1^MZPPOCP9WHN-GZ6D&M
+ML%T_::&EH'O:Z,RJ[/^UT6W6.YUZ]W1_5
+#\A*&9I@#V9W
+ *\J=:LSC6JQ"MX
+8$]D% ]AV\D^@LXN&')XQP8TX>3#H,0.N]B?978R8X.+(+
+M4:ZTT+M5]?+.$]^!N*9J*]IFWY0)^#*_9.'EX;JX]#U@^K1W0*$(!0L\-T"6
+M=+FA&+^R\[+FO)VU"))OD#J!!\-:\@179+KX3>2,I!A)AX(,Z#Z91/KYIQ=K
+MUWHSUTC  ] 3SPD!W+XW&4A>TMB;A([')_Z@
+@]@6Q
+48DM@#DGZN;7Q2LBHS)MJ.\>R
+MA#QE@%K& )044J,"2VB?HQ"\G4N,*^+J*Z?&Q&JEJ7'O8:AQN_(!Z!HH\?&H
+M<>\_EQH_/AI/WYK'TY,"FL^%=[,S
+UY9SE;J!1/=-?2WD
+41O:J8BM5_8;'5-F=7*)0=4?KB2D7S"I'07\. ^[*!+
+M=/E66>K4Y@:^A67#D,?.+0T"N"42' 0>Z.HH30EW!!(!.F50O?WAN!X]"%0[
+MB(3R#+"SB7PX5Z +WV:=3B,'IG?(N(%$3F2A[7HP@XXGJ5A_L3S'\"4B'4!*
+MQQP;B_*4PY1KP@N4>!(+8(;B*[[=B4,IXTK.+/@,REO5.$;))O#W 6*.CU)#
+MBNI@!+,; 5!%+IZ[_3"(@F%LGH
+^(4H\C
+K:T$L)&X7%(CJ17;GA.+ I2S*6
+)L.FQ)KQEU>ZQY;SG(,>V-4,OM5 Z ["YV_\&:+7;W3A^Z6[D!A
+M7X$)8EE3B2/ML@%17E"12;1RZ[U:
+_.8]$Y-8?)^#Q61R/0U0"T[]HF(:*Y'N)A#'N TMF
+M#OC4H'.HZQB8OH+)&8T_P^:O\Q1J RBRH'N
+O+U,2OH^&WW1T@45L9#]7#&D-9 .Q^1-5M36
+M
+#9Q;%=4N;G%D
+
+M%/.#DISX*B+,*:=#@CRX=D*,89D"$R/TMC:(.S+W!&A' 4K%$I6_&9, )U06
+M*/VS\92/'733A^PQMP57/I2YX]'=JD2@B3WJE,"&&H0%/AW/=- A8!X(!8;N
+MH]L(QIWZ&1?\&61)=97.NL\IB#8']\A2\K'B1O,EAR3:=5>H"=*!BA2CF'.#
+M^.C/&^..H',FK2GD@O)
+35GF@RTQ8GNCC1*SC1+\=BN%U8#!]8FOLP
+M3YJ;73Q?VPXS%A"2T('^2>T8V*\@G?^^1:XAK1!>H7EN-/%B=^RQ>>GW37J
+MW4$J\@2#F9Y(:_DX#S=)D7?$!GR!ZRJ7TL7>\]"$80T]MC3)$3.K.;8,L@?E
+M_:Y-K
+P@B>!V+?/43  2.P
+1-?,I'DH.IY*2LT4C9
+HGB^_
+7=\
+M_B+UMM%8GX#%[:Z6Q:7JK3X9>>[.)\\YQ3(U@=Y9U*AP1)P@_[C.S4%3#
+V^P-)/VNM.B8/S,R@3 5:%D>'[4]>VYJ@CQ_=E
+MJ/.E8DI)0C^L]O&KXY#R]R_I8U4Y*#KECFU?"^%F(2(*/*DE:(4Q#9]22IY
+M--Z='^HVH_1EN92N?:G)*53?:$QC@@1[Y]'V-'(&,B\_C72O3!Y:EF4YP&%'
+M$MU_A#N"@^K4&2FZ'X28Y^JG5&1;@,?$.36 
+4TZ>M1WRG%+#&=\Z]!FH.@(6 >BG4 N5I.X3HX KT//D%09TH.%#
+M^O!27^I@)WZ;N'Q%&^8U?S%O*EYCO
+'D DEV4=TA##?^^504
+M.S=0(UW+
+U;P[&G"KXD[TZY9+#N^";^XS-M)*$]
+M]2H_:V(@K0A&?!X/DMY1"M5T:1L1W#M)(;]^!_WSH''8H7@A1 M>(3K[%?/S
+M_O7";M3=XD:][YEK-'6ZN:!2"ZV32HZFP&:]OC-A"\OL@\:
+TBEM)P>W++B)G0Q
+$[7AJ1:CUB]
+M4: JV;FH'C>:7_Y\L_&&/E]4:S7]66WH#N[G4:M=J[?I:P45?_,.B."L>M&I
+M[^L_EJKKB;3 94(/U1\U/=V'/U0M4?-#MM:E)K0_TG5)U=>?MOZPBY$F,ZVD
+M(&ENH
+>>3"J[H4Z-'M_KWJE"[/$C?Q*_3BR##YZB=J
+ML["$WS;HGZ5.^/OHO?@B@Q!8_>FZ^(?K^Z8JZXJ0=C^,->&BW)]:P4N!OHM^
+MS?U9@DP2G?X7!K]?@.3J(BNM@/8,(C!PU/#.9V>Z?O&JBQ,OJ!'Z)##-VHFD
+MG&C!K)Z8676O@Q%LQS]P.UXBJTK#_U)@G\^HTNPIKQ0V"^"/K\ DVLL%:B]4
+MR=8-X=S.+GGYKZ)VU5U0KFNI'UD= Q:X7![6R:0=VKIL1:M;%[7+.L
+M__JME+5IUMMT>AV1/4+@(&=JP&H+XU.5PV-(+6KS
+((GYHT
+8^3Q\)>=NF"5FO .#/
+'#C>;=0PON=G0T?E19=%C>E[/6$8B"G?KQ91OQWSFMGIV)H[HX:YPW
+M
+@I:.("FVM$=("=:!&"KQW"8:]7F,57V.U4["4>P
+M
+;W:;#2_:*Z7OR:F24+]7&92U5RSVJ8S4]6[5BYU-2(2T,ZKWXA28&
+4=$:,.1&^_CRO--%RNK *)WC=N,H09U!^*(0C8>]M',-0*L-9\HM
+MK/UX
+=Q@5,M[XO=C_M?-K\*(Z/]^8Y3>XNFQTV.HWF/EPM/!',L_.
+MUM)?-HVR'/NPMM'LALXQE>YNWM-6NO-QA;;2AV@!=]^>34"D -3B+EO_U-V1
+M[$?M\;HNAH6@4[L-VJX/5/3;I[T/GSZK]_[U0)V?,KK([_^\!T Y[9L>_
+FR:E2>U-3M=+BR"V:Y!*&XD"'Z
+MWO-JP?-
+A6"3I_L!8-%5%;AP&7#H8JZ@[%-2=
+M*ZX&H9T6[T18UD#5]$UBNJ,)10]K.@!I[M
+0B(BF=S@Z*1;*CNQLC@3?.+'
+MKI?9T)?E
+!8EI7"A,(3"G(E;^FHQ?BJJQ
+J.
+//@M;J=&1Z$"C,
+MJOI$Y5)-#IV)AP?98)^1,W1_YK3K ,RC0^1&,;8D6!0D'\I(LHH/6N7OW$C7
+MK\.M4_7L'5]L;F!0#)X@S!+519AREL(9
+4S-2WBE)_1,W.8%'PRHD*)GDW$VO/3^
+V
+KZ^R'L.M].&B?T!'TD1U![QI36"@]AUKU:N.T%IAT6S>8?%HX4;A!
+M_['G
+9>_(4@BW))[4">W?%M1=7DGV]U3NR49(T$W@![8?
+-QR8EI@=_-J;UBK80^G)U6/2,R9K]A;3*U>
+U)5MR =XG-J>K7P2ME&S
+.]_ENZ^(BW(IJ4:,3:[Z,G4! @?M3SRK#U#"5*C6K887
+MCIX3,U1KFZH"/PHX20&:S)%,]:%/+X%.VMJ6&H4X!(>1\4!4DXJCUQ*DA!)[
+M7)%/OG\M02Z@ZF?&:YP*1;%BL5+-N#)0K%$Q+=7O/M4S*TJXA2Y=R ZHW%BK
+MG4]OJ:6I-XF0MUM1+J9DOD*BM1-H0'@K!F[$Y4IF/
+=(P6XV QU; @ 5WW
+M+3"1=[_>N4#
+8PIH3YW)7)K/*ZS2Y$
+M^Z-5E:F$Y=@5G!'P^":PHHVPYM
+02C;!HAHLBT>,DL&;4C^1G%+&I]J962:+]
+M52TR'>8=$NLP+)%*XUJG!Z'CL(Q+GP1
+
+'\ I.EL&5^>8FI8*:U(P6ZFVE>
+MTL,"AP"-O"&+"W"H83 )9PV.,:&9T?EJR$
+%V.2>H#2?2M5I/0LS)()8)DLSV>
+M2D6R_!>6%>5.TD(E29HRV7YI:YYE4,+0_Q^ 1#C@MZXJ[FPD9O2,Y"L+:V28
+MPM*AW%V
+F&[X8+=74"1A67=L!6=EY+S("[':%G._ '2"556".[(W
+M BET8!IYI=Q'"LVX+NK!@7JI'/C*+C
+_@$(!'C B;L*M1I>M/=5HPM5"4"/7W&5)JP.4M6WR6:%+A9))&"
+M$YEP2PV[DC- $!R0,!BK7!_M;1X%@U23';J!R)W-[F;.U;'J]9O.B68(]7BF
+MAV7V[!!AJSU7$BMA.56EP2K8;YU0)0.]-+/,7F&6^?44]RQQ)>TKU=FT7/D9
+M
+OB49GMVBAC
+M@9M8O!-9*/H5R#,0SE@(N;%Z$MCB, ]GGA7T8$5R4 _*&X=O-',%99H?V6PH
+MM>@I08?ZO2A^-49__("OB-RVH9;"3IO][PGJ#I&5N6UH(&080PW9HG1AN_&'
+M]OM.-?BB*?1()@.7$D@G!%^*Q6%?)8J=4=$YB!@52\,A:KIG6*BZJAI.&X)>
+M (J1SKYD)Z7)%=9*,W_MN7)BI;FF$N1]I:N:+9Q&CQMQR),"1H7[K,ZKFRYJ
+MP(47>O]K=1!;T!9F]K4RO;N($N-@HKN)4PZT.8+\>S!?7[+VF-?0+)6[:JG5
+MNLTNLQM5HH
+AJ>>3)'),"Q_
+%);3F?58ON/76%-*=YC!8ZU5$WGJ
+MU6%>NRH=8"\^M8W)#A+3U&O49R"+"0H(M4/M@N&0^T]>VSG2V"Y)28>@A_G4
+M["BW_61"9KI04U*FY(YWDMVB
+0Y,46F8(YI:4R5;HPGE8H^
+$T[>R,C]X,;,P%VYU
+MEY>?B/U3(:NF_H_3BP)OHBZ^B6\T4L>KF!)E6>5-&T/U3K!OV8Z(T/!:)P!X
+M$Y5>X&A>]G?Y1BGK!]1DJUP"!1(Q=%L11@6243]T>ZN+*
+N;*1E)([2@*'EJFL/393!=WNF]8JD'TY!ZIF9*)CC+%5I)$0B"B
+MFH:2B1RHBJ;P)E$MEWOM?"B3XDJ
+/;4.
+M%UV4&/P.2XR&3I]J3V2,U9K+9_ 7.F&ZS  !83&HA,7@"AR@G]"7M],9$,9*
+M;BX4D ?&Q'J2$CX8*Y%_@Q*'+9
+
+M2*,+!OU]"^//#5U>A8"@$0@.[MCC67_?I >4Q26*2);B-JV/
+
+MF2.(*/(DBCFD)!)*4BD[+@E$\.(,HJI06)*Z\J?N:
+M*:+5/?R0FD^%#:;
+M!Y!6@-)^X(T!E(KU$8S634*^5H^4M#KCZ@E"JYB5;O:I>?7(N35%MVS)SZ&
+M=-/ZF,\;.L+9ENC\)#&(U++$/PXG1L%I689!FO&5G$V'$SG(JJ2("YU+@9*G
+M"JM/\I&,O6'>S5U)RVRV]J(O8KS*X^Q-KFZ,I.4T8 T3".C;!>7H,F7F.$@R
+MN/&3.S);?VO*DI$,!L2BZDOR=>ESA3S67W/7Y=MDQ8M+&HYJ2S/P+*4YJTL.
+M=6>XXE
+Q2LF/"[$L']C'5
+M*'9[8]=X!Y#L%2GQA:'/(@$P-
+T5
+MS:B*9E1%,ZJB&571C*IH1E4THRJ:466:4;&\8#6CNKO L,2QR&E&5=M933.J
+MVL['HAG5"VE&1>6]@$H6I^ _2#.HNS>"HA)USZD+U!+GHNCZ])_3]6FOZ/ID
+MLC^"H5:/%W1]^J6&0'!2[]@1Z&69AXZ*YE)WB;Q]C+9/:1I^[*Y/Y=(S:_LD
+M5M+UJ5QZ=FV?$I3BFX_5]0D6_NS:/HD5='U2F>7/INV36%77)V!2SZ?MDUAI
+MUR>*7WV$MD^/;VF_9]
+G^\J71=>GHNM3
+MT2GBY76**+H^%8T8BJY/_P%=GXZ*KD\/'*M8='TJ[O)G=9
+-5"QNO
+MM>O34='UZ2'B88JN3T77IZ+K4]'UZ85V?=JN?-C=P(3:HNO3Z^SZM%MT?2JZ
+M/CW#KD^[1=>GV5V?=I]]UZ?[LY6BZU/1]:GH^E1T?2JZ/A5=GQ*9X.4%H11=
+MGXJN3T77IZ+KTSU75W1]BHNN3T77IZ+K4]'UZ2[45'1]*KH^%5V?BJY/1=>G
+MHNM3T?5IZNS\IW5].BJZ/MTE][SH^E1T?2JZ/A5=GXJN3T77IZ+K4]'UR2X
+M8$YBT?6IZ/I4='TJNCX579^*KD]%UZ>BZ]/#V6R*KD]%UZ>BZU/1]:GH^E1T
+M?2JZ/CW;:WI!UZ>#]T>MVC?X\K1[?G;X_U!+ P04    " #,@,%0/R29,1P4
+M  #PJ@  $0   &0X,CDQ-C1D97@Y.3$N:'1M[5U9
+_!W3,O4F[>WG2/=T@W=.3G\\^;X1\.((..OM[1]]'O,\C@N,AG:W]
+MO
+L%"F-"V?BJ>21"?_\/LRV*VV+%*M5"NXE(_J+V+?HQ+W75C?=OWC??N_
+M/#K\>GYV:)'?J1R5R3]^LAOV+@&J%!5(B/K?+(W)8WAS.J
+W78
+M_7>;?+TZ[GV"5]53F_!&?7LW?1A_[NSB;3W>2+C0I7DX61R71".V9(',ND2"
+M;/)/FK)TS3;Q%=W9A1 >L
+2A9QA2\07$?SA,NF$O ]=
+(WWFB1NRZ0C/8T[$KYDWL
+A)P?6C01T,H9UMPB5A :!
+MQQTDWU*/;/([)ZF:G21\"08IA@R>"LD-CT9JR-GIS$["4=*JNB.S,ST0
+&CUJNYW?A(5BY7
+6JUA80>WLVF;I
+MQ3L/6_ R>1FYT267; B3:=CR*J(10W((_#@6X9ATCL_/>J!O$@4SXA$KR8 Z
+MK.V+FY &&WM7I7IG"Q_;(YO''-9?OW/+&V>BK*>\5JN5JK7M5K7QR4K:P'D
+M$EQ 57]"NOBGHBA]R
+D4+Q^&F6^+A,RC"C'P%K[$I8PI"";$2+)V
+M&A,CZ+_/0+ ,8"ANL9 N[Q5SXI!'""Q
+U\^
+M;]B5RL?4O#@X.NL=7;Z4V?,(%NK-R3V.+_,!K@Q..AT.80%AKDD0
+ ^\CW.)&?VHC)&2&860V4@7/KN;"
+GIU
+Y9_XX3+JO-3Z"5;?5.YS>^
+8$EI+'M2/O8F75OW]K(W!?R[UA
++*?IB7
+MED .+'/#ZCV468F'DIF\^0&F3/1R4ZIG\?YS\0 OK
+:8#1=,W""-P8KZ1,L3;PT\;>
+MIOVILP6O[-UON&]H0J8NIJ+H2!L\F0? ]-%(>,#0E:"=F@?3(.!/T!)X$!OK
+M$+]JH3)"E\P*1+)4[)I+:&ZK&40W(&M%EY*+]Y#/]?+.K'->K=1KZQ&#>XU6
+MO67O=/]374/;X-.9,%NE4=%_J3&MH2O[&=K
+36*6J=Z+%JLWYMFLL58VVS_=?HML5GMA#-O6MFT#BFNOF=&>0.2/
+MKK_JY>H"8VVOE;$.NI6WR%CU%\=LW6Y8M>W*ZV:L1Q/Y_G18HUR=-Q5KK?6:
+MBH=OTE1LO#2*6X#C1N-5,]IC2?SQ]5=CP?^JK)>I_O4
+]/=]7*VPMFXIJCB+_NO$4V>PZG\4$Q!% *K9U7K;L>3>*/
+MKKN6,=6:@QJ'SV%;O3A3/8
+)A;8U=:5KVV_9K9*B'RB4&-]Z&_ZF5[P?=:
+M;YAC_[]OTO=JO3B*&\V65:W67S.K-79J5N.IC/9CLM5B2&/-&NR7YT#HB[.5
+M_1PQSX=NV%;M5[VG_!A>@H>W5,II%O8>]UEIQ+#5]DZY
+[_H<>:N9--CY=-GY=-IL^FPB3E2V-_E,5@F45%B8E^L?-V;D
+M1K(8.J=;I1)-5R-[[VG2YCY)>K.D]&Y-\);S>=8J-WI$KYD^89!D
+PQFO0\5@]>2 ]+I-G?W >*QOJ)(!37W!S*T(>Y$CJ'3!\Q2!.A](F"*2,D
+M;%#,SQB\EC,&U2>?,:@^\HQ!]>\[8] F\QF_[^E 03,_4/#$QM9L(2>DO
+8/=J"@
+MN5VSJLU7O2GX:!)__)!J93ZDNF[V.EI?0DOSQSE0@ E83
+7U]2RQI9[>4/%=AVTZI67_FA@D
+KPWY=
+MWVF=-3+6RQ\J:+9JULYV\S4S5K75L.JMQVJP?(
+FY"
+IPQY;Z$4=$1(G8
+MP);D=,?31=BD=,QU8$H+SA6_G$T/F-L]->D!+[7J^]GMX13SQ
+G^X9D&3#@*AM DFPD&8HXN&(;%NJ
+MN"SY,).H>X?XP0*^2]/"R>;-B(-.XT ADPJ=,\MXKUP#; RE^9C[?!R/"6!'
+MP-^:F4+V5PS\CS._:@4_)25S
+:G:#K
+M#P-ET"!B)8!'OW-0) Q&5MLNVZV/V$/FV950*!:6S(@:3W\UP*I/!%@VMV,E
+MOJH)ONZ)K%I:N9A\R!C+RU8!1-H
+QF6X1)4XH(>G,H*
+M5T![^*86&IF4%.I/9N;83O3V;4Q\RR0;L5W)R[
+
+M[A C'YI6M=ZR6BUU+$/9XK-YN[H$])W-U*QM'1]53).VTLRVDBTC+1
++
+M "]4PP;6D#BX6"ISP9T:2G9KT2"X2)].4P55D>2I2KTZ.@#=6"PL-+-8@3FM
+M>WRK0;'SI-R,;E_$V42Q.W(TFL^'JFF?FV=4NO0O,X582M_4//_G.'GF$V$^
+M+A8L A_R".562'TY]4(29X.%5.7(H>L&X@PX!?'J>")V$SQE;S!W",+I!*";
+M%*CF(&]@_MDX$&!C$I CX80$H"W1U4$G1UT0X9#Z_'^F4K_FC\"C/C/R;,3A
+M.>48K''MCD5X0T.W="K$-X1-6J]:ON R9CI5\ADL&I_=2 0S _N4T##AC8$A
+MUS/DRO1-L]RIUVU,>"-6J'8$U.I)&8\#XQB@08^MR[C_IU$D(9??U)/% GY3
+M(8PH+#9'!NH"3P)J0B9C#TAU1.RY@"65GXF*+^04_;
+GAN= >W= 
+'!]EWYL0Z,H>63P)1D%Q*.N;PRN&5P$N"'\$'8 :#KN7^-9-1
+MJLC!['5C-.D11"G,4G&&_EMBY6@M#6@,612'N0#+$39%&'7^BKG4H5R+_"E
+M
+QY\.M
+M/O?T]Z>40-,^9^((A STJU*:RA6PB+'U&-IL$J-4( U5 Q,P^2@?PQ5 ,0!R
+MK(+^* !#%L21B4&$,Z9>(+3070777#*^.[2Z7(+K($'S*JR.N32!#AW
+H48"Z8=F$ *6# 43@9$1H
+MSV73260DS%XU0FRY&S((Q9@@-OL3(O!+A[D)F -PZG/TC6!# "G/(>+*ML/M
+M3^%PD'2!1R.$W(RK 8)M4:E"4R%A_A#F&HW*7-#E.,L*.A?WF460^!LZ-RYB
+M(6X$J=_H,V2C
+P
+4A)UNLCHL4>;J4^:*(5*IJ_?C\(&L]X*R&/P?-H2&4O,3W9]B
+M82J=X1X^EWLX.2P-+-EW, XE @AP"7,$'K-R:
+
+M)YA:EWR YNJ 
+QB&Q)PIS!D-3"4$62R \1I2&85@IH)OE
+SWBE>L]!\NY 
+9)(D ,8_.)-,I;%HN8C5X>*(
+MY9#*(95":B@ +;X*W.$F[9"F*7,A&\8>!84X(: 7^36:9=G4_&S69QA[V7P5
+MCX\Y2#QQ@R:
+JHQ1W"5#PVWHB3ZT/0U:Y$9;CKW4
+M
+BHS-GT0"O\+UU!;:TG0!%'T
+OJ4@%X)HQ^3R4H7VWNY2!Y
+M=R#14F,Q
+E;'G"/+'8H
+=:9N
+MTTI5FF,IQU(:V 4?4D:A"$: (SP)@3HMU!0.F0@$6O(.-:5
+I4JERJ*.DILU"P9RI
+MR1KH"B APR(;)I)D:KQ0WR14)V\=
+JKK,*#
+M1  HPBY-,0]XY#R-;9I:(GA?]W4) R''>H?;W)0ZF*K>7* ?"_0,.$:[LE:W
+M!>.*U/D%%>/'G4QAJ1I
+
+MQ#0E']36OY.VTK(H0+H( RP!INMZJF5(TC%5':UI92-
++V*'T[ ,[]!$DNC.0U!%NGD";"Q-\HDZ:8S+G)4L"
+MCL!5T+&R.8'\S9U*Y=/=PZ[N-$K;V]O59.AXR#-:W1^9=G?#^A+:N[L+:KXP
+M,XJBH+VU=7-S4TYK$I4=,=YB?BF66]QT44Y(65UPK+.U?W[X!US\TOMZNO=_
+M4$L#!!0    ( ,R P5  ^:?]
+4@D\K[C=]\=CU1./S]E@CR"-ES)?A!UN@$!F:B4RTD_
+M*$S(3,)Y\/GL_;O3G\*0#"XN;TA(IM;F)J9T-IMUTC&71HG"H@?3251&21C6
+M]K\/OY,_2N\QN0,!S  YZAYUPX_DMX*+-'8OW>/N<>>H"=/ G#^2,@LQ.:$1
+M=78DBN*/)_%QC]Q>DW-F+&A)ACR#)E3E
+@U$"GP!\,P,))V)>J0XL7T-9\6W
+M1X3>/U"L#HNB0P,BN/RK!>&F1U@HS44V(+,/'A#U>CWJ9]
+)B#:1?3/ZZM[7^'!F0,0XHN>
+M9[G2EI2U?Z42OR5;\N;>PCK=H1L*HR/4H(/. B*WTGZF5@A],9&ZB@XBLBC!
+MG8F8YS:,>PB7!?$
+@8F2-R\ET^BK^Q#:
+MNKG=0[C
+5&?DC=D]*&\=RQ
+;(\YW*LJB$
+E@ZF&
+!!MU\*2H
+M33866&V0;IHB!,35DEZ-M=PZ\)6;)FX>;UE,+%P[9?J!P:R(1H/]C\/-->P;
+M+D(,'M ^;
+JO!IS#>-WB$
+JFZ[/A2O,A[8
+I4I=^37POLFF$HJHIIRK7[C4*T
+M%-$!7OY/9
+&ULW5M;
+6='S.^.S3
+M/*+H$80DG+4K]6JM@H %/"1LW*[$TL,R(*3RZ?
+KUU_+%5.T&]&W2)I0+!T(!$L*K*
+MIPM!QA.%?@Y^25RA"\X84 H+=$489@'!%/4MXE]1EP55U*$4W1LUJ6%*$(\0
+M5E.KE+ O0X-;AXK)=L603[G/AX)6N1AK=+4CWPI6EI(M
+%9:\M+JE
+&?+J#>^H7IW+L**CB] 9%H'@%.YAA!*X+;680KLB
+M232EAF8R-A$PV@G$HC?VF\;R!TQI!:6&/]]WMSD3IOR01'XJXR
+ $D(6\:=%@BX@V(OE()9NSO]QP&Z>^PG/.>+3P$Q
+-N(B2G6"=?B1'AN/26L+S7AMZ*&)H/;:KA/1M3A@QLM?Z
+P?JI#U1).^*9$:]63P^2
+M#^GP0U_I?,%@.:=8RKM17_'@2V=.
+1K
+I%NH/G!9VF_1]0/C:^$
+MFT
+XWOCO&.B?5^01>GK/-QM4#!
+P5"+0%'/ER8I/XCEJ[V]?BX3ZQN>;[#VQ5.G$R+,
+MIT;ZFHD\P,W+:TO:Q24AJ([YHQ\"6:XK_6-S.>FAA^7F?P]C(I7 3-WB*-=1
+MMUO7 
+NXQ"4OO
+*'/[Z+H-I2=37&7!5Q,N4BRHR33..>QGKC%.0\+KI87
+M3#FC
+#?5\DA%95B\.0;K3B#/8G3 4(&7Z9;+F>C'(
+MF09
+@)_DB6U;/B>+=LN ;=XU)A^A^9%M\
+ W#_"*(4,//P$+-T@\GU@+I'
+MV0',/J
+#WL##LN;@
+J-X8"H?$6L;#T'X 8"FXY5?Q$->>[;=$/)8
+2+*UG5VXEQ&(,8Z&G\*/E,3?7M-,2OX ++#Q!/DYY)N1P1KEK$(
+MK-6TXIVS8;/4&0D>%:M%ILYY_CHK%WIUM2LZJ9KJ!P4S,>U*HX)BJ:'RJ1%,
+M]L>D\-\*.%,P5Y
+>5OGF+Q+S_?74E&/CZ%N3M*U !RQ-_?6)9[56JWVC&5WOT641W5-Y
+MYGM+M9;>\?MD]E;U7!N&YKL/PZL+OC84)^\^%(
+9V.-F-6G7*\JA6+I8[2MZ6;;U
+=.H
+&ULS5Q=;^,V%GTOT/]PU_NR"U1VG.D4B#&9
+M(IN/(MAD$DS
+H1 :DG-C_?DE*2F2;DBGS*O)#$D6Z/.=
+002@C2GL@TY!-PY@S
+'EYZ4]GE$D>+U(%*?L13P80!$7\^?AW
+M^".C&\%7$I-0$C@^.CX*?H9_+6@\'>E?CCX>?>P?EX
+,Q#%9P15E
+M(8MH&,-#H?@GN&91'\[B&+[J85+)E$0\DVD_1XTI^VNDOTVT>/CQ!P UBTR:
+M?:
+!4!FA?PN*L$#O"H;'P8=A?RFG
+MO
+1X#&I(=:'#7LOCT]73RJ>+%/"IB1'?L7F41[U*,@L
+M0]7>,Y"21/TY?QY,"570PQ.]$>B-X&B8Z_R[VO7]G"O3GTUD*L(H76>-]41Q
+M4>PTJ9SV+(,&Z[)TW)F(UK!"$14X:G/'+.01@XBKO]Y3&AC$8OA,\,2J(J?C
+MEH/?XTELE:G]I+9TC1,6_/ZP*]
+>S089O!?;_/@W>
+MN ]%JEI()+EIJA?#F)
+GJ*YE33
+P\UFB5G#UE5[%X=S5QQN#.C*P73JW'/2QK 4(
+MR:NOR*"AO3W:@M"R.5W5XJVQYXI,A/&UZC"6_R:K9HOLUN!.5]FJ5'A-D/\Z
+M:P7$76AS"C 
+MF&:\)X+RZ26;7JAS]Z:NW!C
+VE_W+PP_!_)9T;-9_"T,S_B9D2[;7-, %:")
+[$O>#/E$4-SWRK, [!]E6)V;R_$8M6 %;
+Y]CB5
+MHU@,.^IG'N/[1\X:7E[
+1+2L3X/;C/O:T8R%9U("#0<>ZP-*.WK)5FXC&
+ML.N?@J8I8>
+%FY+
+M
+$%TK1)G#/).C7T
+RM1A]"1F1V2XKLB?
+UU6S4Y4 MQ_W:G2L6%AM
+M3@X."AT,O'^7TXK>M1ZG@6@,NXY%J-_V?5@E$^[
+WNS!:%E8[JJQ5Q#+Y?1H\J9-'D+TCZVX[74F@BOCL%84[?QL-?5
+M@@'G+
+/
+G=P?JT^,Y0
+M__N#-;!(CL]OJA5$D#%!3H5T?[#%-"PW"!OGLE$(B9RE0?9A'
+K ]PV3Y*XC]JV")NA(Q?#ZUHVB@]?7"%X)
+MX9NA]/M
+AE'>SAY1'?YTMJ5.I.8!T4&'NJ7&'X'WKR1$8J8P,./ 9&'CXI@G\
+MZN6=]*\]!],LB5;JH9SE!4]"ZO3 >MWH#BN@)AE>%^7K^2K$ELR>4>#8O2WI
+M=3[?J;\=I_,DT6_5*@FWQ/51L)K!7?J\,A5>$^3M
+F&1C #)XNWH
+M7O^ N$;BW
+4I7>,J,TK^DSNB1+*THL%N2"187J@R_&+VK7*
+MOJM0=X-C,75U9H$W21P+T>N,!(D=J2B-&E :P.C1+]&9W[0DR#6!$@6%*E"R
+M(%-4_-!C4.KYD.:G7/SO-TE-U@T50II.TJ7^M-N]U@YOMF[7#ZS)XIBH".L(
+MB@+
+;*L*>\T67OT(V8R-B;J-E13P_,Y>J1"?U
+] 
+R__18VY#&
+0&UU'UT-#-UK0?N
+M])1WW*@M_
+&ULU9M=
+$S;M> OI8QD1XB&I,(LQY0PZWAJD]_G3
+MVS
+C>F$D=I@3Q"'$C]TH)^]8VA[$)'KU]@_2?[D
+ILUJQVAYDIJ$Y^?G0?IKL;XD9;5U V'P]\WU,)I!@GW-
+M0#.+MIK2T
+"+$]:YX'"*\YXL@Z,47#!
+MHT4"3-G/+HLOF2)JW6
+3$#O[K6CASJ.U'JN
+M+PQ)DCD%#P4;@N9")P]3:>UK75 P@)4"%D-LW1@!/TKRIXQKGKP\*G2!O7Q3
+M:!*BQI0_!C$0W6)X;DY\
+H"9GN+"%%(^!
+M=KP2H^!@6+MD3,G#(9TC/#8(OA],54_%"#=Q=D54: >+R+:A3W=8%B^(O$8P
+MQT+[\Z.9'OJL]43PI+2W\M9X]>BYB$%TO%;HH;D@7.A*^IN'%E('Q^>F)J;F
+M-YB $!!?9YVS-^PT9CW*2DAK_@" ^B*!OH)$O@C$#6]' UDS9ZO0W9!E";>.
+M0WCS3C+!
+8L#JHRZR/QKAZ$O/#"NRE?.(T6)XDG*6Z
+M;B 9@ZC%==?XZ%@/9"H_&+G%>?JJ[KVW7($
+?WV[[>N?_N4I
+:S2/._6LC[6K]
+ML>F#*XJG55EN&3D(
+^*W#%VD.8>)99J
+MZ!A5VP
+I]'0_J
+LA9]WA
+B=&?%GI?U4'S5VGNZG%LG5M#500E,XD[L1
+M\$=BGIIZ"N ='ZY3WA%D4;=
+W =\Y8
+A5BP
+M?(Y?Z1&N \8. MVCQ%)U;6MJR"F)B")L>J.G X*8 *LA+;-TD&>9# O3M7VF
+M@0"3EZ"G
+'(1[2(Z%[-HNU):FOI0+$,]'7>+'?> E
+MHBQVU[:CAA M3*!A:SPBJMIK$.5V#F+=%9%C/'-MSVDDL'G];KA.QKSRK7;+
+MR$& 6PHL/==VE6P>7JZB&693J/, 4[FM@RS+A5BD;NX>728@ICI!OPB^5#-]
+M"YEC5O-!F#TN' 1\4(_E_#]L('T,=OI,Q_S-O*6;_6(.YIU37?(O4$L! A0#
+M%     @ S(#!4-#[E]+2$P  5)L   X              ( !     &0X,CDQ
+M-C1D.&LN:'1M4$L! A0#%     @ S(#!4'
+#DY,2YH=&U0
+M2P$"% ,4    " #,@,%0 /FG_7($  "P$P  $0              @ %@5
+M;7-F="TR,#(P,#4R.2YX
+&UL4$L! A0#
+M%     @ S(#!4'%8,'AM"   0&   !4              ( !55\  &US9G0M
+M,C R,# U,CE?;&%B+GAM;%!+ 0(4 Q0    ( ,R P5 7:;W"W 4  .P\   5
+M              "  ?5G  !M
+
+JSON
+
+13
+
+MetaLinks.json
+
+IDEA: XBRL DOCUMENT
+
+{
+ "instance": {
+  "d829164d8k.htm": {
+   "axisCustom": 0,
+   "axisStandard": 1,
+   "contextCount": 5,
+   "dts": {
+    "definitionLink": {
+     "local": [
+      "msft-20200529_def.xml"
+     ],
+     "remote": [
+      "http://xbrl.fasb.org/us-gaap/2019/elts/us-gaap-eedm-def-2019-01-31.xml",
+      "http://xbrl.fasb.org/srt/2019/elts/srt-eedm1-def-2019-01-31.xml"
+     ]
+    },
+    "inline": {
+     "local": [
+      "d829164d8k.htm"
+     ]
+    },
+    "labelLink": {
+     "local": [
+      "msft-20200529_lab.xml"
+     ],
+     "remote": [
+      "https://xbrl.sec.gov/dei/2019/dei-doc-2019-01-31.xml"
+     ]
+    },
+    "presentationLink": {
+     "local": [
+      "msft-20200529_pre.xml"
+     ]
+    },
+    "referenceLink": {
+     "remote": [
+      "https://xbrl.sec.gov/dei/2019/dei-ref-2019-01-31.xml"
+     ]
+    },
+    "schema": {
+     "local": [
+      "msft-20200529.xsd"
+     ],
+     "remote": [
+      "http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xl-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xlink-2003-12-31.xsd",
+      "https://xbrl.sec.gov/dei/2019/dei-2019-01-31.xsd",
+      "http://www.xbrl.org/2005/xbrldt-2005.xsd",
+      "http://www.xbrl.org/dtr/type/nonNumeric-2009-12-16.xsd",
+      "http://www.xbrl.org/dtr/type/numeric-2009-12-16.xsd",
+      "http://xbrl.sec.gov/sic/2011/sic-2011-01-31.xsd",
+      "https://xbrl.sec.gov/naics/2017/naics-2017-01-31.xsd",
+      "http://xbrl.fasb.org/us-gaap/2019/elts/us-gaap-2019-01-31.xsd",
+      "http://xbrl.fasb.org/us-gaap/2019/elts/us-roles-2019-01-31.xsd",
+      "http://xbrl.fasb.org/srt/2019/elts/srt-2019-01-31.xsd",
+      "http://www.xbrl.org/2006/ref-2006-02-27.xsd",
+      "http://xbrl.fasb.org/srt/2019/elts/srt-types-2019-01-31.xsd",
+      "http://xbrl.fasb.org/srt/2019/elts/srt-roles-2019-01-31.xsd",
+      "https://xbrl.sec.gov/country/2017/country-2017-01-31.xsd",
+      "http://xbrl.fasb.org/us-gaap/2019/elts/us-types-2019-01-31.xsd",
+      "http://www.xbrl.org/lrr/role/deprecated-2009-12-16.xsd"
+     ]
+    }
+   },
+   "elementCount": 31,
+   "entityCount": 1,
+   "hidden": {
+    "http://xbrl.sec.gov/dei/2019-01-31": 3,
+    "total": 3
+   },
+   "keyCustom": 0,
+   "keyStandard": 95,
+   "memberCustom": 3,
+   "memberStandard": 1,
+   "nsprefix": "msft",
+   "nsuri": "http://www.microsoft.com/20200529",
+   "report": {
+    "R1": {
+     "firstAnchor": {
+      "ancestors": [
+       "p",
+       "div",
+       "body",
+       "html"
+      ],
+      "baseRef": "d829164d8k.htm",
+      "contextRef": "duration_2020-05-29_to_2020-05-29",
+      "decimals": null,
+      "first": true,
+      "lang": "en-US",
+      "name": "dei:DocumentType",
+      "reportCount": 1,
+      "unique": true,
+      "unitRef": null,
+      "xsiNil": "false"
+     },
+     "groupType": "document",
+     "isDefault": "true",
+     "longName": "100000 - Document - Document and Entity Information",
+     "role": "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation",
+     "shortName": "Document and Entity Information",
+     "subGroupType": "",
+     "uniqueAnchor": {
+      "ancestors": [
+       "p",
+       "div",
+       "body",
+       "html"
+      ],
+      "baseRef": "d829164d8k.htm",
+      "contextRef": "duration_2020-05-29_to_2020-05-29",
+      "decimals": null,
+      "first": true,
+      "lang": "en-US",
+      "name": "dei:DocumentType",
+      "reportCount": 1,
+      "unique": true,
+      "unitRef": null,
+      "xsiNil": "false"
+     }
+    }
+   },
+   "segmentCount": 4,
+   "tag": {
+    "dei_AmendmentFlag": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.",
+        "label": "Amendment Flag",
+        "terseLabel": "Amendment Flag"
+       }
+      }
+     },
+     "localname": "AmendmentFlag",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_CityAreaCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Area code of city",
+        "label": "City Area Code",
+        "terseLabel": "City Area Code"
+       }
+      }
+     },
+     "localname": "CityAreaCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_CoverAbstract": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Cover page.",
+        "label": "Cover [Abstract]",
+        "terseLabel": "Cover [Abstract]"
+       }
+      }
+     },
+     "localname": "CoverAbstract",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "xbrltype": "stringItemType"
+    },
+    "dei_DocumentPeriodEndDate": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "The end date of the period reflected on the cover page if a periodic report. For all other reports and registration statements containing historical data, it is the date up through which that historical data is presented.  If there is no historical data in the report, use the filing date. The format of the date is CCYY-MM-DD.",
+        "label": "Document Period End Date",
+        "terseLabel": "Document Period End Date"
+       }
+      }
+     },
+     "localname": "DocumentPeriodEndDate",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "dateItemType"
+    },
+    "dei_DocumentType": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.",
+        "label": "Document Type",
+        "terseLabel": "Document Type"
+       }
+      }
+     },
+     "localname": "DocumentType",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "submissionTypeItemType"
+    },
+    "dei_EntityAddressAddressLine1": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Address Line 1 such as Attn, Building Name, Street Name",
+        "label": "Entity Address, Address Line One",
+        "terseLabel": "Entity Address, Address Line One"
+       }
+      }
+     },
+     "localname": "EntityAddressAddressLine1",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressCityOrTown": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Name of the City or Town",
+        "label": "Entity Address, City or Town",
+        "terseLabel": "Entity Address, City or Town"
+       }
+      }
+     },
+     "localname": "EntityAddressCityOrTown",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressPostalZipCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Code for the postal or zip code",
+        "label": "Entity Address, Postal Zip Code",
+        "terseLabel": "Entity Address, Postal Zip Code"
+       }
+      }
+     },
+     "localname": "EntityAddressPostalZipCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressStateOrProvince": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Name of the state or province.",
+        "label": "Entity Address, State or Province",
+        "terseLabel": "Entity Address, State or Province"
+       }
+      }
+     },
+     "localname": "EntityAddressStateOrProvince",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stateOrProvinceItemType"
+    },
+    "dei_EntityCentralIndexKey": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.",
+        "label": "Entity Central Index Key",
+        "terseLabel": "Entity Central Index Key"
+       }
+      }
+     },
+     "localname": "EntityCentralIndexKey",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "centralIndexKeyItemType"
+    },
+    "dei_EntityEmergingGrowthCompany": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Indicate if registrant meets the emerging growth company criteria.",
+        "label": "Entity Emerging Growth Company",
+        "terseLabel": "Entity Emerging Growth Company"
+       }
+      }
+     },
+     "localname": "EntityEmergingGrowthCompany",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_EntityFileNumber": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.",
+        "label": "Entity File Number",
+        "terseLabel": "Entity File Number"
+       }
+      }
+     },
+     "localname": "EntityFileNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "fileNumberItemType"
+    },
+    "dei_EntityIncorporationStateCountryCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Two-character EDGAR code representing the state or country of incorporation.",
+        "label": "Entity Incorporation State Country Code",
+        "terseLabel": "Entity Incorporation State Country Code"
+       }
+      }
+     },
+     "localname": "EntityIncorporationStateCountryCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "edgarStateCountryItemType"
+    },
+    "dei_EntityRegistrantName": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.",
+        "label": "Entity Registrant Name",
+        "terseLabel": "Entity Registrant Name"
+       }
+      }
+     },
+     "localname": "EntityRegistrantName",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityTaxIdentificationNumber": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.",
+        "label": "Entity Tax Identification Number",
+        "terseLabel": "Entity Tax Identification Number"
+       }
+      }
+     },
+     "localname": "EntityTaxIdentificationNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "employerIdItemType"
+    },
+    "dei_LocalPhoneNumber": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Local phone number for entity.",
+        "label": "Local Phone Number",
+        "terseLabel": "Local Phone Number"
+       }
+      }
+     },
+     "localname": "LocalPhoneNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_PreCommencementIssuerTenderOffer": {
+     "auth_ref": [
+      "r2"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.",
+        "label": "Pre Commencement Issuer Tender Offer",
+        "terseLabel": "Pre Commencement Issuer Tender Offer"
+       }
+      }
+     },
+     "localname": "PreCommencementIssuerTenderOffer",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_PreCommencementTenderOffer": {
+     "auth_ref": [
+      "r3"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.",
+        "label": "Pre Commencement Tender Offer",
+        "terseLabel": "Pre Commencement Tender Offer"
+       }
+      }
+     },
+     "localname": "PreCommencementTenderOffer",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_Security12bTitle": {
+     "auth_ref": [
+      "r0"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Title of a 12(b) registered security.",
+        "label": "Security 12b Title",
+        "terseLabel": "Security 12b Title"
+       }
+      }
+     },
+     "localname": "Security12bTitle",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "securityTitleItemType"
+    },
+    "dei_SecurityExchangeName": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Name of the Exchange on which a security is registered.",
+        "label": "Security Exchange Name",
+        "terseLabel": "Security Exchange Name"
+       }
+      }
+     },
+     "localname": "SecurityExchangeName",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "edgarExchangeCodeItemType"
+    },
+    "dei_SolicitingMaterial": {
+     "auth_ref": [
+      "r4"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.",
+        "label": "Soliciting Material",
+        "terseLabel": "Soliciting Material"
+       }
+      }
+     },
+     "localname": "SolicitingMaterial",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_TradingSymbol": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Trading symbol of an instrument as listed on an exchange.",
+        "label": "Trading Symbol",
+        "terseLabel": "Trading Symbol"
+       }
+      }
+     },
+     "localname": "TradingSymbol",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "tradingSymbolItemType"
+    },
+    "dei_WrittenCommunications": {
+     "auth_ref": [
+      "r6"
+     ],
+     "lang": {
+      "en-US": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.",
+        "label": "Written Communications",
+        "terseLabel": "Written Communications"
+       }
+      }
+     },
+     "localname": "WrittenCommunications",
+     "nsuri": "http://xbrl.sec.gov/dei/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "msft_DocumentAndEntityInformationLineItems": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Document And Entity Information [Line Items]",
+        "terseLabel": "Document And Entity Information [Line Items]"
+       }
+      }
+     },
+     "localname": "DocumentAndEntityInformationLineItems",
+     "nsuri": "http://www.microsoft.com/20200529",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    },
+    "msft_DocumentAndEntityInformationTable": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Document And Entity Information [Table]",
+        "terseLabel": "Document And Entity Information [Table]"
+       }
+      }
+     },
+     "localname": "DocumentAndEntityInformationTable",
+     "nsuri": "http://www.microsoft.com/20200529",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    },
+    "msft_NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Notes Three Point One Two Five Percent Due December Six Twenty Twenty Eight [Member]",
+        "terseLabel": "Notes Three Point One Two Five Percent Due December Six Twenty Twenty Eight [Member]"
+       }
+      }
+     },
+     "localname": "NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember",
+     "nsuri": "http://www.microsoft.com/20200529",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "msft_NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Notes Two Point One Two Five Percent Due December Six Twenty Twenty One [Member]",
+        "terseLabel": "Notes Two Point One Two Five Percent Due December Six Twenty Twenty One [Member]"
+       }
+      }
+     },
+     "localname": "NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember",
+     "nsuri": "http://www.microsoft.com/20200529",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "msft_NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Notes Two Point Six Two Five Percent Due May Two Twenty Thirty Three [Member]",
+        "terseLabel": "Notes Two Point Six Two Five Percent Due May Two Twenty Thirty Three [Member]"
+       }
+      }
+     },
+     "localname": "NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember",
+     "nsuri": "http://www.microsoft.com/20200529",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "us-gaap_ClassOfStockDomain": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Class of Stock [Domain]",
+        "terseLabel": "Class of Stock [Domain]"
+       }
+      }
+     },
+     "localname": "ClassOfStockDomain",
+     "nsuri": "http://fasb.org/us-gaap/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "us-gaap_CommonStockMember": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Common Stock [Member]",
+        "terseLabel": "Common Stock [Member]"
+       }
+      }
+     },
+     "localname": "CommonStockMember",
+     "nsuri": "http://fasb.org/us-gaap/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "domainItemType"
+    },
+    "us-gaap_StatementClassOfStockAxis": {
+     "auth_ref": [],
+     "lang": {
+      "en-US": {
+       "role": {
+        "label": "Class of Stock [Axis]",
+        "terseLabel": "Class of Stock [Axis]"
+       }
+      }
+     },
+     "localname": "StatementClassOfStockAxis",
+     "nsuri": "http://fasb.org/us-gaap/2019-01-31",
+     "presentation": [
+      "http://www.microsoft.com//20200529/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "xbrltype": "stringItemType"
+    }
+   },
+   "unitCount": 0
+  }
+ },
+ "std_ref": {
+  "r0": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "b"
+  },
+  "r1": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "d1-1"
+  },
+  "r2": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "13e",
+   "Subsection": "4c"
+  },
+  "r3": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "14d",
+   "Subsection": "2b"
+  },
+  "r4": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "14a",
+   "Subsection": "12"
+  },
+  "r5": {
+   "Name": "Regulation 12B",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "b-2"
+  },
+  "r6": {
+   "Name": "Securities Act",
+   "Number": "230",
+   "Publisher": "SEC",
+   "Section": "425"
+  }
+ },
+ "version": "2.1"
+}
+
+XML
+
+15
+
+R1.htm
+
+IDEA: XBRL DOCUMENT
+
+/* Do Not Remove This Comment */
+
+							function toggleNextSibling (e) {
+							if (e.nextSibling.style.display=='none') {
+							e.nextSibling.style.display='block';
+							} else { e.nextSibling.style.display='none'; }
+							}
+
+v3.20.1
+
+Document and Entity Information
+
+May 29, 2020
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Entity Registrant Name
+
+MICROSOFT CORP
+
+Amendment Flag
+
+false
+
+Entity Central Index Key
+
+0000789019
+
+Document Type
+
+8-K
+
+Document Period End Date
+
+May 29,  2020
+
+Entity Incorporation State Country Code
+
+WA
+
+Entity File Number
+
+001-37845
+
+Entity Tax Identification Number
+
+91-1144442
+
+Entity Address, Address Line One
+
+One Microsoft Way
+
+Entity Address, City or Town
+
+Redmond
+
+Entity Address, State or Province
+
+WA
+
+Entity Address, Postal Zip Code
+
+98052-6399
+
+City Area Code
+
+425
+
+Local Phone Number
+
+882-8080
+
+Written Communications
+
+false
+
+Soliciting Material
+
+false
+
+Pre Commencement Tender Offer
+
+false
+
+Pre Commencement Issuer Tender Offer
+
+false
+
+Entity Emerging Growth Company
+
+false
+
+Common Stock [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Security 12b Title
+
+Common stock, $0.00000625 par value per share
+
+Trading Symbol
+
+MSFT
+
+Security Exchange Name
+
+NASDAQ
+
+Notes Two Point One Two Five Percent Due December Six Twenty Twenty One [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Security 12b Title
+
+2.125% Notes due 2021
+
+Trading Symbol
+
+MSFT
+
+Security Exchange Name
+
+NASDAQ
+
+Notes Three Point One Two Five Percent Due December Six Twenty Twenty Eight [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Security 12b Title
+
+3.125% Notes due 2028
+
+Trading Symbol
+
+MSFT
+
+Security Exchange Name
+
+NASDAQ
+
+Notes Two Point Six Two Five Percent Due May Two Twenty Thirty Three [Member]
+
+&#160;
+
+Document And Entity Information [Line Items]
+
+&#160;
+
+Security 12b Title
+
+2.625% Notes due 2033
+
+Trading Symbol
+
+MSFT
+
+Security Exchange Name
+
+NASDAQ
+
+X
+
+- Definition
+
+Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_AmendmentFlag
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Area code of city
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_CityAreaCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The end date of the period reflected on the cover page if a periodic report. For all other reports and registration statements containing historical data, it is the date up through which that historical data is presented.  If there is no historical data in the report, use the filing date. The format of the date is CCYY-MM-DD.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_DocumentPeriodEndDate
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:dateItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_DocumentType
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:submissionTypeItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Address Line 1 such as Attn, Building Name, Street Name
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressAddressLine1
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the City or Town
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressCityOrTown
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Code for the postal or zip code
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressPostalZipCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the state or province.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityAddressStateOrProvince
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:stateOrProvinceItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Regulation 12B
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityCentralIndexKey
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:centralIndexKeyItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Indicate if registrant meets the emerging growth company criteria.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Regulation 12B
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityEmergingGrowthCompany
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityFileNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:fileNumberItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Two-character EDGAR code representing the state or country of incorporation.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_EntityIncorporationStateCountryCode
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:edgarStateCountryItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Regulation 12B
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityRegistrantName
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Regulation 12B
+ -Number 240
+ -Section 12
+ -Subsection b-2
+
++ Details
+
+ Name:
+
+dei_EntityTaxIdentificationNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:employerIdItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Local phone number for entity.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_LocalPhoneNumber
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:normalizedStringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 13e
+ -Subsection 4c
+
++ Details
+
+ Name:
+
+dei_PreCommencementIssuerTenderOffer
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 14d
+ -Subsection 2b
+
++ Details
+
+ Name:
+
+dei_PreCommencementTenderOffer
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Title of a 12(b) registered security.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection b
+
++ Details
+
+ Name:
+
+dei_Security12bTitle
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:securityTitleItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Name of the Exchange on which a security is registered.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Number 240
+ -Section 12
+ -Subsection d1-1
+
++ Details
+
+ Name:
+
+dei_SecurityExchangeName
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:edgarExchangeCodeItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Exchange Act
+ -Section 14a
+ -Number 240
+ -Subsection 12
+
++ Details
+
+ Name:
+
+dei_SolicitingMaterial
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Trading symbol of an instrument as listed on an exchange.
+
++ References
+
+No definition available.
+
++ Details
+
+ Name:
+
+dei_TradingSymbol
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+dei:tradingSymbolItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Definition
+
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.
+
++ References
+
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+ -Publisher SEC
+ -Name Securities Act
+ -Number 230
+ -Section 425
+
++ Details
+
+ Name:
+
+dei_WrittenCommunications
+
+ Namespace Prefix:
+
+dei_
+
+ Data Type:
+
+xbrli:booleanItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- References
+
+No definition available.
+
++ Details
+
+ Name:
+
+msft_DocumentAndEntityInformationLineItems
+
+ Namespace Prefix:
+
+msft_
+
+ Data Type:
+
+xbrli:stringItemType
+
+ Balance Type:
+
+na
+
+ Period Type:
+
+duration
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=us-gaap_CommonStockMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=msft_NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=msft_NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+X
+
+- Details
+
+ Name:
+
+us-gaap_StatementClassOfStockAxis=msft_NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember
+
+ Namespace Prefix:
+
+ Data Type:
+
+na
+
+ Balance Type:
+
+ Period Type:
+
+XML
+
+16
+
+d829164d8k_htm.xml
+
+IDEA: XBRL DOCUMENT
+
+0000789019
+
+2020-05-29
+
+2020-05-29
+
+0000789019
+
+us-gaap:CommonStockMember
+
+2020-05-29
+
+2020-05-29
+
+0000789019
+
+msft:NotesTwoPointOneTwoFivePercentDueDecemberSixTwentyTwentyOneMember
+
+2020-05-29
+
+2020-05-29
+
+0000789019
+
+msft:NotesThreePointOneTwoFivePercentDueDecemberSixTwentyTwentyEightMember
+
+2020-05-29
+
+2020-05-29
+
+0000789019
+
+msft:NotesTwoPointSixTwoFivePercentDueMayTwoTwentyThirtyThreeMember
+
+2020-05-29
+
+2020-05-29
+
+MICROSOFT CORP
+
+false
+
+0000789019
+
+8-K
+
+2020-05-29
+
+WA
+
+001-37845
+
+91-1144442
+
+One Microsoft Way
+
+Redmond
+
+WA
+
+98052-6399
+
+425
+
+882-8080
+
+false
+
+false
+
+false
+
+false
+
+Common stock, $0.00000625 par value per share
+
+MSFT
+
+NASDAQ
+
+2.125% Notes due 2021
+
+MSFT
+
+NASDAQ
+
+3.125% Notes due 2028
+
+MSFT
+
+NASDAQ
+
+2.625% Notes due 2033
+
+MSFT
+
+NASDAQ
+
+false
